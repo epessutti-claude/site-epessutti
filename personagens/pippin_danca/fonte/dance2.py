@@ -4,8 +4,22 @@ def clean(arr):
     h=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV)
     tan=(h[...,0]>=13)&(h[...,0]<=28)&(h[...,1]>15)&(h[...,1]<110)&(h[...,2]>130)
     tan[:, :455]=False; tan[:760,:]=False; arr[tan,3]=0
-    m=(arr[...,3]>20).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats(m,8)
-    arr[(lab!=1+np.argmax(st[1:,cv2.CC_STAT_AREA]))&(lab>0),3]=0
+    arr[arr[...,3]<70,3]=0
+    m=(arr[...,3]>0).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats(m,8)
+    keep=(lab==1+np.argmax(st[1:,cv2.CC_STAT_AREA])).astype(np.uint8)
+    ff=keep.copy(); mk=np.zeros((ff.shape[0]+2,ff.shape[1]+2),np.uint8); cv2.floodFill(ff,mk,(0,0),2)
+    keep=(ff!=2).astype(np.uint8)                       # preenche buracos internos
+    arr[keep==0,3]=0
+    # borda externa: o contorno do personagem é sempre preto -> pinta os 3 px de fora de contorno escuro
+    inner=cv2.erode(keep,np.ones((7,7),np.uint8))
+    ring=(keep==1)&(inner==0)
+    arr[ring,:3]=np.minimum(arr[ring,:3],np.array([22,24,34],np.uint8))
+    arr[...,3]=np.where(keep==1,np.maximum(arr[...,3],np.where(inner==1,255,arr[...,3])),0).astype(np.uint8)
+    ring2=(keep==1)&(cv2.erode(keep,np.ones((11,11),np.uint8))==0)
+    hh=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV)
+    lt=ring2&(hh[...,2]>140)&(hh[...,1]<90)&~((hh[...,0]>=18)&(hh[...,0]<=45))
+    arr[lt,:3]=[22,24,34]
+    a=cv2.GaussianBlur((keep*255).astype(np.uint8),(3,3),0); arr[...,3]=np.minimum(arr[...,3],a)
     return Image.fromarray(arr)
 A=clean(np.array(Image.open('pippin.png')))          # asa direita levantada (oficial)
 Bp=clean(np.array(Image.open('poseB_reg.png')))      # asa esquerda levantada
