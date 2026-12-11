@@ -19,6 +19,14 @@ def clean(arr):
     hh=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV)
     lt=ring2&(hh[...,2]>140)&(hh[...,1]<90)&~((hh[...,0]>=18)&(hh[...,0]<=45))
     arr[lt,:3]=[22,24,34]
+    near=cv2.dilate((arr[...,3]<128).astype(np.uint8),np.ones((9,9),np.uint8)).astype(bool)
+    hh=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV)
+    lt2=near&(arr[...,3]>0)&(hh[...,2]>110)&(hh[...,1]<120)&~((hh[...,0]>=18)&(hh[...,0]<=45))&~((hh[...,0]<=17)&(hh[...,1]>=120))
+    arr[lt2,:3]=[22,24,34]
+    hh=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV); V=hh[...,2].astype(np.float32)
+    meanV=cv2.blur(V,(11,11))
+    speck=(hh[...,2]>110)&(hh[...,1]<90)&(meanV<95); speck[:820,:]=False
+    arr[speck,:3]=[22,24,34]
     a=cv2.GaussianBlur((keep*255).astype(np.uint8),(3,3),0); arr[...,3]=np.minimum(arr[...,3],a)
     return Image.fromarray(arr)
 A=clean(np.array(Image.open('pippin.png')))          # asa direita levantada (oficial)
