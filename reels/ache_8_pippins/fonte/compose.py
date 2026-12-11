@@ -13,7 +13,7 @@ SA, SB = sprite(0), sprite(15)
 
 # Pippins escondidos: (pose, centro x, pés y, altura) em coordenadas 756 ; oclusor opcional
 HID = [
-    dict(n='geladeira', sp=SA, x=446, y=850, h=34, occ='cooler'),
+    dict(n='geladeira', sp=SA, x=446, y=831, h=34, occ='cooler'),
     dict(n='jangada',   sp=SB, x=507, y=886, h=30, occ='boat'),
     dict(n='mar',       sp=SA, x=720, y=668, h=30, occ='water'),
     dict(n='telhado',   sp=SB, x=150, y=712, h=26, occ=None),
@@ -46,37 +46,48 @@ def occ_mask(kind):
         m |= (box.astype(bool) & rock).astype(np.uint8)
     return m.astype(bool)
 
-def paste(canvas, sp, cx, fy, h):
-    s = h*K / sp.height
-    im = sp.resize((max(1, round(sp.width*s)), max(1, round(sp.height*s))), Image.LANCZOS)
-    canvas.alpha_composite(im, (round(cx*K - im.width/2), round(fy*K - im.height)))
+_SP = {}
+def dsprite(i, h):
+    """quadro i da dança, escalado para a altura h (coord. 756) medida na pose base; retorna (img, pés_y)"""
+    k = (i, h)
+    if k not in _SP:
+        sp = Image.open(f'{D}pippin_danca_{i:02d}.png')
+        s = h*K / SA.height
+        im = sp.resize((max(1, round(sp.width*s)), max(1, round(sp.height*s))), Image.LANCZOS)
+        foot = Image.open(f'{D}pippin_danca_00.png').getbbox()[3]*s
+        _SP[k] = (im, foot)
+    return _SP[k]
 
-def hidden_layer():
-    base = Image.fromarray(BG).convert('RGBA')
-    for p in HID:
-        lay = Image.new('RGBA', base.size, (0, 0, 0, 0))
-        paste(lay, p['sp'], p['x'], p['y'], p['h'])
-        a = np.asarray(lay).copy()
-        if p['occ']:
-            a[occ_mask(p['occ'])] = 0
-        base.alpha_composite(Image.fromarray(a))
-        if p['occ'] == 'water':  # ondinhas em volta do corpo na linha d'água
-            ov = Image.new('RGBA', base.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-            cx, wy = p['x']*K, 660*K
-            d.arc([cx-30, wy-7, cx+30, wy+9], 0, 180, fill=(230, 252, 248, 230), width=3)
-            d.arc([cx-46, wy-6, cx+46, wy+16], 10, 170, fill=(230, 252, 248, 140), width=2)
-            base.alpha_composite(ov)
-    return base
+_OCC = {}
+def put(base, i, p):
+    im, foot = dsprite(i, p['h'])
+    x0, y0 = round(p['x']*K - im.width/2), round(p['y']*K - foot)
+    a = np.asarray(im).copy()
+    if p.get('occ'):
+        if p['occ'] not in _OCC: _OCC[p['occ']] = occ_mask(p['occ'])
+        m = _OCC[p['occ']][y0:y0+a.shape[0], x0:x0+a.shape[1]]
+        a[m] = 0
+    base.alpha_composite(Image.fromarray(a), (x0, y0))
+    if p.get('occ') == 'water':  # ondinhas em volta do corpo na linha d'água
+        ov = Image.new('RGBA', base.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+        cx, wy = p['x']*K, 660*K
+        d.arc([cx-30, wy-7, cx+30, wy+9], 0, 180, fill=(230, 252, 248, 230), width=3)
+        d.arc([cx-46, wy-6, cx+46, wy+16], 10, 170, fill=(230, 252, 248, 140), width=2)
+        base.alpha_composite(ov)
+
+def title_layer():
+    t = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
+    return title(t)
 
 def title(img):
     d = ImageDraw.Draw(img)
+    from PIL import ImageFont
     f = '/home/claude/pippin_natal/Fredoka.ttf'
     lines = ['SE SUA VISÃO FOR BOA,', 'VOCÊ ACHA 8 PIPPINS']
     y = 150
     for i, t in enumerate(lines):
         size = 84
         while True:
-            from PIL import ImageFont
             ft = ImageFont.truetype(f, size); ft.set_variation_by_name('Bold')
             w = d.textlength(t, font=ft) + 18
             if w <= 950: break
@@ -86,31 +97,25 @@ def title(img):
         y += size + 18
     return img
 
-STATIC = None
+BASE = None; TITLE = None; SHADOW = None
 def frame(t):
-    global STATIC
-    if STATIC is None:
-        STATIC = title(hidden_layer())
-    img = STATIC.copy()
+    global BASE, TITLE, SHADOW
+    if BASE is None:
+        BASE = Image.fromarray(BG).convert('RGBA'); TITLE = title_layer()
+        SHADOW = Image.new('RGBA', BASE.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(SHADOW)
+        cx, fy = DANCER['x']*K, DANCER['y']*K
+        sd.ellipse([cx-110, fy-22, cx+110, fy+16], fill=(90, 60, 20, 90)); SHADOW = SHADOW.filter(ImageFilter.GaussianBlur(8))
     i = int(round(t*30)) % 30
-    sp = Image.open(f'{D}pippin_danca_{i:02d}.png')
-    # escala pelo quadro 0 (pose base), pés ancorados na base do canvas do PNG
-    ref = SA.height
-    s = DANCER['h']*K / ref
-    im = sp.resize((round(sp.width*s), round(sp.height*s)), Image.LANCZOS)
-    b0 = Image.open(f'{D}pippin_danca_00.png').getbbox()
-    footy = b0[3]*s
-    # sombra
-    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
-    cx, fy = DANCER['x']*K, DANCER['y']*K
-    sd.ellipse([cx-110, fy-22, cx+110, fy+16], fill=(90, 60, 20, 90))
-    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
-    img.alpha_composite(im, (round(cx - im.width/2), round(fy - footy)))
+    img = BASE.copy()
+    for p in HID: put(img, i, p)
+    img.alpha_composite(SHADOW)
+    put(img, i, DANCER)
+    img.alpha_composite(TITLE)
     return img.convert('RGB')
 
 if __name__ == '__main__':
-    import sys
-    f = frame(0); f.save('f0.png'); frame(0.5).save('f15.png')
+    f = frame(0); f.save('f0.png'); g = frame(0.5); g.save('f15.png'); frame(7/30).save('f7.png'); frame(22/30).save('f22.png')
     for p in HID:
         x, y = int(p['x']*K), int(p['y']*K)
-        f.crop((x-90, y-110, x+90, y+40)).resize((360, 300), Image.LANCZOS).save(f"z_{p['n']}.png")
+        for nm, im in (('a', f), ('b', g)):
+            im.crop((x-90, y-110, x+90, y+40)).resize((360, 300), Image.LANCZOS).save(f"z_{p['n']}_{nm}.png")
