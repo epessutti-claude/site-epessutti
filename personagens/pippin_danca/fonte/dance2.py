@@ -1,0 +1,27 @@
+import numpy as np, cv2, math
+from PIL import Image
+def clean(arr):
+    h=cv2.cvtColor(arr[...,:3],cv2.COLOR_RGB2HSV)
+    tan=(h[...,0]>=13)&(h[...,0]<=28)&(h[...,1]>15)&(h[...,1]<110)&(h[...,2]>130)
+    tan[:, :455]=False; tan[:760,:]=False; arr[tan,3]=0
+    m=(arr[...,3]>20).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats(m,8)
+    arr[(lab!=1+np.argmax(st[1:,cv2.CC_STAT_AREA]))&(lab>0),3]=0
+    return Image.fromarray(arr)
+A=clean(np.array(Image.open('pippin.png')))          # asa direita levantada (oficial)
+Bp=clean(np.array(Image.open('poseB_reg.png')))      # asa esquerda levantada
+CW,CH=760,820; OX,OY=-30,330
+FOOT=(340-OX,990-OY)
+def frame(t,beat=0.5):
+    n=int(t/beat); k=(t/beat)%1.0
+    pose=A if n%2==0 else Bp
+    # cada tempo: abaixa rápido (squash) e sobe com pulinho
+    if k<0.18: sq=1-0.06*math.sin(math.pi*k/0.18); dy=0
+    else: u=(k-0.18)/0.82; sq=1+0.02*math.sin(math.pi*u); dy=-18*math.sin(math.pi*u)
+    tilt=3.0 if n%2==0 else -3.0
+    layer=Image.new('RGBA',(CW,CH),(0,0,0,0)); layer.alpha_composite(pose,(-OX,-OY))
+    w,h=layer.size; nw,nh=int(w/math.sqrt(sq)),int(h*sq)
+    layer=layer.resize((nw,nh),Image.BICUBIC)
+    tmp=Image.new('RGBA',(CW,CH),(0,0,0,0)); tmp.alpha_composite(layer,(int(FOOT[0]-FOOT[0]/math.sqrt(sq)),int(FOOT[1]-FOOT[1]*sq)))
+    tmp=tmp.rotate(-tilt,resample=Image.BICUBIC,center=FOOT)
+    out=Image.new('RGBA',(CW,CH),(0,0,0,0)); out.alpha_composite(tmp,(0,int(dy)))
+    return out

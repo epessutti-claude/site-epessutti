@@ -1,6 +1,6 @@
 import numpy as np, subprocess, os, zipfile
 from PIL import Image
-from dance import frame
+from dance2 import frame
 FPS=30; N=30          # 1 ciclo = 1 s = 2 tempos a 120 BPM
 fr=[frame(i/FPS) for i in range(N)]
 bb=None
