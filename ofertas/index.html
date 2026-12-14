@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas games e colecionáveis</title>
-<meta name="claude:search" content="Vitrine de ofertas de games e colecionáveis com links de afiliado do Mercado Livre. Cada card mostra o produto, o preço antigo riscado, o preço atual, a porcentagem de desconto e um botão para a oferta. Dá para filtrar entre games e colecionáveis. Parecida com uma página de link na bio ou um canal de promoções.">
+<title>Ofertas games, colecionáveis e casa</title>
+<meta name="claude:search" content="Vitrine de ofertas de games, colecionáveis e casa e cozinha com links de afiliado do Mercado Livre. Cada card mostra o produto, o preço antigo riscado, o preço atual, a porcentagem de desconto e um botão para a oferta. Dá para filtrar entre games, colecionáveis e casa e cozinha. Parecida com uma página de link na bio ou um canal de promoções.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -31,13 +31,14 @@ a{color:inherit}
 .chips button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 </style>
 <header class="top"><div class="in">
-<span class="test">Ofertas atualizadas em 14/12/2026, 15h</span>
-<h1>Ofertas de games e colecionáveis</h1>
+<span class="test">Ofertas atualizadas em 14/12/2026, 16h</span>
+<h1>Ofertas de games, colecionáveis e casa</h1>
 <p>Descontos do dia no Mercado Livre, com vendedores bem avaliados. Toque na oferta para ir direto ao produto.</p>
 <div class="chips" id="chips">
 <button data-f="todos" aria-pressed="true">Todos</button>
 <button data-f="Games" aria-pressed="false">Games</button>
 <button data-f="Colecionáveis" aria-pressed="false">Colecionáveis</button>
+<button data-f="Casa e Cozinha" aria-pressed="false">Casa e Cozinha</button>
 </div>
 </div></header>
 
@@ -81,11 +82,16 @@ const ofertas=[
 {c:"Games",t:"Assassin's Creed Black Flag Resynced Steelbook – PS5, mídia física",de:455.66,por:359.97,u:"https://meli.la/1n21FaY",img:"https://http2.mlstatic.com/D_Q_NP_2X_640544-MLB121792367904_122026-AB.webp"},
 {c:"Colecionáveis",t:"LEGO Speed Champions Ferrari 499P – 329 peças",de:249.99,por:143.92,u:"https://meli.la/1m8txj1",img:"https://http2.mlstatic.com/D_Q_NP_2X_947322-MLA111928370444_062026-AB.webp"},
 {c:"Colecionáveis",t:"Super Reboque Hot Wheels City Dragão com pista, lançador e 2 carrinhos",de:649.99,por:347.90,u:"https://meli.la/2P1Pen8",img:"https://http2.mlstatic.com/D_Q_NP_2X_801313-MLA91610510608_092025-AB.webp"},
-{c:"Colecionáveis",t:"Boneco Godzilla articulado com luz e som – 16 cm",de:99.90,por:78.90,u:"https://meli.la/2t4sSDQ",img:"https://http2.mlstatic.com/D_Q_NP_2X_740406-MLA115798142597_082026-E.webp"}
+{c:"Colecionáveis",t:"Boneco Godzilla articulado com luz e som – 16 cm",de:99.90,por:78.90,u:"https://meli.la/2t4sSDQ",img:"https://http2.mlstatic.com/D_Q_NP_2X_740406-MLA115798142597_082026-E.webp"},
+{c:"Casa e Cozinha",t:"Conjunto de panelas antiaderentes – 10 peças",de:299,por:188.99,u:"https://meli.la/2xjVmqd",img:"https://http2.mlstatic.com/D_Q_NP_2X_660948-MLB119040662448_112026-AB--conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.webp"},
+{c:"Casa e Cozinha",t:"Panela de pressão Tramontina Vancouver 6 L",de:276.73,por:215.25,u:"https://meli.la/2FRoK7p",img:"https://http2.mlstatic.com/D_Q_NP_2X_821083-MLA99502411020_112025-AB.webp"},
+{c:"Casa e Cozinha",t:"Kit 10 potes de vidro herméticos 640 ml – vão ao freezer e micro-ondas",de:174,por:92.05,u:"https://meli.la/2arn7uf",img:"https://http2.mlstatic.com/D_Q_NP_2X_628438-MLA116953128816_092026-AB.webp"},
+{c:"Casa e Cozinha",t:"Jogo de panelas Tuut Ecoglide com grill – 16 peças, cerâmica, indução",de:899.99,por:459.90,u:"https://meli.la/1Mbkcxj",img:"https://http2.mlstatic.com/D_Q_NP_2X_667034-MLA115688477794_092026-AB.webp"},
+{c:"Casa e Cozinha",t:"Churrasqueira elétrica de mesa Elgin",de:169.90,por:118.20,u:"https://meli.la/1PUKJ2a",img:"https://http2.mlstatic.com/D_Q_NP_2X_630106-MLA116242903927_082026-AB.webp"}
 ];
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-const icon={Games:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></svg>',"Colecionáveis":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.5"/><path d="M8 21v-7l-2-3 3-3h6l3 3-2 3v7M10 21v-5h4v5"/></svg>'};
+const icon={Games:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></svg>',"Colecionáveis":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.5"/><path d="M8 21v-7l-2-3 3-3h6l3 3-2 3v7M10 21v-5h4v5"/></svg>',"Casa e Cozinha":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2M9 8c0-1.5 1-2 1-3M14 8c0-1.5 1-2 1-3"/></svg>'};
 const grid=document.getElementById("grid");
 function draw(f){
   grid.innerHTML=ofertas.filter(o=>f==="todos"||o.c===f).map(o=>{
