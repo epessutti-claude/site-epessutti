@@ -1,0 +1,40 @@
+name: Gerar Reels das ofertas
+
+on:
+  push:
+    branches: [gh-pages]
+    paths: ["ofertas/videos/roteiros.json", "tools/render_reels.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar ffmpeg e espeak-ng
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Instalar voz (Kokoro) e bibliotecas
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9" soundfile pillow numpy
+      - name: Gerar vídeos
+        run: python tools/render_reels.py
+      - name: Publicar vídeos no site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add ofertas/videos/out
+          git commit -m "Reels gerados automaticamente" || echo "nada novo"
+          git pull --rebase origin gh-pages
+          git push origin HEAD:gh-pages

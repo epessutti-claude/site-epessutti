@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-14",
+  "voz": "pm_alex",
+  "videos": [
+    {
+      "id": "2026-12-14-bike-spinning",
+      "img": "https://http2.mlstatic.com/D_Q_NP_2X_838058-MLA118848000637_102026-AB.webp",
+      "de": 1347, "por": 447.88, "pct": 66, "u": "https://meli.la/23nyEKh",
+      "cenas": [
+        {"tipo": "gancho", "tela": "Bike de spinning por *menos de R$ 450*?", "fala": "Bike de spinning por menos de quatrocentos e cinquenta reais?"},
+        {"tipo": "preco", "tela": "Caiu *R$ 899* de preço", "fala": "Ela saía por mil trezentos e quarenta e sete, e caiu pra quatrocentos e quarenta e oito reais."},
+        {"tipo": "texto", "tela": "*66% OFF* no Mercado Livre", "fala": "São sessenta e seis por cento de desconto, no Mercado Livre."},
+        {"tipo": "texto", "tela": "Aço reforçado pra treinar *em casa*", "fala": "Estrutura de aço reforçado, pra você treinar em casa sem pagar academia."},
+        {"tipo": "texto", "tela": "O preço pode mudar *a qualquer momento*", "fala": "Corre, que esse preço pode mudar a qualquer momento."},
+        {"tipo": "cta", "tela": "Link na bio", "fala": "O link tá na bio!"}
+      ],
+      "legenda": "Bike de spinning por menos de R$ 450? 🚴\n\nA Sagatini Bike Premium saiu de R$ 1.347 por R$ 447,88 no Mercado Livre: 66% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #spinning #treinoemcasa #mercadolivre"
+    },
+    {
+      "id": "2026-12-14-galaxy-watch8",
+      "img": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp",
+      "de": 2707, "por": 1079, "pct": 60, "u": "https://meli.la/184UNo5",
+      "cenas": [
+        {"tipo": "gancho", "tela": "Galaxy Watch8 com *60% OFF*?", "fala": "Galaxy Watch oito com sessenta por cento de desconto?"},
+        {"tipo": "preco", "tela": "Economia de *R$ 1.628*", "fala": "De dois mil setecentos e sete, caiu pra mil e setenta e nove reais."},
+        {"tipo": "texto", "tela": "Smartwatch Samsung *com Galaxy AI*", "fala": "É o smartwatch da Samsung, com Galaxy AI, na versão de quarenta milímetros."},
+        {"tipo": "texto", "tela": "O preço pode mudar *a qualquer momento*", "fala": "Corre, que esse preço pode mudar a qualquer momento."},
+        {"tipo": "cta", "tela": "Link na bio", "fala": "O link tá na bio!"}
+      ],
+      "legenda": "Galaxy Watch8 com 60% OFF ⌚\n\nDe R$ 2.707 por R$ 1.079 no Mercado Livre. São R$ 1.628 de economia.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #galaxywatch #samsung #smartwatch"
+    },
+    {
+      "id": "2026-12-14-moto-g06",
+      "img": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
+      "de": 2299, "por": 899.91, "pct": 60, "u": "https://meli.la/2zqQdht",
+      "cenas": [
+        {"tipo": "gancho", "tela": "Celular de 256 GB por *menos de R$ 900*", "fala": "Celular com duzentos e cinquenta e seis giga, por menos de novecentos reais."},
+        {"tipo": "preco", "tela": "Moto G06 com *60% OFF*", "fala": "O Moto G zero seis saía por dois mil duzentos e noventa e nove, e agora tá oitocentos e noventa e nove."},
+        {"tipo": "texto", "tela": "Câmera de *50 MP*", "fala": "Câmera de cinquenta megapixels e espaço de sobra pra fotos e aplicativos."},
+        {"tipo": "texto", "tela": "O preço pode mudar *a qualquer momento*", "fala": "Corre, que esse preço pode mudar a qualquer momento."},
+        {"tipo": "cta", "tela": "Link na bio", "fala": "O link tá na bio!"}
+      ],
+      "legenda": "Celular de 256 GB por menos de R$ 900 📱\n\nO Motorola Moto G06 saiu de R$ 2.299 por R$ 899,91 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #motorola #celularbarato #mercadolivre"
+    },
+    {
+      "id": "2026-12-14-whey-fort",
+      "img": "https://http2.mlstatic.com/D_Q_NP_2X_703319-MLA123071626071_122026-AB.webp",
+      "de": 373, "por": 180.40, "pct": 51, "u": "https://meli.la/1zJZqmp",
+      "cenas": [
+        {"tipo": "gancho", "tela": "Whey pela *metade do preço*", "fala": "Whey pela metade do preço!"},
+        {"tipo": "texto", "tela": "Whey Fort 3W *Vitafor* 900 g", "fala": "É o Whey Fort três W, da Vitafor, pote de novecentos gramas."},
+        {"tipo": "preco", "tela": "*51% OFF* no Mercado Livre", "fala": "De trezentos e setenta e três, caiu pra cento e oitenta reais."},
+        {"tipo": "texto", "tela": "O preço pode mudar *a qualquer momento*", "fala": "Corre, que esse preço pode mudar a qualquer momento."},
+        {"tipo": "cta", "tela": "Link na bio", "fala": "O link tá na bio!"}
+      ],
+      "legenda": "Whey pela metade do preço 💪\n\nO Whey Fort 3W Vitafor 900 g saiu de R$ 373 por R$ 180,40 no Mercado Livre: 51% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #suplementos #academia"
+    },
+    {
+      "id": "2026-12-14-panelas-tuut",
+      "img": "https://http2.mlstatic.com/D_Q_NP_2X_667034-MLA115688477794_092026-AB.webp",
+      "de": 899.99, "por": 459.90, "pct": 48, "u": "https://meli.la/1Mbkcxj",
+      "cenas": [
+        {"tipo": "gancho", "tela": "16 peças de panela por *menos de R$ 460*", "fala": "Dezesseis peças de panela, com grill, por menos de quatrocentos e sessenta reais."},
+        {"tipo": "preco", "tela": "Quase *metade do preço*", "fala": "Saía por novecentos reais, e caiu pra quatrocentos e cinquenta e nove e noventa."},
+        {"tipo": "texto", "tela": "Cerâmica que *funciona na indução*", "fala": "Antiaderente de cerâmica, e funciona até em fogão de indução."},
+        {"tipo": "texto", "tela": "O preço pode mudar *a qualquer momento*", "fala": "Corre, que esse preço pode mudar a qualquer momento."},
+        {"tipo": "cta", "tela": "Link na bio", "fala": "O link tá na bio!"}
+      ],
+      "legenda": "16 peças de panela por menos de R$ 460 🍳\n\nO jogo Tuut Ecoglide com grill saiu de R$ 899,99 por R$ 459,90 no Mercado Livre: 48% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cozinha #panelas #casa"
+    }
+  ]
+}
