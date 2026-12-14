@@ -1,7 +1,9 @@
 """Gera Reels narrados (1080x1920, 30 fps) a partir de ofertas/videos/roteiros.json.
 
-Para cada vídeo: baixa a foto do produto, gera a narração cena a cena
-(Kokoro, voz pt-BR; se falhar, espeak-ng), cronometra as legendas pela
+Para cada vídeo: baixa a foto do produto, gera a narração com a voz do Gemini
+(uma chamada por vídeo, sem outra voz de reserva), cronometra as legendas pela
+
+
 duração real de cada fala e monta o vídeo com ffmpeg.
 
 Saída: ofertas/videos/out/<id>.mp4, <id>.jpg (capa) e <id>.txt (legenda do post).
@@ -50,34 +52,27 @@ def ease_back(x):
 
 # ---------- voz ----------
 VOZ_GEMINI = "Puck"
-PYS = {"chatterbox": os.environ.get("CB_PY", sys.executable), "kokoro": os.environ.get("KK_PY", sys.executable), "gemini": sys.executable}
+MAX_VIDEOS = 5
 
 
-def gerar_vozes(itens, motor, voz, tmp):
-    """Gera todas as falas do dia num lote só. Tenta o motor escolhido, depois o Kokoro,
-    e por último o espeak-ng para o que faltar. Devolve {saida: duração}."""
+def gerar_vozes(itens, tmp):
+    """Gera as falas do dia com a voz do Gemini (uma chamada por vídeo).
+    Sem outra voz de reserva: vídeo sem narração completa fica de fora. Devolve {wav: duração}."""
     if os.environ.get("SEM_VOZ"):
         for it in itens:
             dur = max(1.0, len(it["texto"].split()) * 0.32)
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{dur:.2f}", it["bruto"]], check=True)
     else:
-        ref = RAIZ / "ofertas" / "videos" / "voz" / "referencia.wav"
-        for m in dict.fromkeys([motor, "chatterbox", "kokoro"]):
-            falta = [it for it in itens if not os.path.exists(it["bruto"])]
-            if not falta:
-                break
-            lote = os.path.join(tmp, f"lote-{m}.json")
-            with open(lote, "w", encoding="utf-8") as f:
-                json.dump({"ref": str(ref) if ref.exists() else None, "voz": voz, "voz_gemini": VOZ_GEMINI,
-                           "itens": [{"texto": it["texto"], "saida": it["bruto"], "grupo": it["grupo"]} for it in falta]}, f, ensure_ascii=False)
-            r = subprocess.run([PYS[m], str(RAIZ / "tools" / "tts.py"), m, lote])
-            print(f"motor {m}: código {r.returncode}", file=sys.stderr)
-        for it in itens:
-            if not os.path.exists(it["bruto"]):
-                print("usando espeak-ng em:", it["texto"], file=sys.stderr)
-                subprocess.run(["espeak-ng", "-v", "pt-br", "-s", "175", "-w", it["bruto"], it["texto"]], check=True)
+        lote = os.path.join(tmp, "lote.json")
+        with open(lote, "w", encoding="utf-8") as f:
+            json.dump({"voz_gemini": VOZ_GEMINI,
+                       "itens": [{"texto": it["texto"], "saida": it["bruto"], "grupo": it["grupo"]} for it in itens]}, f, ensure_ascii=False)
+        r = subprocess.run([sys.executable, str(RAIZ / "tools" / "tts.py"), "gemini", lote])
+        print(f"narração Gemini: código {r.returncode}", file=sys.stderr)
     duracoes = {}
     for it in itens:
+        if not os.path.exists(it["bruto"]):
+            continue
         filtro = "anull" if os.environ.get("SEM_VOZ") else "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-14:TP=-1.5"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", it["bruto"], "-ar", "48000", "-ac", "1", "-af", filtro, it["wav"]], check=True)
         with wave.open(it["wav"]) as w:
@@ -290,15 +285,26 @@ def renderizar(v, duracoes, tmp):
 def main():
     roteiros = json.loads((RAIZ / "ofertas" / "videos" / "roteiros.json").read_text(encoding="utf-8"))
     so = sys.argv[1:] or os.environ.get("SO_IDS", "").split()
-    videos = [v for v in roteiros["videos"] if not so or v["id"] in so]
+    videos = [v for v in roteiros["videos"] if not so or v["id"] in so][:MAX_VIDEOS]
     with tempfile.TemporaryDirectory() as tmp:
         global VOZ_GEMINI
         VOZ_GEMINI = roteiros.get("voz_gemini", "Puck")
         itens = [{"grupo": v["id"], "texto": c["fala"], "wav": os.path.join(tmp, f"{v['id']}-{i}.wav"), "bruto": os.path.join(tmp, f"{v['id']}-{i}.raw.wav")}
                  for v in videos for i, c in enumerate(v["cenas"])]
-        duracoes = gerar_vozes(itens, roteiros.get("motor_voz", "kokoro"), roteiros.get("voz", "pm_alex"), tmp)
+        duracoes = gerar_vozes(itens, tmp)
+        feitos = 0
         for v in videos:
+            falas = [os.path.join(tmp, f"{v['id']}-{i}.wav") for i in range(len(v["cenas"]))]
+            if not all(f in duracoes for f in falas):
+                print(f"{v['id']}: sem narração do Gemini, vídeo não gerado", file=sys.stderr)
+                for ext in ("mp4", "jpg", "txt"):  # não deixa versão antiga com outra voz
+                    (SAIDA / f"{v['id']}.{ext}").unlink(missing_ok=True)
+                continue
+            if feitos >= MAX_VIDEOS:
+                break
             renderizar(v, duracoes, tmp)
+            feitos += 1
+        print(f"{feitos} vídeo(s) gerado(s)")
 
 
 if __name__ == "__main__":

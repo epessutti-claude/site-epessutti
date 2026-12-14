@@ -82,6 +82,7 @@ def gemini(lote):
     grupos = {}
     for it in lote["itens"]:
         grupos.setdefault(it["grupo"], []).append(it)
+    feitos = 0
     for g, itens in grupos.items():
         frases = "\n".join(it["texto"] for it in itens)
         pedido = ("Leia em português do Brasil, com sotaque brasileiro natural, como um apresentador animado "
@@ -90,7 +91,7 @@ def gemini(lote):
         corpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
                             "generationConfig": {"responseModalities": ["AUDIO"],
                                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": lote.get("voz_gemini", "Puck")}}}}}).encode()
-        dados, erro = None, None
+        dados, cota_acabou = None, False
         for modelo in modelos:
             for tentativa in range(2):
                 req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
@@ -103,27 +104,43 @@ def gemini(lote):
                     print(f"gemini {g}: modelo {modelo}", flush=True)
                     break
                 except urllib.error.HTTPError as e:
-                    erro = f"{modelo}: HTTP {e.code} {e.read()[:300]!r}"
-                    print("gemini falhou:", erro, flush=True)
-                    if e.code == 429 and tentativa == 0:
+                    corpo_erro = e.read()[:300]
+                    print(f"gemini {g}: {modelo} HTTP {e.code} {corpo_erro!r}", flush=True)
+                    if e.code == 429:
+                        if b"PerDay" in corpo_erro or b"per day" in corpo_erro.lower() or tentativa == 1:
+                            cota_acabou = True
+                            break
                         time.sleep(35)
                         continue
                     break
-            if dados:
+                except Exception as e:
+                    print(f"gemini {g}: {modelo} erro {e}", flush=True)
+                    break
+            if dados or cota_acabou:
                 break
+        if cota_acabou:
+            print("Cota diária do Gemini acabou; os vídeos restantes ficam para amanhã.", flush=True)
+            break
         if not dados:
-            raise RuntimeError(f"Gemini sem áudio para {g}: {erro}")
-        sr = 24000
-        if "rate=" in dados[1]:
-            sr = int(dados[1].split("rate=")[1].split(";")[0])
-        pcm = np.frombuffer(dados[0], dtype=np.int16)
-        for it, pedaco in zip(itens, _dividir(pcm, sr, [it["texto"] for it in itens])):
+            continue
+        try:
+            sr = 24000
+            if "rate=" in dados[1]:
+                sr = int(dados[1].split("rate=")[1].split(";")[0])
+            pcm = np.frombuffer(dados[0], dtype=np.int16)
+            pedacos = _dividir(pcm, sr, [it["texto"] for it in itens])
+        except Exception as e:
+            print(f"gemini {g}: não consegui separar as frases ({e})", flush=True)
+            continue
+        for it, pedaco in zip(itens, pedacos):
             with wave.open(it["saida"], "wb") as w:
                 w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
                 w.writeframes(pedaco.tobytes())
-            print("ok:", it["saida"], flush=True)
+        feitos += 1
+        print(f"ok: {g}", flush=True)
         time.sleep(22)  # respeita o limite de pedidos por minuto do plano grátis
-
+    if not feitos:
+        raise RuntimeError("nenhuma narração gerada")
 
 if __name__ == "__main__":
     motor, caminho = sys.argv[1], sys.argv[2]

@@ -27,33 +27,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Instalar ffmpeg e espeak-ng
+      - name: Instalar ffmpeg
         timeout-minutes: 8
         run: |
           for i in 1 2 3; do
-            timeout 150 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg espeak-ng && break
+            timeout 150 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg && break
             echo "tentativa $i falhou, repetindo"; sleep 10
           done
           ffmpeg -version | head -1
       - name: Instalar bibliotecas do vídeo
         run: pip install -q pillow numpy
-      - name: Instalar voz Chatterbox (ambiente próprio)
-        run: |
-          python -m venv /opt/cb
-          /opt/cb/bin/pip install -q --upgrade pip
-          /opt/cb/bin/pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          /opt/cb/bin/pip list 2>/dev/null | grep -iE "^(torch|torchaudio|transformers|huggingface|chatterbox|diffusers|safetensors) " || true
-      - name: Instalar voz Kokoro (ambiente próprio, reserva)
-        run: |
-          python -m venv /opt/kk
-          /opt/kk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          /opt/kk/bin/pip install -q "kokoro>=0.9" soundfile numpy
       - name: Gerar vídeos
         env:
           SO_IDS: ${{ github.event.inputs.ids }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          CB_PY: /opt/cb/bin/python
-          KK_PY: /opt/kk/bin/python
         run: python tools/render_reels.py
       - name: Publicar vídeos no site
         run: |
