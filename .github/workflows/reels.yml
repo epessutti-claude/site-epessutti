@@ -3,8 +3,13 @@ name: Gerar Reels das ofertas
 on:
   push:
     branches: [gh-pages]
-    paths: ["ofertas/videos/roteiros.json", "tools/render_reels.py"]
+    paths: ["ofertas/videos/roteiros.json"]
   workflow_dispatch:
+    inputs:
+      ids:
+        description: "IDs dos vídeos (vazio = todos)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -16,7 +21,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +33,10 @@ jobs:
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile pillow numpy
+          pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Gerar vídeos
+        env:
+          SO_IDS: ${{ github.event.inputs.ids }}
         run: python tools/render_reels.py
       - name: Publicar vídeos no site
         run: |

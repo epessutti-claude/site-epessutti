@@ -50,6 +50,8 @@ def ease_back(x):
 
 # ---------- voz ----------
 _pipe = None
+_cb = None
+MOTOR = "kokoro"
 
 
 def falar(texto, destino, voz):
@@ -60,7 +62,22 @@ def falar(texto, destino, voz):
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{dur:.2f}", destino], check=True)
         return dur
     feito = False
-    try:
+    if MOTOR == "chatterbox":
+        try:
+            global _cb
+            import torchaudio as ta
+            from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+            if _cb is None:
+                _cb = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+            ref = RAIZ / "ofertas" / "videos" / "voz" / "referencia.wav"
+            extra = {"audio_prompt_path": str(ref)} if ref.exists() else {}
+            wav = _cb.generate(texto, language_id="pt", exaggeration=0.6, cfg_weight=0.4, **extra)
+            ta.save(bruto, wav, _cb.sr)
+            feito = True
+        except Exception as e:
+            print("Chatterbox indisponível:", e, file=sys.stderr)
+    if not feito:
+      try:
         global _pipe
         from kokoro import KPipeline
         import soundfile as sf
@@ -69,7 +86,7 @@ def falar(texto, destino, voz):
         partes = [a.numpy() if hasattr(a, "numpy") else np.asarray(a) for _, _, a in _pipe(texto, voice=voz, speed=1.1)]
         sf.write(bruto, np.concatenate(partes), 24000)
         feito = True
-    except Exception as e:  # sem Kokoro: voz sintética simples
+      except Exception as e:  # sem Kokoro: voz sintética simples
         print("Kokoro indisponível, usando espeak-ng:", e, file=sys.stderr)
     if not feito:
         subprocess.run(["espeak-ng", "-v", "pt-br", "-s", "175", "-w", bruto, texto], check=True)
@@ -284,7 +301,9 @@ def renderizar(v, voz, tmp):
 
 def main():
     roteiros = json.loads((RAIZ / "ofertas" / "videos" / "roteiros.json").read_text(encoding="utf-8"))
-    so = sys.argv[1:]
+    global MOTOR
+    MOTOR = roteiros.get("motor_voz", "kokoro")
+    so = sys.argv[1:] or os.environ.get("SO_IDS", "").split()
     with tempfile.TemporaryDirectory() as tmp:
         for v in roteiros["videos"]:
             if so and v["id"] not in so:
