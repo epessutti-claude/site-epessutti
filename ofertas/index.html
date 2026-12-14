@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas games, colecionáveis e casa</title>
-<meta name="claude:search" content="Vitrine de ofertas de games, colecionáveis e casa e cozinha com links de afiliado do Mercado Livre. Cada card mostra o produto, o preço antigo riscado, o preço atual, a porcentagem de desconto e um botão para a oferta. Dá para filtrar entre games, colecionáveis e casa e cozinha. Parecida com uma página de link na bio ou um canal de promoções.">
+<title>Ofertas do dia</title>
+<meta name="claude:search" content="Vitrine de ofertas do dia do Mercado Livre com links de afiliado, separadas por categoria: celulares, games, colecionáveis, casa e cozinha, beleza, esportes e eletrodomésticos. Cada card mostra o produto, o preço antigo riscado, o preço atual, a porcentagem de desconto e um botão para a oferta. Parecida com uma página de link na bio ou um canal de promoções.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f5fb,#0d0f1c);--card:light-dark(#fff,#171a2c);--ink:light-dark(#12131a,#eef0fa);--mute:light-dark(#5b5f72,#a3a8c0);--blue:#2346ff;--blue2:light-dark(#2346ff,#4d6bff);--yel:#ffd400;--line:light-dark(#e3e5f0,#262a42)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,.price{font-family:Rubik,Inter,sans-serif}
@@ -22,24 +21,20 @@ a{color:inherit}
 <style>
 .top{background:var(--blue);color:#fff;padding:28px 16px 64px}
 .top .in{max-width:1180px;margin:0 auto}
-.test{display:inline-block;background:rgba(255,255,255,.16);border-radius:99px;padding:3px 12px;font-size:13px;margin-bottom:14px}
+.upd{display:inline-block;background:rgba(255,255,255,.16);border-radius:99px;padding:3px 12px;font-size:13px;margin-bottom:14px}
 .top h1{margin:0;font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800;color:#fff}
 .top p{margin:10px 0 0;font-size:17px;color:#dfe5ff;max-width:60ch}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chips button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;cursor:pointer}
+.chips{display:flex;gap:8px;margin-top:20px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chips button{flex:none;font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:#12131a}
 .chips button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media(min-width:900px){.chips{flex-wrap:wrap;overflow:visible}}
 </style>
 <header class="top"><div class="in">
-<span class="test">Ofertas atualizadas em 14/12/2026, 16h</span>
-<h1>Ofertas de games, colecionáveis e casa</h1>
-<p>Descontos do dia no Mercado Livre, com vendedores bem avaliados. Toque na oferta para ir direto ao produto.</p>
-<div class="chips" id="chips">
-<button data-f="todos" aria-pressed="true">Todos</button>
-<button data-f="Games" aria-pressed="false">Games</button>
-<button data-f="Colecionáveis" aria-pressed="false">Colecionáveis</button>
-<button data-f="Casa e Cozinha" aria-pressed="false">Casa e Cozinha</button>
-</div>
+<span class="upd" id="upd">Carregando ofertas…</span>
+<h1>Ofertas do dia</h1>
+<p>Descontos selecionados no Mercado Livre, com vendedores bem avaliados. Toque na oferta para ir direto ao produto.</p>
+<div class="chips" id="chips"></div>
 </div></header>
 
 <style>
@@ -48,8 +43,7 @@ main{max-width:1180px;margin:-40px auto 0;padding:0 16px 40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .pic{position:relative;aspect-ratio:1/1;background:#fff;display:grid;place-items:center}
 .pic img{width:84%;height:84%;object-fit:contain}
-.ph{width:100%;height:100%;display:grid;place-items:center;background:light-dark(#eef1ff,#1e2340);color:var(--blue2)}
-.ph svg{width:42%;height:42%}
+.ph{width:100%;height:100%;display:grid;place-items:center;background:light-dark(#eef1ff,#1e2340);color:var(--blue2);font:700 15px Rubik,sans-serif;text-align:center;padding:16px}
 .off{position:absolute;top:12px;left:12px;background:var(--yel);color:#12131a;font:800 15px Rubik,sans-serif;padding:4px 10px;border-radius:8px}
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cat{font-size:13px;font-weight:600;color:var(--blue2)}
@@ -59,6 +53,7 @@ main{max-width:1180px;margin:-40px auto 0;padding:0 16px 40px}
 .go{margin-top:10px;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
 .go:hover{filter:brightness(1.1)}
 .go:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
 </style>
 <main>
 <div class="grid" id="grid"></div>
@@ -75,42 +70,38 @@ footer .in{max-width:1180px;margin:0 auto;color:var(--mute);font-size:14px;displ
 
 <script>
 {
-const ofertas=[
-{c:"Games",t:"Console Nintendo Switch Neon + Super Mario Bros. Wonder + 3 meses de Nintendo Switch Online",de:2299,por:1614,u:"https://meli.la/23DDw1j",img:"https://http2.mlstatic.com/D_Q_NP_2X_850395-MLA99853055748_122025-AB.webp"},
-{c:"Games",t:"Controle DualSense Edição Limitada Wolverine (PS5)",de:599.90,por:474.05,u:"https://meli.la/1x5RWsf",img:"https://http2.mlstatic.com/D_Q_NP_2X_979565-MLA121727414400_122026-AB.webp"},
-{c:"Games",t:"Silent Hill 2 Steelbook – PS5, mídia física",de:417.68,por:329.96,u:"https://meli.la/2pzfWfg",img:"https://http2.mlstatic.com/D_Q_NP_2X_613111-MLB121820261326_122026-AB--silent-hill-2-steelbook-ps5-midia-fisica.webp"},
-{c:"Games",t:"Assassin's Creed Black Flag Resynced Steelbook – PS5, mídia física",de:455.66,por:359.97,u:"https://meli.la/1n21FaY",img:"https://http2.mlstatic.com/D_Q_NP_2X_640544-MLB121792367904_122026-AB.webp"},
-{c:"Colecionáveis",t:"LEGO Speed Champions Ferrari 499P – 329 peças",de:249.99,por:143.92,u:"https://meli.la/1m8txj1",img:"https://http2.mlstatic.com/D_Q_NP_2X_947322-MLA111928370444_062026-AB.webp"},
-{c:"Colecionáveis",t:"Super Reboque Hot Wheels City Dragão com pista, lançador e 2 carrinhos",de:649.99,por:347.90,u:"https://meli.la/2P1Pen8",img:"https://http2.mlstatic.com/D_Q_NP_2X_801313-MLA91610510608_092025-AB.webp"},
-{c:"Colecionáveis",t:"Boneco Godzilla articulado com luz e som – 16 cm",de:99.90,por:78.90,u:"https://meli.la/2t4sSDQ",img:"https://http2.mlstatic.com/D_Q_NP_2X_740406-MLA115798142597_082026-E.webp"},
-{c:"Casa e Cozinha",t:"Conjunto de panelas antiaderentes – 10 peças",de:299,por:188.99,u:"https://meli.la/2xjVmqd",img:"https://http2.mlstatic.com/D_Q_NP_2X_660948-MLB119040662448_112026-AB--conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.webp"},
-{c:"Casa e Cozinha",t:"Panela de pressão Tramontina Vancouver 6 L",de:276.73,por:215.25,u:"https://meli.la/2FRoK7p",img:"https://http2.mlstatic.com/D_Q_NP_2X_821083-MLA99502411020_112025-AB.webp"},
-{c:"Casa e Cozinha",t:"Kit 10 potes de vidro herméticos 640 ml – vão ao freezer e micro-ondas",de:174,por:92.05,u:"https://meli.la/2arn7uf",img:"https://http2.mlstatic.com/D_Q_NP_2X_628438-MLA116953128816_092026-AB.webp"},
-{c:"Casa e Cozinha",t:"Jogo de panelas Tuut Ecoglide com grill – 16 peças, cerâmica, indução",de:899.99,por:459.90,u:"https://meli.la/1Mbkcxj",img:"https://http2.mlstatic.com/D_Q_NP_2X_667034-MLA115688477794_092026-AB.webp"},
-{c:"Casa e Cozinha",t:"Churrasqueira elétrica de mesa Elgin",de:169.90,por:118.20,u:"https://meli.la/1PUKJ2a",img:"https://http2.mlstatic.com/D_Q_NP_2X_630106-MLA116242903927_082026-AB.webp"}
-];
+const grid=document.getElementById("grid"),chips=document.getElementById("chips"),upd=document.getElementById("upd");
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-const icon={Games:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></svg>',"Colecionáveis":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2.5"/><path d="M8 21v-7l-2-3 3-3h6l3 3-2 3v7M10 21v-5h4v5"/></svg>',"Casa e Cozinha":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2M9 8c0-1.5 1-2 1-3M14 8c0-1.5 1-2 1-3"/></svg>'};
-const grid=document.getElementById("grid");
+let data={ofertas:[],categorias:[]};
 function draw(f){
-  grid.innerHTML=ofertas.filter(o=>f==="todos"||o.c===f).map(o=>{
+  const list=data.ofertas.filter(o=>f==="todos"||o.c===f);
+  grid.innerHTML=list.map(o=>{
     const pct=Math.floor((1-o.por/o.de)*100);
-    return `<article class="card"><div class="pic"><img src="${esc(o.img)}" alt="${esc(o.t)}" loading="lazy" data-c="${esc(o.c)}"><span class="off">-${pct}%</span></div>
+    return `<article class="card"><div class="pic"><img src="${esc(o.img)}" alt="${esc(o.t)}" loading="lazy"><span class="off">-${pct}%</span></div>
 <div class="body"><span class="cat">${esc(o.c)}</span><h2>${esc(o.t)}</h2>
 <span class="old">${brl(o.de)}</span><span class="price">${brl(o.por)}</span>
-<a class="go" href="${esc(o.u)}" target="_blank" rel="noopener sponsored">Ver oferta no Mercado Livre</a></div></article>`}).join("");
+<a class="go" href="${esc(o.u)}" target="_blank" rel="noopener sponsored">Ver oferta no Mercado Livre</a></div></article>`}).join("")||'<p class="msg">Nenhuma oferta nesta categoria hoje.</p>';
   grid.querySelectorAll("img").forEach(im=>{
-    const fb=()=>{const d=document.createElement("div");d.className="ph";d.innerHTML=icon[im.dataset.c]||"";im.replaceWith(d)};
+    const fb=()=>{const d=document.createElement("div");d.className="ph";d.textContent=im.alt;im.replaceWith(d)};
     if(im.complete&&!im.naturalWidth)fb();else im.addEventListener("error",fb,{once:true});
   });
 }
-document.getElementById("chips").addEventListener("click",e=>{
-  const b=e.target.closest("button");if(!b)return;
-  document.querySelectorAll("#chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));
-  draw(b.dataset.f);
-});
-draw("todos");
+function setChip(f){
+  chips.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));
+  draw(f);
+  try{history.replaceState(null,"",f==="todos"?location.pathname:"#"+encodeURIComponent(f))}catch(e){}
+}
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(b)setChip(b.dataset.f)});
+fetch("ofertas.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+  data=d;
+  const cats=(d.categorias||[]).filter(c=>d.ofertas.some(o=>o.c===c));
+  chips.innerHTML=[["todos","Todos"],...cats.map(c=>[c,c])].map(([f,l])=>`<button data-f="${esc(f)}" aria-pressed="false">${esc(l)}</button>`).join("");
+  const dt=new Date(d.atualizado);
+  upd.textContent="Atualizado em "+dt.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+" às "+dt.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})+" · "+d.ofertas.length+" ofertas";
+  const h=decodeURIComponent(location.hash.slice(1));
+  setChip(cats.includes(h)?h:"todos");
+}).catch(()=>{upd.textContent="Não foi possível carregar as ofertas";grid.innerHTML='<p class="msg">Tente recarregar a página em alguns instantes.</p>'});
 }
 </script>
 </body>

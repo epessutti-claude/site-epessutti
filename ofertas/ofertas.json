@@ -1,0 +1,43 @@
+{
+  "atualizado": "2026-12-14T17:30:00-03:00",
+  "categorias": ["Celulares e Eletrônicos", "Games", "Colecionáveis", "Casa e Cozinha", "Beleza e Cuidado Pessoal", "Esportes e Fitness", "Eletrodomésticos"],
+  "ofertas": [
+    {"c":"Celulares e Eletrônicos","t":"Samsung Galaxy A17 – 256 GB, 8 GB RAM, câmera 50 MP","de":2099,"por":1259,"u":"https://meli.la/2Esud5q","img":"https://http2.mlstatic.com/D_Q_NP_2X_781103-MLA99983064831_112025-AB.webp"},
+    {"c":"Celulares e Eletrônicos","t":"Samsung Galaxy A36 5G – 128 GB, 6 GB RAM","de":2538,"por":1367,"u":"https://meli.la/19Caamx","img":"https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-AB.webp"},
+    {"c":"Celulares e Eletrônicos","t":"Apple iPhone 15 – 128 GB, preto","de":7209,"por":3609,"u":"https://meli.la/1rXPZR4","img":"https://http2.mlstatic.com/D_Q_NP_2X_680991-MLA95497804976_102025-AB.webp"},
+    {"c":"Celulares e Eletrônicos","t":"Motorola Moto G06 – 256 GB, câmera 50 MP","de":2299,"por":899.91,"u":"https://meli.la/2zqQdht","img":"https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp"},
+    {"c":"Celulares e Eletrônicos","t":"Smartwatch Samsung Galaxy Watch8 40 mm – grafite","de":2707,"por":1079,"u":"https://meli.la/184UNo5","img":"https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp"},
+
+    {"c":"Games","t":"Console Nintendo Switch Neon + Super Mario Bros. Wonder + 3 meses de Nintendo Switch Online","de":2299,"por":1614,"u":"https://meli.la/23DDw1j","img":"https://http2.mlstatic.com/D_Q_NP_2X_850395-MLA99853055748_122025-AB.webp"},
+    {"c":"Games","t":"Controle DualSense Edição Limitada Wolverine (PS5)","de":599.90,"por":474.05,"u":"https://meli.la/1x5RWsf","img":"https://http2.mlstatic.com/D_Q_NP_2X_979565-MLA121727414400_122026-AB.webp"},
+    {"c":"Games","t":"Silent Hill 2 Steelbook – PS5, mídia física","de":417.68,"por":329.96,"u":"https://meli.la/2pzfWfg","img":"https://http2.mlstatic.com/D_Q_NP_2X_613111-MLB121820261326_122026-AB--silent-hill-2-steelbook-ps5-midia-fisica.webp"},
+    {"c":"Games","t":"Assassin's Creed Black Flag Resynced Steelbook – PS5, mídia física","de":455.66,"por":359.97,"u":"https://meli.la/1n21FaY","img":"https://http2.mlstatic.com/D_Q_NP_2X_640544-MLB121792367904_122026-AB.webp"},
+
+    {"c":"Colecionáveis","t":"LEGO Speed Champions Ferrari 499P – 329 peças","de":249.99,"por":143.92,"u":"https://meli.la/1m8txj1","img":"https://http2.mlstatic.com/D_Q_NP_2X_947322-MLA111928370444_062026-AB.webp"},
+    {"c":"Colecionáveis","t":"Super Reboque Hot Wheels City Dragão com pista, lançador e 2 carrinhos","de":649.99,"por":347.90,"u":"https://meli.la/2P1Pen8","img":"https://http2.mlstatic.com/D_Q_NP_2X_801313-MLA91610510608_092025-AB.webp"},
+    {"c":"Colecionáveis","t":"Boneco Godzilla articulado com luz e som – 16 cm","de":99.90,"por":78.90,"u":"https://meli.la/2t4sSDQ","img":"https://http2.mlstatic.com/D_Q_NP_2X_740406-MLA115798142597_082026-E.webp"},
+
+    {"c":"Casa e Cozinha","t":"Conjunto de panelas antiaderentes – 10 peças","de":299,"por":188.99,"u":"https://meli.la/2xjVmqd","img":"https://http2.mlstatic.com/D_Q_NP_2X_660948-MLB119040662448_112026-AB--conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.webp"},
+    {"c":"Casa e Cozinha","t":"Panela de pressão Tramontina Vancouver 6 L","de":276.73,"por":215.25,"u":"https://meli.la/2FRoK7p","img":"https://http2.mlstatic.com/D_Q_NP_2X_821083-MLA99502411020_112025-AB.webp"},
+    {"c":"Casa e Cozinha","t":"Kit 10 potes de vidro herméticos 640 ml – vão ao freezer e micro-ondas","de":174,"por":92.05,"u":"https://meli.la/2arn7uf","img":"https://http2.mlstatic.com/D_Q_NP_2X_628438-MLA116953128816_092026-AB.webp"},
+    {"c":"Casa e Cozinha","t":"Jogo de panelas Tuut Ecoglide com grill – 16 peças, cerâmica, indução","de":899.99,"por":459.90,"u":"https://meli.la/1Mbkcxj","img":"https://http2.mlstatic.com/D_Q_NP_2X_667034-MLA115688477794_092026-AB.webp"},
+    {"c":"Casa e Cozinha","t":"Churrasqueira elétrica de mesa Elgin","de":169.90,"por":118.20,"u":"https://meli.la/1PUKJ2a","img":"https://http2.mlstatic.com/D_Q_NP_2X_630106-MLA116242903927_082026-AB.webp"},
+
+    {"c":"Beleza e Cuidado Pessoal","t":"Principia Kit Primeira Rotina – GL-02 + AH-2 + PS-01 FPS 60","de":162,"por":85,"u":"https://meli.la/1JhoQcG","img":"https://http2.mlstatic.com/D_Q_NP_2X_805750-MLA101175903019_122025-AB.webp"},
+    {"c":"Beleza e Cuidado Pessoal","t":"Eucerin 3D Sérum Facial Anti-idade Firmador – 30 ml","de":339.90,"por":175.50,"u":"https://meli.la/2w4b8Ah","img":"https://http2.mlstatic.com/D_Q_NP_2X_765362-MLA112811703174_072026-AB.webp"},
+    {"c":"Beleza e Cuidado Pessoal","t":"Máscara Wella Fusion Reconstrutora – 500 ml","de":300.56,"por":165.91,"u":"https://meli.la/1wgrhpY","img":"https://http2.mlstatic.com/D_Q_NP_2X_680963-MLA99928967921_112025-AB.webp"},
+    {"c":"Beleza e Cuidado Pessoal","t":"Perfume Carolina Herrera Bad Boy EDT refilável – 150 ml","de":1038,"por":644.08,"u":"https://meli.la/1m159J5","img":"https://http2.mlstatic.com/D_Q_NP_2X_868392-MLA82654207420_032025-AB.webp"},
+    {"c":"Beleza e Cuidado Pessoal","t":"Secador de cabelo Philco PSC3500A – bivolt","de":599,"por":411,"u":"https://meli.la/1du6hsw","img":"https://http2.mlstatic.com/D_Q_NP_2X_884545-MLA120814628629_112026-AB.webp"},
+
+    {"c":"Esportes e Fitness","t":"Whey Fort 3W Vitafor 900 g – baunilha","de":373,"por":180.40,"u":"https://meli.la/1zJZqmp","img":"https://http2.mlstatic.com/D_Q_NP_2X_703319-MLA123071626071_122026-AB.webp"},
+    {"c":"Esportes e Fitness","t":"Black Skull Whey 100% HD 900 g – chocolate","de":149.90,"por":98.99,"u":"https://meli.la/1LS4zGo","img":"https://http2.mlstatic.com/D_Q_NP_2X_908090-MLB123467972053_122026-AB.webp"},
+    {"c":"Esportes e Fitness","t":"Creatina Soldiers Nutrition em pó 1 kg – sem sabor","de":99.90,"por":68.90,"u":"https://meli.la/1B7hbMK","img":"https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-AB.webp"},
+    {"c":"Esportes e Fitness","t":"Ômega 3 EPA DHA Vitafor – 120 cápsulas","de":168,"por":84.45,"u":"https://meli.la/31iLWLW","img":"https://http2.mlstatic.com/D_Q_NP_2X_707848-MLA123079157109_122026-AB.webp"},
+    {"c":"Esportes e Fitness","t":"Bicicleta spinning Sagatini Bike Premium – aço reforçado","de":1347,"por":447.88,"u":"https://meli.la/23nyEKh","img":"https://http2.mlstatic.com/D_Q_NP_2X_838058-MLA118848000637_102026-AB.webp"},
+
+    {"c":"Eletrodomésticos","t":"Ventilador de mesa Mondial Super Power 40 cm – 6 pás","de":222.90,"por":149.90,"u":"https://meli.la/1joYvM9","img":"https://http2.mlstatic.com/D_Q_NP_2X_695652-MLA113779119518_072026-AB.webp"},
+    {"c":"Eletrodomésticos","t":"Micro-ondas Electrolux Efficient 23 L – branco","de":659,"por":468.37,"u":"https://meli.la/3163n7G","img":"https://http2.mlstatic.com/D_Q_NP_2X_742060-MLA99449598594_112025-AB.webp"},
+    {"c":"Eletrodomésticos","t":"Extratora de sujeira portátil WAP Spot Cleaner W3","de":948.57,"por":499.90,"u":"https://meli.la/1cc32FS","img":"https://http2.mlstatic.com/D_Q_NP_2X_945436-MLA100025553119_122025-AB.webp"},
+    {"c":"Eletrodomésticos","t":"Aspirador vertical WAP Power Speed Max AZ20 – 1600 W","de":348,"por":197.10,"u":"https://meli.la/1sTHANN","img":"https://http2.mlstatic.com/D_Q_NP_2X_677466-MLA107964958019_032026-AB.webp"}
+  ]
+}
