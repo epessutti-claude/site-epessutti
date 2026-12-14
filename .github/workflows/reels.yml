@@ -51,6 +51,7 @@ jobs:
       - name: Gerar vídeos
         env:
           SO_IDS: ${{ github.event.inputs.ids }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CB_PY: /opt/cb/bin/python
           KK_PY: /opt/kk/bin/python
         run: python tools/render_reels.py

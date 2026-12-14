@@ -34,12 +34,103 @@ def kokoro(lote):
         print("ok:", it["saida"], flush=True)
 
 
+def _dividir(pcm, sr, textos):
+    """Corta a narração inteira nas pausas entre frases (uma parte por texto)."""
+    import numpy as np
+    n = len(textos)
+    if n == 1:
+        return [pcm]
+    q = int(sr * 0.02)
+    quadros = pcm[: len(pcm) // q * q].astype(np.float32).reshape(-1, q)
+    db = 20 * np.log10(np.sqrt((quadros ** 2).mean(axis=1)) / 32768 + 1e-9)
+    voz = np.where(db > db.max() - 35)[0]
+    ini, fim = voz[0], voz[-1]
+    silencio = db < db.max() - 35
+    pausas, i = [], ini
+    while i <= fim:  # trechos de silêncio dentro da fala
+        if silencio[i]:
+            j = i
+            while j <= fim and silencio[j]:
+                j += 1
+            if j - i >= 5:  # 100 ms ou mais
+                pausas.append(((i + j) / 2, j - i))
+            i = j
+        else:
+            i += 1
+    total = sum(len(t) for t in textos)
+    acum, cortes, usadas = 0, [], set()
+    for k in range(n - 1):
+        acum += len(textos[k])
+        alvo = ini + (fim - ini) * acum / total
+        antes = cortes[-1] if cortes else ini
+        cand = [(abs(c - alvo) - 2.5 * d, c) for c, d in pausas if c > antes and c not in usadas]
+        if not cand:
+            raise RuntimeError("não achei pausas suficientes para separar as frases")
+        _, c = min(cand)
+        usadas.add(c)
+        cortes.append(c)
+    limites = [0] + [int(c * q) for c in cortes] + [len(pcm)]
+    return [pcm[limites[k]:limites[k + 1]] for k in range(n)]
+
+
+def gemini(lote):
+    import base64, os, time, urllib.request, urllib.error, wave
+    import numpy as np
+
+    chave = os.environ["GEMINI_API_KEY"]
+    modelos = lote.get("modelos_gemini") or ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    grupos = {}
+    for it in lote["itens"]:
+        grupos.setdefault(it["grupo"], []).append(it)
+    for g, itens in grupos.items():
+        frases = "\n".join(it["texto"] for it in itens)
+        pedido = ("Leia em português do Brasil, com sotaque brasileiro natural, como um apresentador animado "
+                  "de ofertas num vídeo curto de Instagram: ritmo ágil, empolgado, sem exagero. "
+                  "Faça uma pausa curta e clara no fim de cada linha.\n\n" + frases)
+        corpo = json.dumps({"contents": [{"parts": [{"text": pedido}]}],
+                            "generationConfig": {"responseModalities": ["AUDIO"],
+                                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": lote.get("voz_gemini", "Puck")}}}}}).encode()
+        dados, erro = None, None
+        for modelo in modelos:
+            for tentativa in range(2):
+                req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                                             data=corpo, headers={"Content-Type": "application/json", "x-goog-api-key": chave})
+                try:
+                    with urllib.request.urlopen(req, timeout=180) as r:
+                        resp = json.load(r)
+                    parte = resp["candidates"][0]["content"]["parts"][0]["inlineData"]
+                    dados = (base64.b64decode(parte["data"]), parte.get("mimeType", ""))
+                    print(f"gemini {g}: modelo {modelo}", flush=True)
+                    break
+                except urllib.error.HTTPError as e:
+                    erro = f"{modelo}: HTTP {e.code} {e.read()[:300]!r}"
+                    print("gemini falhou:", erro, flush=True)
+                    if e.code == 429 and tentativa == 0:
+                        time.sleep(35)
+                        continue
+                    break
+            if dados:
+                break
+        if not dados:
+            raise RuntimeError(f"Gemini sem áudio para {g}: {erro}")
+        sr = 24000
+        if "rate=" in dados[1]:
+            sr = int(dados[1].split("rate=")[1].split(";")[0])
+        pcm = np.frombuffer(dados[0], dtype=np.int16)
+        for it, pedaco in zip(itens, _dividir(pcm, sr, [it["texto"] for it in itens])):
+            with wave.open(it["saida"], "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+                w.writeframes(pedaco.tobytes())
+            print("ok:", it["saida"], flush=True)
+        time.sleep(22)  # respeita o limite de pedidos por minuto do plano grátis
+
+
 if __name__ == "__main__":
     motor, caminho = sys.argv[1], sys.argv[2]
     with open(caminho, encoding="utf-8") as f:
         lote = json.load(f)
     try:
-        {"chatterbox": chatterbox, "kokoro": kokoro}[motor](lote)
+        {"chatterbox": chatterbox, "kokoro": kokoro, "gemini": gemini}[motor](lote)
     except Exception:
         traceback.print_exc()
         sys.exit(1)

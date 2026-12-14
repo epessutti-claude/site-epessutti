@@ -49,7 +49,8 @@ def ease_back(x):
 
 
 # ---------- voz ----------
-PYS = {"chatterbox": os.environ.get("CB_PY", sys.executable), "kokoro": os.environ.get("KK_PY", sys.executable)}
+VOZ_GEMINI = "Puck"
+PYS = {"chatterbox": os.environ.get("CB_PY", sys.executable), "kokoro": os.environ.get("KK_PY", sys.executable), "gemini": sys.executable}
 
 
 def gerar_vozes(itens, motor, voz, tmp):
@@ -61,14 +62,14 @@ def gerar_vozes(itens, motor, voz, tmp):
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{dur:.2f}", it["bruto"]], check=True)
     else:
         ref = RAIZ / "ofertas" / "videos" / "voz" / "referencia.wav"
-        for m in dict.fromkeys([motor, "kokoro"]):
+        for m in dict.fromkeys([motor, "chatterbox", "kokoro"]):
             falta = [it for it in itens if not os.path.exists(it["bruto"])]
             if not falta:
                 break
             lote = os.path.join(tmp, f"lote-{m}.json")
             with open(lote, "w", encoding="utf-8") as f:
-                json.dump({"ref": str(ref) if ref.exists() else None, "voz": voz,
-                           "itens": [{"texto": it["texto"], "saida": it["bruto"]} for it in falta]}, f, ensure_ascii=False)
+                json.dump({"ref": str(ref) if ref.exists() else None, "voz": voz, "voz_gemini": VOZ_GEMINI,
+                           "itens": [{"texto": it["texto"], "saida": it["bruto"], "grupo": it["grupo"]} for it in falta]}, f, ensure_ascii=False)
             r = subprocess.run([PYS[m], str(RAIZ / "tools" / "tts.py"), m, lote])
             print(f"motor {m}: código {r.returncode}", file=sys.stderr)
         for it in itens:
@@ -291,7 +292,9 @@ def main():
     so = sys.argv[1:] or os.environ.get("SO_IDS", "").split()
     videos = [v for v in roteiros["videos"] if not so or v["id"] in so]
     with tempfile.TemporaryDirectory() as tmp:
-        itens = [{"texto": c["fala"], "wav": os.path.join(tmp, f"{v['id']}-{i}.wav"), "bruto": os.path.join(tmp, f"{v['id']}-{i}.raw.wav")}
+        global VOZ_GEMINI
+        VOZ_GEMINI = roteiros.get("voz_gemini", "Puck")
+        itens = [{"grupo": v["id"], "texto": c["fala"], "wav": os.path.join(tmp, f"{v['id']}-{i}.wav"), "bruto": os.path.join(tmp, f"{v['id']}-{i}.raw.wav")}
                  for v in videos for i, c in enumerate(v["cenas"])]
         duracoes = gerar_vozes(itens, roteiros.get("motor_voz", "kokoro"), roteiros.get("voz", "pm_alex"), tmp)
         for v in videos:
