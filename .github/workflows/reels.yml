@@ -29,14 +29,24 @@ jobs:
           python-version: "3.11"
       - name: Instalar ffmpeg e espeak-ng
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - name: Instalar voz (Kokoro) e bibliotecas
+      - name: Instalar bibliotecas do vídeo
+        run: pip install -q pillow numpy
+      - name: Instalar voz Chatterbox (ambiente próprio)
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9" soundfile pillow numpy
-          pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m venv /opt/cb
+          /opt/cb/bin/pip install -q --upgrade pip
+          /opt/cb/bin/pip install -q chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+          /opt/cb/bin/pip list 2>/dev/null | grep -iE "^(torch|torchaudio|transformers|huggingface|chatterbox|diffusers|safetensors) " || true
+      - name: Instalar voz Kokoro (ambiente próprio, reserva)
+        run: |
+          python -m venv /opt/kk
+          /opt/kk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /opt/kk/bin/pip install -q "kokoro>=0.9" soundfile numpy
       - name: Gerar vídeos
         env:
           SO_IDS: ${{ github.event.inputs.ids }}
+          CB_PY: /opt/cb/bin/python
+          KK_PY: /opt/kk/bin/python
         run: python tools/render_reels.py
       - name: Publicar vídeos no site
         run: |

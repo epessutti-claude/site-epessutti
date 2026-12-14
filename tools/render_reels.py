@@ -49,52 +49,39 @@ def ease_back(x):
 
 
 # ---------- voz ----------
-_pipe = None
-_cb = None
-MOTOR = "kokoro"
+PYS = {"chatterbox": os.environ.get("CB_PY", sys.executable), "kokoro": os.environ.get("KK_PY", sys.executable)}
 
 
-def falar(texto, destino, voz):
-    """Gera um wav 48 kHz mono em destino e devolve a duração em segundos."""
-    bruto = destino + ".raw.wav"
+def gerar_vozes(itens, motor, voz, tmp):
+    """Gera todas as falas do dia num lote só. Tenta o motor escolhido, depois o Kokoro,
+    e por último o espeak-ng para o que faltar. Devolve {saida: duração}."""
     if os.environ.get("SEM_VOZ"):
-        dur = max(1.0, len(texto.split()) * 0.32)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{dur:.2f}", destino], check=True)
-        return dur
-    feito = False
-    if MOTOR == "chatterbox":
-        try:
-            global _cb
-            import torchaudio as ta
-            from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-            if _cb is None:
-                _cb = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-            ref = RAIZ / "ofertas" / "videos" / "voz" / "referencia.wav"
-            extra = {"audio_prompt_path": str(ref)} if ref.exists() else {}
-            wav = _cb.generate(texto, language_id="pt", exaggeration=0.6, cfg_weight=0.4, **extra)
-            ta.save(bruto, wav, _cb.sr)
-            feito = True
-        except Exception as e:
-            print("Chatterbox indisponível:", e, file=sys.stderr)
-    if not feito:
-      try:
-        global _pipe
-        from kokoro import KPipeline
-        import soundfile as sf
-        if _pipe is None:
-            _pipe = KPipeline(lang_code="p")
-        partes = [a.numpy() if hasattr(a, "numpy") else np.asarray(a) for _, _, a in _pipe(texto, voice=voz, speed=1.1)]
-        sf.write(bruto, np.concatenate(partes), 24000)
-        feito = True
-      except Exception as e:  # sem Kokoro: voz sintética simples
-        print("Kokoro indisponível, usando espeak-ng:", e, file=sys.stderr)
-    if not feito:
-        subprocess.run(["espeak-ng", "-v", "pt-br", "-s", "175", "-w", bruto, texto], check=True)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", bruto, "-ar", "48000", "-ac", "1", "-af",
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-14:TP=-1.5",
-                    destino], check=True)
-    with wave.open(destino) as w:
-        return w.getnframes() / w.getframerate()
+        for it in itens:
+            dur = max(1.0, len(it["texto"].split()) * 0.32)
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{dur:.2f}", it["bruto"]], check=True)
+    else:
+        ref = RAIZ / "ofertas" / "videos" / "voz" / "referencia.wav"
+        for m in dict.fromkeys([motor, "kokoro"]):
+            falta = [it for it in itens if not os.path.exists(it["bruto"])]
+            if not falta:
+                break
+            lote = os.path.join(tmp, f"lote-{m}.json")
+            with open(lote, "w", encoding="utf-8") as f:
+                json.dump({"ref": str(ref) if ref.exists() else None, "voz": voz,
+                           "itens": [{"texto": it["texto"], "saida": it["bruto"]} for it in falta]}, f, ensure_ascii=False)
+            r = subprocess.run([PYS[m], str(RAIZ / "tools" / "tts.py"), m, lote])
+            print(f"motor {m}: código {r.returncode}", file=sys.stderr)
+        for it in itens:
+            if not os.path.exists(it["bruto"]):
+                print("usando espeak-ng em:", it["texto"], file=sys.stderr)
+                subprocess.run(["espeak-ng", "-v", "pt-br", "-s", "175", "-w", it["bruto"], it["texto"]], check=True)
+    duracoes = {}
+    for it in itens:
+        filtro = "anull" if os.environ.get("SEM_VOZ") else "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-14:TP=-1.5"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", it["bruto"], "-ar", "48000", "-ac", "1", "-af", filtro, it["wav"]], check=True)
+        with wave.open(it["wav"]) as w:
+            duracoes[it["wav"]] = w.getnframes() / w.getframerate()
+    return duracoes
 
 
 def ler_wav(p):
@@ -172,7 +159,7 @@ def colar(quadro, camada, cx, cy, s=1.0):
 CARD = (130, 280, 950, 1000)  # x0, y0, x1, y1
 
 
-def renderizar(v, voz, tmp):
+def renderizar(v, duracoes, tmp):
     # foto
     if os.environ.get("IMG_LOCAL"):
         prod = Image.open(os.environ["IMG_LOCAL"]).convert("RGBA")
@@ -189,7 +176,7 @@ def renderizar(v, voz, tmp):
     faixas, tempos, t = [], [], 0.0
     for i, c in enumerate(v["cenas"]):
         p = os.path.join(tmp, f"{v['id']}-{i}.wav")
-        d = falar(c["fala"], p, voz)
+        d = duracoes[p]
         faixas.append(ler_wav(p))
         tempos.append((t, t + d))
         t += d + PAUSA
@@ -301,14 +288,14 @@ def renderizar(v, voz, tmp):
 
 def main():
     roteiros = json.loads((RAIZ / "ofertas" / "videos" / "roteiros.json").read_text(encoding="utf-8"))
-    global MOTOR
-    MOTOR = roteiros.get("motor_voz", "kokoro")
     so = sys.argv[1:] or os.environ.get("SO_IDS", "").split()
+    videos = [v for v in roteiros["videos"] if not so or v["id"] in so]
     with tempfile.TemporaryDirectory() as tmp:
-        for v in roteiros["videos"]:
-            if so and v["id"] not in so:
-                continue
-            renderizar(v, roteiros.get("voz", "pm_alex"), tmp)
+        itens = [{"texto": c["fala"], "wav": os.path.join(tmp, f"{v['id']}-{i}.wav"), "bruto": os.path.join(tmp, f"{v['id']}-{i}.raw.wav")}
+                 for v in videos for i, c in enumerate(v["cenas"])]
+        duracoes = gerar_vozes(itens, roteiros.get("motor_voz", "kokoro"), roteiros.get("voz", "pm_alex"), tmp)
+        for v in videos:
+            renderizar(v, duracoes, tmp)
 
 
 if __name__ == "__main__":
