@@ -105,8 +105,9 @@ def retangulo(w, h, r, cor):
 
 def texto_rico(texto, fonte, largura, cor=BRANCO, destaque=AMARELO, contorno=7, entrelinha=6):
     palavras = []
+    texto = texto.replace("R$ ", "R$\u00a7")  # valor nunca quebra de linha
     for i, trecho in enumerate(texto.split("*")):
-        for p in trecho.split():
+        for p in [x.replace("\u00a7", " ") for x in trecho.split()]:
             if palavras and all(ch in "?!.,:;" for ch in p):
                 palavras[-1] = (palavras[-1][0] + p, palavras[-1][1])
             else:
@@ -197,7 +198,7 @@ def renderizar(v, voz, tmp):
         if c["tipo"] == "gancho":
             f = anton(118)
             im, n = texto_rico(c["tela"].upper(), f, 960, contorno=8)
-            while n > 3:
+            while n > 2 and f.size > 80:
                 f = anton(f.size - 8)
                 im, n = texto_rico(c["tela"].upper(), f, 960, contorno=8)
         else:
