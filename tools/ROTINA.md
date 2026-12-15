@@ -1,0 +1,48 @@
+# Rotina diária do Quedômetro
+
+Passo a passo que a tarefa agendada segue todo dia. Tudo em português.
+
+## Repositórios
+- `epessutti-claude/site-epessutti`, branch **gh-pages**: scripts, roteiros e vídeos. Push em `ofertas/videos/roteiros.json` dispara o workflow "Gerar Reels das ofertas", que narra com Gemini e grava `ofertas/videos/out/<id>.mp4`.
+- `quedometro/quedometro.github.io`, branch **main**: o site (https://quedometro.github.io/). Só o `ofertas.json` muda por dia.
+
+## 1. Coletar ofertas (Chrome do usuário, logado no Mercado Livre)
+Para cada categoria, abrir `https://www.mercadolivre.com.br/ofertas?category=<ID>` e rodar `tools/coletar_ml.js` (troque `K`):
+
+| Chave | ID | Categoria no site |
+|---|---|---|
+| games | MLB1144 | Games |
+| brinq | MLB1132 | Colecionáveis (só LEGO, Hot Wheels, Barbie, Funko, Pokémon e afins) |
+| casa | MLB1574 | Casa e Cozinha |
+| cel | MLB1051 | Celulares e Eletrônicos |
+| bel | MLB1246 | Beleza e Cuidado Pessoal |
+| esp | MLB1276 | Esportes e Fitness |
+| ele | MLB5726 | Eletrodomésticos |
+
+Escolher 3 a 5 por categoria (cerca de 30 no total): nota 4,5 ou mais, produto que combina com a categoria, marca conhecida quando possível, sem itens patrocinados (`click1`).
+
+## 2. Links de afiliado
+Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o textarea com as URLs (uma por linha, setter nativo + evento `input`), clicar em **Gerar**. Os links `https://meli.la/...` saem, na mesma ordem, num textarea que contém "meli.la". Conferir: mesma quantidade, nenhum repetido.
+
+Saída do JavaScript: evitar `=` e `?` no texto devolvido (o Chrome bloqueia como "query string") e devolver no máximo ~900 caracteres por vez.
+
+## 3. Site
+Montar `linhas.json` com `[cat_idx, título curto e limpo, de, por, código meli.la, id da imagem]` e rodar:
+`python3 tools/build_ofertas.py linhas.json <ISO com -03:00> ofertas.json` no clone do `quedometro.github.io`, commit e push na `main`. Copiar o mesmo arquivo para `ofertas/ofertas.json` no gh-pages.
+
+## 4. Top 5 e roteiros
+`python3 tools/selecionar.py 5 2` (maior % de desconto, no máximo 2 por categoria). Escrever `ofertas/videos/roteiros.json` no mesmo formato do dia anterior:
+- id `AAAA-MM-DD-slug`; cenas: gancho, preco, texto (% OFF), texto (fato do título), texto "O preço pode mudar *a qualquer momento*", cta "Link na bio";
+- `fala` com números por extenso; só fatos que estão no título ou no preço, nada inventado;
+- legenda com "🔗 Link na bio, na aba <categoria>.", "Preço do dia, pode mudar a qualquer momento." e "#publi Contém link de afiliado.".
+Commit e push no gh-pages (sem `[skip ci]`) e esperar o workflow terminar (`gh run list -R epessutti-claude/site-epessutti`).
+
+Narração: **só Gemini**. Se a cota acabar, publicar só os vídeos que ficaram prontos (no máximo 5). Nunca usar outra voz.
+
+## 5. Publicar no Instagram @quedometro (Chrome)
+Para cada vídeo, do menor desconto para o maior: Postar → enviar o mp4 → **Selecionar corte → Original** (sem isso o Reel sai quadrado) → Avançar → Avançar → colar a legenda → Compartilhar → esperar "Seu reel foi compartilhado". Conferir que o corte ficou 9:16 antes de compartilhar.
+
+## Regras
+- Nunca digitar senha. Se o Mercado Livre ou o Instagram pedirem login, parar e avisar.
+- Não apagar posts sem pedir.
+- No fim, mandar um resumo curto: quantas ofertas no site, quais 5 Reels saíram e qualquer problema.
