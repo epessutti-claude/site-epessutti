@@ -1,191 +1,211 @@
 {
-  "data": "2026-12-14",
-  "voz_gemini": "Puck",
-  "videos": [
+ "data": "2026-12-15",
+ "voz_gemini": "Puck",
+ "videos": [
+  {
+   "id": "2026-12-15-finish",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_793376-MLA95717278188_102025-AB.webp",
+   "de": 107.19,
+   "por": 39.52,
+   "pct": 63,
+   "u": "https://meli.la/1DQLsgN",
+   "cenas": [
     {
-      "id": "2026-12-14-bike-spinning",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_838058-MLA118848000637_102026-AB.webp",
-      "de": 1347,
-      "por": 447.88,
-      "pct": 66,
-      "u": "https://meli.la/23nyEKh",
-      "cenas": [
-        {
-          "tipo": "gancho",
-          "tela": "Bike de spinning por *menos de R$ 450*?",
-          "fala": "Bike de spinning por menos de quatrocentos e cinquenta reais?"
-        },
-        {
-          "tipo": "preco",
-          "tela": "Caiu *R$ 899* de preço",
-          "fala": "Ela saía por mil trezentos e quarenta e sete, e caiu pra quatrocentos e quarenta e oito reais."
-        },
-        {
-          "tipo": "texto",
-          "tela": "*66% OFF* no Mercado Livre",
-          "fala": "São sessenta e seis por cento de desconto, no Mercado Livre."
-        },
-        {
-          "tipo": "texto",
-          "tela": "Aço reforçado pra treinar *em casa*",
-          "fala": "Estrutura de aço reforçado, pra você treinar em casa sem pagar academia."
-        },
-        {
-          "tipo": "texto",
-          "tela": "O preço pode mudar *a qualquer momento*",
-          "fala": "Corre, que esse preço pode mudar a qualquer momento."
-        },
-        {
-          "tipo": "cta",
-          "tela": "Link na bio",
-          "fala": "O link tá na bio!"
-        }
-      ],
-      "legenda": "Bike de spinning por menos de R$ 450? 🚴\n\nA Sagatini Bike Premium saiu de R$ 1.347 por R$ 447,88 no Mercado Livre: 66% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #spinning #treinoemcasa #mercadolivre"
+     "tipo": "gancho",
+     "tela": "Finish pra lava-louças por *menos de R$ 40*",
+     "fala": "Finish pra lava-louças por menos de quarenta reais?"
     },
     {
-      "id": "2026-12-14-galaxy-watch8",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp",
-      "de": 2707,
-      "por": 1079,
-      "pct": 60,
-      "u": "https://meli.la/184UNo5",
-      "cenas": [
-        {
-          "tipo": "gancho",
-          "tela": "Galaxy Watch8 com *60% OFF*?",
-          "fala": "Galaxy Watch oito com sessenta por cento de desconto?"
-        },
-        {
-          "tipo": "preco",
-          "tela": "Economia de *R$ 1.628*",
-          "fala": "De dois mil setecentos e sete, caiu pra mil e setenta e nove reais."
-        },
-        {
-          "tipo": "texto",
-          "tela": "Smartwatch Samsung *com Galaxy AI*",
-          "fala": "É o smartwatch da Samsung, com Galaxy AI, na versão de quarenta milímetros."
-        },
-        {
-          "tipo": "texto",
-          "tela": "O preço pode mudar *a qualquer momento*",
-          "fala": "Corre, que esse preço pode mudar a qualquer momento."
-        },
-        {
-          "tipo": "cta",
-          "tela": "Link na bio",
-          "fala": "O link tá na bio!"
-        }
-      ],
-      "legenda": "Galaxy Watch8 com 60% OFF ⌚\n\nDe R$ 2.707 por R$ 1.079 no Mercado Livre. São R$ 1.628 de economia.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #galaxywatch #samsung #smartwatch"
+     "tipo": "preco",
+     "tela": "Caiu *R$ 67* de preço",
+     "fala": "Saía por cento e sete reais, e caiu pra trinta e nove e cinquenta."
     },
     {
-      "id": "2026-12-14-moto-g06",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
-      "de": 2299,
-      "por": 899.91,
-      "pct": 60,
-      "u": "https://meli.la/2zqQdht",
-      "cenas": [
-        {
-          "tipo": "gancho",
-          "tela": "Celular de 256 GB por *menos de R$ 900*",
-          "fala": "Celular com duzentos e cinquenta e seis giga, por menos de novecentos reais."
-        },
-        {
-          "tipo": "preco",
-          "tela": "Moto G06 com *60% OFF*",
-          "fala": "O Moto G zero seis saía por dois mil duzentos e noventa e nove, e agora tá oitocentos e noventa e nove."
-        },
-        {
-          "tipo": "texto",
-          "tela": "Câmera de *50 MP*",
-          "fala": "Câmera de cinquenta megapixels e espaço de sobra pra fotos e aplicativos."
-        },
-        {
-          "tipo": "texto",
-          "tela": "O preço pode mudar *a qualquer momento*",
-          "fala": "Corre, que esse preço pode mudar a qualquer momento."
-        },
-        {
-          "tipo": "cta",
-          "tela": "Link na bio",
-          "fala": "O link tá na bio!"
-        }
-      ],
-      "legenda": "Celular de 256 GB por menos de R$ 900 📱\n\nO Motorola Moto G06 saiu de R$ 2.299 por R$ 899,91 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #motorola #celularbarato #mercadolivre"
+     "tipo": "texto",
+     "tela": "*63% OFF* no Mercado Livre",
+     "fala": "São sessenta e três por cento de desconto, no Mercado Livre."
     },
     {
-      "id": "2026-12-14-whey-fort",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_703319-MLA123071626071_122026-AB.webp",
-      "de": 373,
-      "por": 180.4,
-      "pct": 51,
-      "u": "https://meli.la/1zJZqmp",
-      "cenas": [
-        {
-          "tipo": "gancho",
-          "tela": "Whey pela *metade do preço*",
-          "fala": "Whey pela metade do preço!"
-        },
-        {
-          "tipo": "texto",
-          "tela": "Whey Fort 3W *Vitafor* 900 g",
-          "fala": "É o Whey Fort três W, da Vitafor, pote de novecentos gramas."
-        },
-        {
-          "tipo": "preco",
-          "tela": "*51% OFF* no Mercado Livre",
-          "fala": "De trezentos e setenta e três, caiu pra cento e oitenta reais."
-        },
-        {
-          "tipo": "texto",
-          "tela": "O preço pode mudar *a qualquer momento*",
-          "fala": "Corre, que esse preço pode mudar a qualquer momento."
-        },
-        {
-          "tipo": "cta",
-          "tela": "Link na bio",
-          "fala": "O link tá na bio!"
-        }
-      ],
-      "legenda": "Whey pela metade do preço 💪\n\nO Whey Fort 3W Vitafor 900 g saiu de R$ 373 por R$ 180,40 no Mercado Livre: 51% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #suplementos #academia"
+     "tipo": "texto",
+     "tela": "*30 tabletes* Powerball",
+     "fala": "São trinta tabletes Powerball na caixa."
     },
     {
-      "id": "2026-12-14-panelas-tuut",
-      "img": "https://http2.mlstatic.com/D_Q_NP_2X_667034-MLA115688477794_092026-AB.webp",
-      "de": 899.99,
-      "por": 459.9,
-      "pct": 48,
-      "u": "https://meli.la/1Mbkcxj",
-      "cenas": [
-        {
-          "tipo": "gancho",
-          "tela": "16 peças de panela por *menos de R$ 460*",
-          "fala": "Dezesseis peças de panela, com grill, por menos de quatrocentos e sessenta reais."
-        },
-        {
-          "tipo": "preco",
-          "tela": "Quase *metade do preço*",
-          "fala": "Saía por novecentos reais, e caiu pra quatrocentos e cinquenta e nove e noventa."
-        },
-        {
-          "tipo": "texto",
-          "tela": "Cerâmica que *funciona na indução*",
-          "fala": "Antiaderente de cerâmica, e funciona até em fogão de indução."
-        },
-        {
-          "tipo": "texto",
-          "tela": "O preço pode mudar *a qualquer momento*",
-          "fala": "Corre, que esse preço pode mudar a qualquer momento."
-        },
-        {
-          "tipo": "cta",
-          "tela": "Link na bio",
-          "fala": "O link tá na bio!"
-        }
-      ],
-      "legenda": "16 peças de panela por menos de R$ 460 🍳\n\nO jogo Tuut Ecoglide com grill saiu de R$ 899,99 por R$ 459,90 no Mercado Livre: 48% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cozinha #panelas #casa"
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
     }
-  ]
+   ],
+   "legenda": "Finish pra lava-louças por menos de R$ 40 🍽️\n\nO Finish Powerball com 30 tabletes saiu de R$ 107,19 por R$ 39,52 no Mercado Livre: 63% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #lavaloucas #casa #mercadolivre"
+  },
+  {
+   "id": "2026-12-15-hidrabene",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_769268-MLB122211069577_112026-AB.webp",
+   "de": 895.9,
+   "por": 268.99,
+   "pct": 69,
+   "u": "https://meli.la/1nHeVHh",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Kit facial de R$ 896 por *menos de R$ 270*",
+     "fala": "Kit de tratamento facial de quase novecentos reais, por menos de duzentos e setenta?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 627* de preço",
+     "fala": "O kit Hidrabene K-Glass saía por oitocentos e noventa e seis reais, e caiu pra duzentos e sessenta e nove."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*69% OFF* no Mercado Livre",
+     "fala": "São sessenta e nove por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Tratamento facial *completo*",
+     "fala": "É o kit completo de tratamento facial."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Kit facial de R$ 896 por menos de R$ 270 ✨\n\nO Kit Hidrabene K-Glass saiu de R$ 895,90 por R$ 268,99 no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #skincare #cuidadofacial #mercadolivre"
+  },
+  {
+   "id": "2026-12-15-omega3",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_882777-MLA99444301404_112025-AB.webp",
+   "de": 229.9,
+   "por": 58.99,
+   "pct": 74,
+   "u": "https://meli.la/2vk7xrt",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Ômega 3 com 120 cápsulas por *menos de R$ 60*",
+     "fala": "Ômega três com cento e vinte cápsulas por menos de sessenta reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 171* de preço",
+     "fala": "O Ômega três da Dark Lab saía por duzentos e trinta reais, e caiu pra cinquenta e nove."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*74% OFF* no Mercado Livre",
+     "fala": "São setenta e quatro por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*EPA e DHA*, da Dark Lab",
+     "fala": "Fórmula com EPA e DHA, da Dark Lab."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Ômega 3 com 120 cápsulas por menos de R$ 60 🐟\n\nO Ômega 3 EPA DHA da Dark Lab saiu de R$ 229,90 por R$ 58,99 no Mercado Livre: 74% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #omega3 #suplementos #mercadolivre"
+  },
+  {
+   "id": "2026-12-15-whey-darklab",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_622912-MLA119411606982_112026-AB.webp",
+   "de": 499.99,
+   "por": 129.99,
+   "pct": 74,
+   "u": "https://meli.la/1qeZ8wd",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Whey de 900 g por *R$ 130*",
+     "fala": "Whey de novecentos gramas por cento e trinta reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 370* de preço",
+     "fala": "O Whey Concentrado da Dark Lab saía por quase quinhentos reais, e caiu pra cento e trinta."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*74% OFF* no Mercado Livre",
+     "fala": "São setenta e quatro por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Refil de 900 g, *sabor morango*",
+     "fala": "É o refil de novecentos gramas, sabor morango."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Whey de 900 g por R$ 130 💪\n\nO Whey Protein Concentrado Dark Lab 900 g saiu de R$ 499,99 por R$ 129,99 no Mercado Livre: 74% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #suplementos #academia"
+  },
+  {
+   "id": "2026-12-15-loreal-inforcer",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_738326-MLA99340260090_112025-AB.webp",
+   "de": 469.16,
+   "por": 108,
+   "pct": 76,
+   "u": "https://meli.la/1Dw2Vtd",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Kit L'Oréal com *76% OFF*?",
+     "fala": "Kit da L'Oréal com setenta e seis por cento de desconto?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 361* de preço",
+     "fala": "O kit Inforcer saía por quatrocentos e sessenta e nove reais, e caiu pra cento e oito."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Por *R$ 108* no Mercado Livre",
+     "fala": "Tá saindo por cento e oito reais, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Shampoo 300 ml + *máscara 250 ml*",
+     "fala": "Vem o shampoo de trezentos mililitros e a máscara de duzentos e cinquenta."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Kit L'Oréal com 76% OFF 💇\n\nO Kit L'Oréal Inforcer (shampoo 300 ml + máscara 250 ml) saiu de R$ 469,16 por R$ 108 no Mercado Livre: 76% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #loreal #cabelo #mercadolivre"
+  }
+ ]
 }
