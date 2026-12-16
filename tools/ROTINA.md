@@ -40,7 +40,15 @@ Commit e push no gh-pages (sem `[skip ci]`) e esperar o workflow terminar (`gh r
 Narração: **só Gemini**. Se a cota acabar, publicar só os vídeos que ficaram prontos (no máximo 5). Nunca usar outra voz.
 
 ## 5. Publicar no Instagram @quedometro (Chrome)
-Para cada vídeo, do menor desconto para o maior: Postar → enviar o mp4 → **Selecionar corte → Original** (sem isso o Reel sai quadrado) → Avançar → Avançar → colar a legenda → Compartilhar → esperar "Seu reel foi compartilhado". Conferir que o corte ficou 9:16 antes de compartilhar.
+**Etapa obrigatória: a rotina só termina depois dos Reels publicados.** Depois que o workflow acabar, faça `git pull` no gh-pages para ter os mp4 em `ofertas/videos/out/`.
+
+Para cada vídeo, do menor desconto para o maior, use `find` para pegar as referências (elas mudam a cada janela) e clique por `ref`, não por coordenada:
+1. Em https://www.instagram.com/quedometro/, link "Postar".
+2. `file_upload` do mp4 no `file-input` que aparece dentro do diálogo "Criar novo post".
+3. Botão "Selecionar corte" → botão "Original" (sem isso o Reel sai quadrado) → "Avançar".
+4. Na tela "Editar", conferir no print que o vídeo está em pé (9:16) → "Avançar".
+5. Clicar no textbox "Adicione uma legenda...", digitar a legenda do roteiro → "Compartilhar".
+6. Esperar ~50 s até aparecer "Seu reel foi compartilhado." → "Concluir".
 
 ## Regras
 - Nunca digitar senha. Se o Mercado Livre ou o Instagram pedirem login, parar e avisar.
