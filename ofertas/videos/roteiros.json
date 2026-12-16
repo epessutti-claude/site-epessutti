@@ -1,34 +1,34 @@
 {
- "data": "2026-12-15",
+ "data": "2026-12-16",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-15-finish",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_793376-MLA95717278188_102025-AB.webp",
-   "de": 107.19,
-   "por": 39.52,
-   "pct": 63,
-   "u": "https://meli.la/1DQLsgN",
+   "id": "2026-12-16-balanca-relaxmedic",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_893907-MLA107580271409_022026-AB.webp",
+   "de": 999.9,
+   "por": 349.96,
+   "pct": 65,
+   "u": "https://meli.la/2cho1W9",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Finish pra lava-louças por *menos de R$ 40*",
-     "fala": "Finish pra lava-louças por menos de quarenta reais?"
+     "tela": "Balança de bioimpedância por *menos de R$ 350*",
+     "fala": "Balança de bioimpedância por menos de trezentos e cinquenta reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 67* de preço",
-     "fala": "Saía por cento e sete reais, e caiu pra trinta e nove e cinquenta."
+     "tela": "Caiu *R$ 650* de preço",
+     "fala": "A balança Relaxmedic saía por novecentos e noventa e nove e noventa, e caiu pra trezentos e quarenta e nove e noventa e seis."
     },
     {
      "tipo": "texto",
-     "tela": "*63% OFF* no Mercado Livre",
-     "fala": "São sessenta e três por cento de desconto, no Mercado Livre."
+     "tela": "*65% OFF* no Mercado Livre",
+     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*30 tabletes* Powerball",
-     "fala": "São trinta tabletes Powerball na caixa."
+     "tela": "*8 sensores*, da Relaxmedic",
+     "fala": "São oito sensores, da Relaxmedic."
     },
     {
      "tipo": "texto",
@@ -41,35 +41,35 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Finish pra lava-louças por menos de R$ 40 🍽️\n\nO Finish Powerball com 30 tabletes saiu de R$ 107,19 por R$ 39,52 no Mercado Livre: 63% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #lavaloucas #casa #mercadolivre"
+   "legenda": "Balança de bioimpedância por menos de R$ 350 ⚖️\n\nA balança de bioimpedância Relaxmedic com 8 sensores saiu de R$ 999,90 por R$ 349,96 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #balanca #bioimpedancia #mercadolivre"
   },
   {
-   "id": "2026-12-15-hidrabene",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_769268-MLB122211069577_112026-AB.webp",
-   "de": 895.9,
-   "por": 268.99,
-   "pct": 69,
-   "u": "https://meli.la/1nHeVHh",
+   "id": "2026-12-16-frigideira-ceramica",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_851612-MLA115902375529_082026-AB.webp",
+   "de": 149.9,
+   "por": 50.96,
+   "pct": 66,
+   "u": "https://meli.la/1GKVh8s",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Kit facial de R$ 896 por *menos de R$ 270*",
-     "fala": "Kit de tratamento facial de quase novecentos reais, por menos de duzentos e setenta?"
+     "tela": "Frigideira cerâmica por *menos de R$ 51*",
+     "fala": "Frigideira cerâmica antiaderente por menos de cinquenta e um reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 627* de preço",
-     "fala": "O kit Hidrabene K-Glass saía por oitocentos e noventa e seis reais, e caiu pra duzentos e sessenta e nove."
+     "tela": "Caiu *R$ 99* de preço",
+     "fala": "Saía por cento e quarenta e nove e noventa, e caiu pra cinquenta e noventa e seis."
     },
     {
      "tipo": "texto",
-     "tela": "*69% OFF* no Mercado Livre",
-     "fala": "São sessenta e nove por cento de desconto, no Mercado Livre."
+     "tela": "*66% OFF* no Mercado Livre",
+     "fala": "São sessenta e seis por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Tratamento facial *completo*",
-     "fala": "É o kit completo de tratamento facial."
+     "tela": "*24 cm*, compatível com indução",
+     "fala": "Tem vinte e quatro centímetros e é compatível com indução."
     },
     {
      "tipo": "texto",
@@ -82,35 +82,35 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Kit facial de R$ 896 por menos de R$ 270 ✨\n\nO Kit Hidrabene K-Glass saiu de R$ 895,90 por R$ 268,99 no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #skincare #cuidadofacial #mercadolivre"
+   "legenda": "Frigideira cerâmica por menos de R$ 51 🍳\n\nA frigideira cerâmica antiaderente de 24 cm, compatível com indução, saiu de R$ 149,90 por R$ 50,96 no Mercado Livre: 66% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cozinha #frigideira #casa #mercadolivre"
   },
   {
-   "id": "2026-12-15-omega3",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_882777-MLA99444301404_112025-AB.webp",
-   "de": 229.9,
-   "por": 58.99,
-   "pct": 74,
-   "u": "https://meli.la/2vk7xrt",
+   "id": "2026-12-16-headset-olafvi",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_771823-MLA101900722123_122025-AB.webp",
+   "de": 740.46,
+   "por": 231.4,
+   "pct": 68,
+   "u": "https://meli.la/2YPSqi8",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Ômega 3 com 120 cápsulas por *menos de R$ 60*",
-     "fala": "Ômega três com cento e vinte cápsulas por menos de sessenta reais?"
+     "tela": "Headset gamer sem fio por *R$ 231,40*",
+     "fala": "Headset gamer sem fio por duzentos e trinta e um e quarenta?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 171* de preço",
-     "fala": "O Ômega três da Dark Lab saía por duzentos e trinta reais, e caiu pra cinquenta e nove."
+     "tela": "Caiu *R$ 509* de preço",
+     "fala": "O headset Olafvi saía por setecentos e quarenta reais, e caiu pra duzentos e trinta e um e quarenta."
     },
     {
      "tipo": "texto",
-     "tela": "*74% OFF* no Mercado Livre",
-     "fala": "São setenta e quatro por cento de desconto, no Mercado Livre."
+     "tela": "*68% OFF* no Mercado Livre",
+     "fala": "São sessenta e oito por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*EPA e DHA*, da Dark Lab",
-     "fala": "Fórmula com EPA e DHA, da Dark Lab."
+     "tela": "*2.4G e Bluetooth 5.3*, com microfone",
+     "fala": "Conecta por dois ponto quatro G ou Bluetooth cinco ponto três, e tem microfone."
     },
     {
      "tipo": "texto",
@@ -123,35 +123,35 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Ômega 3 com 120 cápsulas por menos de R$ 60 🐟\n\nO Ômega 3 EPA DHA da Dark Lab saiu de R$ 229,90 por R$ 58,99 no Mercado Livre: 74% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #omega3 #suplementos #mercadolivre"
+   "legenda": "Headset gamer sem fio por R$ 231,40 🎧\n\nO headset gamer sem fio Olafvi (2.4G e Bluetooth 5.3, com microfone) saiu de R$ 740,46 por R$ 231,40 no Mercado Livre: 68% OFF.\n\n🔗 Link na bio, na aba Games.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #games #headset #gamer #mercadolivre"
   },
   {
-   "id": "2026-12-15-whey-darklab",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_622912-MLA119411606982_112026-AB.webp",
-   "de": 499.99,
-   "por": 129.99,
-   "pct": 74,
-   "u": "https://meli.la/1qeZ8wd",
+   "id": "2026-12-16-pisca-natal",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_963317-MLA117106994658_102026-AB.webp",
+   "de": 299.9,
+   "por": 78.9,
+   "pct": 73,
+   "u": "https://meli.la/1HvCTNr",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Whey de 900 g por *R$ 130*",
-     "fala": "Whey de novecentos gramas por cento e trinta reais?"
+     "tela": "Pisca-pisca de Natal de 50 m por *R$ 78,90*",
+     "fala": "Pisca-pisca de Natal de cinquenta metros por setenta e oito e noventa?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 370* de preço",
-     "fala": "O Whey Concentrado da Dark Lab saía por quase quinhentos reais, e caiu pra cento e trinta."
+     "tela": "Caiu *R$ 221* de preço",
+     "fala": "Saía por duzentos e noventa e nove e noventa, e caiu pra setenta e oito e noventa."
     },
     {
      "tipo": "texto",
-     "tela": "*74% OFF* no Mercado Livre",
-     "fala": "São setenta e quatro por cento de desconto, no Mercado Livre."
+     "tela": "*73% OFF* no Mercado Livre",
+     "fala": "São setenta e três por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Refil de 900 g, *sabor morango*",
-     "fala": "É o refil de novecentos gramas, sabor morango."
+     "tela": "*500 LEDs* e 8 funções",
+     "fala": "São quinhentos LEDs, branco quente, com oito funções."
     },
     {
      "tipo": "texto",
@@ -164,35 +164,35 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Whey de 900 g por R$ 130 💪\n\nO Whey Protein Concentrado Dark Lab 900 g saiu de R$ 499,99 por R$ 129,99 no Mercado Livre: 74% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #suplementos #academia"
+   "legenda": "Pisca-pisca de Natal de 50 m por R$ 78,90 🎄\n\nO cordão pisca-pisca de 50 m com 500 LEDs branco quente e 8 funções saiu de R$ 299,90 por R$ 78,90 no Mercado Livre: 73% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natal #decoracao #piscapisca #mercadolivre"
   },
   {
-   "id": "2026-12-15-loreal-inforcer",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_738326-MLA99340260090_112025-AB.webp",
-   "de": 469.16,
-   "por": 108,
-   "pct": 76,
-   "u": "https://meli.la/1Dw2Vtd",
+   "id": "2026-12-16-vans-knu-skool",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_949538-MLB118659796676_102026-AB.webp",
+   "de": 449.9,
+   "por": 99.9,
+   "pct": 77,
+   "u": "https://meli.la/2M9HXE9",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Kit L'Oréal com *76% OFF*?",
-     "fala": "Kit da L'Oréal com setenta e seis por cento de desconto?"
+     "tela": "Tênis Vans Knu Skool por *R$ 99,90*",
+     "fala": "Tênis Vans Knu Skool por noventa e nove e noventa?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 361* de preço",
-     "fala": "O kit Inforcer saía por quatrocentos e sessenta e nove reais, e caiu pra cento e oito."
+     "tela": "Caiu *R$ 350* de preço",
+     "fala": "Saía por quatrocentos e quarenta e nove e noventa, e caiu pra noventa e nove e noventa."
     },
     {
      "tipo": "texto",
-     "tela": "Por *R$ 108* no Mercado Livre",
-     "fala": "Tá saindo por cento e oito reais, no Mercado Livre."
+     "tela": "*77% OFF* no Mercado Livre",
+     "fala": "São setenta e sete por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Shampoo 300 ml + *máscara 250 ml*",
-     "fala": "Vem o shampoo de trezentos mililitros e a máscara de duzentos e cinquenta."
+     "tela": "Cor *navy e branco*",
+     "fala": "Na cor navy com branco."
     },
     {
      "tipo": "texto",
@@ -205,7 +205,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Kit L'Oréal com 76% OFF 💇\n\nO Kit L'Oréal Inforcer (shampoo 300 ml + máscara 250 ml) saiu de R$ 469,16 por R$ 108 no Mercado Livre: 76% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #loreal #cabelo #mercadolivre"
+   "legenda": "Tênis Vans Knu Skool por R$ 99,90 👟\n\nO tênis Vans Knu Skool navy e branco saiu de R$ 449,90 por R$ 99,90 no Mercado Livre: 77% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #vans #tenis #estilo #mercadolivre"
   }
  ]
 }
