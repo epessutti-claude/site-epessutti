@@ -29,13 +29,12 @@ grey=cv2.morphologyEx(grey,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
 for x in range(1340,1383):
     ys=np.where(grey[:,x])[0]
     if len(ys): grey[ys.min():1760,x]=1
-right=np.zeros((Hh,Ww),bool)
-V=hsv[...,2]
-for y in range(1666,1765):
-    xs=[x for x in range(1374,1400) if V[y,x]<115]
-    if xs: right[y,xs[0]:]=True
-occP=(xx<=1361)|right|(grey>0)
-lay,bP=place(pp,55,1373,1655,occP); base.alpha_composite(lay); print('pippin',bP)
+blue=np.zeros((Hh,Ww),np.uint8)
+cv2.fillPoly(blue,[np.array([(1330,1630),(1356,1630),(1359,1650),(1361,1658),(1361,1664),(1356,1666),(1359,1669),(1361,1675),(1362,1682),(1364,1689),(1366,1700),(1366,1760),(1330,1760)],np.int32)],1)
+laugh=np.zeros((Hh,Ww),np.uint8)
+cv2.fillPoly(laugh,[np.array([(1400,1666),(1392,1667),(1387,1668),(1385,1669),(1384,1672),(1384,1677),(1384,1685),(1386,1694),(1387,1700),(1384,1705),(1381,1710),(1379,1720),(1379,1760),(1460,1760),(1460,1666)],np.int32)],1)
+occP=(blue>0)|(laugh>0)|(grey>0)
+lay,bP=place(pp,52,1377,1640,occP); base.alpha_composite(lay); print('pippin',bP)
 # ---------------- Caju atrás da barraca ----------------
 cj=Image.open('/home/claude/pelo/caju_clean.png')
 occC=(yy>=1492)|((xx>=1048)&(xx<=1053))|((xx>=1078)&(xx<=1083))
