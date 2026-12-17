@@ -1,34 +1,34 @@
 {
- "data": "2026-12-16",
+ "data": "2026-12-17",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-16-balanca-relaxmedic",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_893907-MLA107580271409_022026-AB.webp",
-   "de": 999.9,
-   "por": 349.96,
-   "pct": 65,
-   "u": "https://meli.la/2cho1W9",
+   "id": "2026-12-17-panelas-vitrex",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_880380-MLA112602247810_062026-AB.webp",
+   "de": 699,
+   "por": 275.91,
+   "pct": 60,
+   "u": "https://meli.la/2LLigC3",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Balança de bioimpedância por *menos de R$ 350*",
-     "fala": "Balança de bioimpedância por menos de trezentos e cinquenta reais?"
+     "tela": "Jogo de panelas cerâmico por *menos de R$ 276*",
+     "fala": "Jogo de panelas cerâmico por menos de duzentos e setenta e seis reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 650* de preço",
-     "fala": "A balança Relaxmedic saía por novecentos e noventa e nove e noventa, e caiu pra trezentos e quarenta e nove e noventa e seis."
+     "tela": "Caiu *R$ 423* de preço",
+     "fala": "O jogo Vitrex Ecoglid saía por seiscentos e noventa e nove, e caiu pra duzentos e setenta e cinco e noventa e um."
     },
     {
      "tipo": "texto",
-     "tela": "*65% OFF* no Mercado Livre",
-     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
+     "tela": "*60% OFF* no Mercado Livre",
+     "fala": "São sessenta por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*8 sensores*, da Relaxmedic",
-     "fala": "São oito sensores, da Relaxmedic."
+     "tela": "*5 peças*, para indução",
+     "fala": "São cinco peças, que funcionam em fogão de indução."
     },
     {
      "tipo": "texto",
@@ -41,133 +41,11 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Balança de bioimpedância por menos de R$ 350 ⚖️\n\nA balança de bioimpedância Relaxmedic com 8 sensores saiu de R$ 999,90 por R$ 349,96 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #balanca #bioimpedancia #mercadolivre"
+   "legenda": "Jogo de panelas cerâmico por menos de R$ 276 🍲\n\nO jogo de panelas cerâmico Vitrex Ecoglid, 5 peças, para indução, saiu de R$ 699 por R$ 275,91 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #panelas #cozinha #mercadolivre"
   },
   {
-   "id": "2026-12-16-frigideira-ceramica",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_851612-MLA115902375529_082026-AB.webp",
-   "de": 149.9,
-   "por": 50.96,
-   "pct": 66,
-   "u": "https://meli.la/1GKVh8s",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Frigideira cerâmica por *menos de R$ 51*",
-     "fala": "Frigideira cerâmica antiaderente por menos de cinquenta e um reais?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 99* de preço",
-     "fala": "Saía por cento e quarenta e nove e noventa, e caiu pra cinquenta e noventa e seis."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*66% OFF* no Mercado Livre",
-     "fala": "São sessenta e seis por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*24 cm*, compatível com indução",
-     "fala": "Tem vinte e quatro centímetros e é compatível com indução."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Frigideira cerâmica por menos de R$ 51 🍳\n\nA frigideira cerâmica antiaderente de 24 cm, compatível com indução, saiu de R$ 149,90 por R$ 50,96 no Mercado Livre: 66% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cozinha #frigideira #casa #mercadolivre"
-  },
-  {
-   "id": "2026-12-16-headset-olafvi",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_771823-MLA101900722123_122025-AB.webp",
-   "de": 740.46,
-   "por": 231.4,
-   "pct": 68,
-   "u": "https://meli.la/2YPSqi8",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Headset gamer sem fio por *R$ 231,40*",
-     "fala": "Headset gamer sem fio por duzentos e trinta e um e quarenta?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 509* de preço",
-     "fala": "O headset Olafvi saía por setecentos e quarenta reais, e caiu pra duzentos e trinta e um e quarenta."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*68% OFF* no Mercado Livre",
-     "fala": "São sessenta e oito por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*2.4G e Bluetooth 5.3*, com microfone",
-     "fala": "Conecta por dois ponto quatro G ou Bluetooth cinco ponto três, e tem microfone."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Headset gamer sem fio por R$ 231,40 🎧\n\nO headset gamer sem fio Olafvi (2.4G e Bluetooth 5.3, com microfone) saiu de R$ 740,46 por R$ 231,40 no Mercado Livre: 68% OFF.\n\n🔗 Link na bio, na aba Games.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #games #headset #gamer #mercadolivre"
-  },
-  {
-   "id": "2026-12-16-pisca-natal",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_963317-MLA117106994658_102026-AB.webp",
-   "de": 299.9,
-   "por": 78.9,
-   "pct": 73,
-   "u": "https://meli.la/1HvCTNr",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Pisca-pisca de Natal de 50 m por *R$ 78,90*",
-     "fala": "Pisca-pisca de Natal de cinquenta metros por setenta e oito e noventa?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 221* de preço",
-     "fala": "Saía por duzentos e noventa e nove e noventa, e caiu pra setenta e oito e noventa."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*73% OFF* no Mercado Livre",
-     "fala": "São setenta e três por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*500 LEDs* e 8 funções",
-     "fala": "São quinhentos LEDs, branco quente, com oito funções."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Pisca-pisca de Natal de 50 m por R$ 78,90 🎄\n\nO cordão pisca-pisca de 50 m com 500 LEDs branco quente e 8 funções saiu de R$ 299,90 por R$ 78,90 no Mercado Livre: 73% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natal #decoracao #piscapisca #mercadolivre"
-  },
-  {
-   "id": "2026-12-16-vans-knu-skool",
+   "id": "2026-12-17-vans-continua",
+   "ml_id": "MLB7898237028",
    "img": "https://http2.mlstatic.com/D_Q_NP_2X_949538-MLB118659796676_102026-AB.webp",
    "de": 449.9,
    "por": 99.9,
@@ -176,28 +54,28 @@
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Tênis Vans Knu Skool por *R$ 99,90*",
-     "fala": "Tênis Vans Knu Skool por noventa e nove e noventa?"
+     "tela": "O Vans Knu Skool *continua R$ 99,90*",
+     "fala": "O tênis Vans Knu Skool continua por noventa e nove e noventa!"
     },
     {
      "tipo": "preco",
      "tela": "Caiu *R$ 350* de preço",
-     "fala": "Saía por quatrocentos e quarenta e nove e noventa, e caiu pra noventa e nove e noventa."
+     "fala": "Saía por quatrocentos e quarenta e nove e noventa, e hoje ainda tá por noventa e nove e noventa."
     },
     {
      "tipo": "texto",
      "tela": "*77% OFF* no Mercado Livre",
-     "fala": "São setenta e sete por cento de desconto, no Mercado Livre."
+     "fala": "Continua com setenta e sete por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Cor *navy e branco*",
-     "fala": "Na cor navy com branco."
+     "tela": "Preço *conferido hoje*",
+     "fala": "A gente conferiu hoje, e o preço continua o mesmo."
     },
     {
      "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+     "tela": "Pode acabar *a qualquer momento*",
+     "fala": "Mas pode acabar a qualquer momento, então corre."
     },
     {
      "tipo": "cta",
@@ -205,7 +83,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Tênis Vans Knu Skool por R$ 99,90 👟\n\nO tênis Vans Knu Skool navy e branco saiu de R$ 449,90 por R$ 99,90 no Mercado Livre: 77% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #vans #tenis #estilo #mercadolivre"
+   "legenda": "O Vans Knu Skool continua por R$ 99,90 hoje 👟\n\nConferimos hoje (17/12): o tênis Vans Knu Skool navy e branco segue de R$ 449,90 por R$ 99,90 no Mercado Livre, 77% OFF. Mas esse preço pode acabar a qualquer momento.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #vans #tenis #mercadolivre"
   }
  ]
 }
