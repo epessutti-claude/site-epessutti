@@ -257,8 +257,12 @@ def renderizar(v, duracoes, tmp):
     preco_velho = Image.new("RGBA", (int(velho.getlength(brl(v["de"]))) + 20, 90), (0, 0, 0, 0))
     ImageDraw.Draw(preco_velho).text((10, 8), brl(v["de"]), font=velho, fill=MUTE)
     novo = archivo(128)
-    preco_novo = Image.new("RGBA", (int(novo.getlength(brl(v["por"]))) + 40, 200), (0, 0, 0, 0))
+    pix = mont(48, "ExtraBold") if v.get("pix") else None  # preço só vale pagando no Pix
+    lp = int(novo.getlength(brl(v["por"])))
+    preco_novo = Image.new("RGBA", (lp + 40 + (int(pix.getlength(" no Pix")) + 10 if pix else 0), 200), (0, 0, 0, 0))
     ImageDraw.Draw(preco_novo).text((20, 10), brl(v["por"]), font=novo, fill=VERDE)
+    if pix:
+        ImageDraw.Draw(preco_novo).text((20 + lp + 10, 150), "no Pix", font=pix, fill=BRANCO, anchor="ls")
     preco_novo = sombra(preco_novo, 12, 150, 8)
     bloco_cta = retangulo(820, 200, 48, CORAL)
     ImageDraw.Draw(bloco_cta).text((410, 102), "LINK NA BIO", font=archivo(104), fill=BRANCO, anchor="mm")

@@ -23,6 +23,12 @@ Escolher 3 a 5 por categoria (cerca de 30 no total): nota 4,5 ou mais, produto q
 
 **Sem repetir o dia anterior:** antes de escolher, ler o `ofertas.json` atual do `quedometro.github.io` (é a lista de ontem) e descartar qualquer produto que já esteja nele (mesmo produto, mesma foto ou mesmo código MLB). O `build_ofertas.py` confere isso e para com erro se sobrar algum repetido.
 
+### Preço só no Pix
+Muitos cards da página de ofertas mostram o preço **no Pix** (no cartão sai mais caro). O `coletar_ml.js` marca isso como `pix` e a listagem mostra "PIX" ao lado do preço. Nesses itens:
+- em `linhas.json`, a 8ª coluna é `true` (o site mostra "no Pix" ao lado do preço);
+- no roteiro, copie `"pix": true` para o vídeo (o gerador escreve "no Pix" ao lado do preço) e diga "no Pix" na fala e na legenda (ex.: "por R$ 673,98 no Pix").
+Nunca apresente preço de Pix como preço normal.
+
 ## 2. Links de afiliado
 Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o textarea com as URLs (uma por linha, setter nativo + evento `input`), clicar em **Gerar**. Os links `https://meli.la/...` saem, na mesma ordem, num textarea que contém "meli.la". Conferir: mesma quantidade, nenhum repetido.
 

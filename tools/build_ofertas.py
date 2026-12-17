@@ -1,5 +1,6 @@
-"""Monta ofertas.json a partir de linhas [cat_idx, titulo, de, por, codigo_meli_la, id_imagem, url_ou_id_ML].
+"""Monta ofertas.json a partir de linhas [cat_idx, titulo, de, por, codigo_meli_la, id_imagem, url_ou_id_ML, pix].
 A 7ª coluna (URL do produto no Mercado Livre ou o código MLB) é opcional, mas recomendada.
+A 8ª (true/false) diz se o preço "por" só vale pagando no Pix: o card mostra "no Pix".
 
 Uso: python3 build_ofertas.py linhas.json 2026-12-15T09:50:00-03:00 saida.json
 
@@ -41,6 +42,7 @@ for r in R:
     c,t,de,por,u,im=r[:6]
     o={"c":CATS[c],"t":t,"de":de,"por":por,"u":"https://meli.la/"+u,"img":img(im)}
     if len(r)>6 and ml_id(r[6]): o["id"]=ml_id(r[6])
+    if len(r)>7 and r[7]: o["pix"]=True
     ofertas.append(o)
 d={"atualizado":sys.argv[2],"categorias":CATS,"ofertas":ofertas}
 json.dump(d,open(saida,"w"),ensure_ascii=False,indent=1); print("ok",len(R))
