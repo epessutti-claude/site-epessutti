@@ -21,18 +21,20 @@ Para cada categoria, abrir `https://www.mercadolivre.com.br/ofertas?category=<ID
 
 Escolher 3 a 5 por categoria (cerca de 30 no total): nota 4,5 ou mais, produto que combina com a categoria, marca conhecida quando possível, sem itens patrocinados (`click1`).
 
+**Sem repetir o dia anterior:** antes de escolher, ler o `ofertas.json` atual do `quedometro.github.io` (é a lista de ontem) e descartar qualquer produto que já esteja nele (mesmo produto, mesma foto ou mesmo código MLB). O `build_ofertas.py` confere isso e para com erro se sobrar algum repetido.
+
 ## 2. Links de afiliado
 Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o textarea com as URLs (uma por linha, setter nativo + evento `input`), clicar em **Gerar**. Os links `https://meli.la/...` saem, na mesma ordem, num textarea que contém "meli.la". Conferir: mesma quantidade, nenhum repetido.
 
 Saída do JavaScript: evitar `=` e `?` no texto devolvido (o Chrome bloqueia como "query string") e devolver no máximo ~900 caracteres por vez.
 
 ## 3. Site
-Montar `linhas.json` com `[cat_idx, título curto e limpo, de, por, código meli.la, id da imagem]` e rodar:
+Montar `linhas.json` com `[cat_idx, título curto e limpo, de, por, código meli.la, id da imagem, URL do produto no ML]` e rodar:
 `python3 tools/build_ofertas.py linhas.json <ISO com -03:00> ofertas.json` no clone do `quedometro.github.io`, commit e push na `main`. Copiar o mesmo arquivo para `ofertas/ofertas.json` no gh-pages.
 
 ## 4. Top 5 e roteiros
-`python3 tools/selecionar.py 5 2` (maior % de desconto, no máximo 2 por categoria). Escrever `ofertas/videos/roteiros.json` no mesmo formato do dia anterior:
-- id `AAAA-MM-DD-slug`; cenas: gancho, preco, texto (% OFF), texto (fato do título), texto "O preço pode mudar *a qualquer momento*", cta "Link na bio";
+`python3 tools/selecionar.py 5 2` (maior % de desconto, no máximo 2 por categoria; já pula qualquer produto que virou Reel nos últimos 7 dias). Escrever `ofertas/videos/roteiros.json` no mesmo formato do dia anterior:
+- id `AAAA-MM-DD-slug`; copiar o `id` da oferta (código MLB) para o campo `ml_id` do vídeo; cenas: gancho, preco, texto (% OFF), texto (fato do título), texto "O preço pode mudar *a qualquer momento*", cta "Link na bio";
 - `fala` com números por extenso; só fatos que estão no título ou no preço, nada inventado;
 - legenda com "🔗 Link na bio, na aba <categoria>.", "Preço do dia, pode mudar a qualquer momento." e "#publi Contém link de afiliado.".
 Commit e push no gh-pages (sem `[skip ci]`) e esperar o workflow terminar (`gh run list -R epessutti-claude/site-epessutti`).
@@ -53,4 +55,5 @@ Para cada vídeo, do menor desconto para o maior, use `find` para pegar as refer
 ## Regras
 - Nunca digitar senha. Se o Mercado Livre ou o Instagram pedirem login, parar e avisar.
 - Não apagar posts sem pedir.
+- Nunca repetir no site produto da lista do dia anterior, nem em Reel produto que já virou Reel nos últimos 7 dias.
 - No fim, mandar um resumo curto: quantas ofertas no site, quais 5 Reels saíram e qualquer problema.

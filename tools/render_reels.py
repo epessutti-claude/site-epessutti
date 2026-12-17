@@ -11,18 +11,26 @@ Variáveis para teste local: SEM_VOZ=1 (silêncio no lugar da voz), IMG_LOCAL=ar
 """
 import io, json, os, pathlib, subprocess, sys, tempfile, urllib.request, wave
 import numpy as np
-from PIL import Image, ImageChops, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FONTES = RAIZ / "tools" / "fonts"
-SAIDA = RAIZ / "ofertas" / "videos" / "out"
+SAIDA = pathlib.Path(os.environ.get("SAIDA_DIR") or RAIZ / "ofertas" / "videos" / "out")
+LOGO = RAIZ / "tools" / "marca" / "logo.png"
 W, H, FPS = 1080, 1920, 30
-AZUL, AZUL2, AMARELO, TINTA, BRANCO = (35, 70, 255), (14, 34, 170), (255, 212, 0), (18, 19, 26), (255, 255, 255)
+# cores da marca Quedômetro (as mesmas do site quedometro.github.io)
+INK, INK2, CORAL, VERDE, MUTE, LINHA = (20, 22, 26), (29, 32, 38), (255, 74, 43), (25, 195, 125), (168, 172, 182), (44, 48, 56)
+TINTA, BRANCO = INK, (255, 255, 255)
+AMARELO = CORAL  # destaque
 PAUSA, CAUDA = 0.14, 1.0  # segundos entre falas e depois da última
 
 
 def anton(t):
     return ImageFont.truetype(str(FONTES / "Anton-Regular.ttf"), t)
+
+
+def archivo(t):
+    return ImageFont.truetype(str(FONTES / "ArchivoBlack-Regular.ttf"), t)
 
 
 def mont(t, peso="Black"):
@@ -87,14 +95,52 @@ def ler_wav(p):
 
 # ---------- imagens fixas ----------
 def fundo():
+    """Fundo escuro da marca: grafite com grade discreta de gráfico e a linha de queda em coral."""
     y = np.linspace(0, 1, H)[:, None, None]
-    g = (np.array(AZUL) * (1 - y) + np.array(AZUL2) * y) * np.ones((1, W, 1))
+    g = (np.array(INK2) * (1 - y) + np.array((12, 13, 16)) * y) * np.ones((1, W, 1))
     yy, xx = np.mgrid[0:H, 0:W]
-    listras = ((xx + yy) // 60) % 2 == 0
-    g[listras] += 6
-    brilho = np.exp(-(((xx - W / 2) / 520) ** 2 + ((yy - 700) / 520) ** 2))[..., None] * 40
-    g = np.clip(g + brilho, 0, 255).astype(np.uint8)
-    return Image.fromarray(g, "RGB").convert("RGBA")
+    brilho = np.exp(-(((xx - W / 2) / 620) ** 2 + ((yy - 640) / 560) ** 2))[..., None]
+    g = g + brilho * (np.array(CORAL) - g) * 0.10
+    im = Image.fromarray(np.clip(g, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(camada)
+    for x in range(0, W + 1, 90):
+        d.line((x, 0, x, H), fill=LINHA + (90,), width=1)
+    for yv in range(30, H, 90):
+        d.line((0, yv, W, yv), fill=LINHA + (90,), width=1)
+    # gráfico de queda (motivo do logo) atravessando a parte de baixo
+    pts = [(-20, 1180), (180, 1240), (300, 1200), (470, 1420), (600, 1370), (790, 1640), (900, 1600), (1100, 1860)]
+    d.line(pts, fill=CORAL + (60,), width=10, joint="curve")
+    d.polygon([(1100, 1860), (1010, 1880), (1080, 1790)], fill=CORAL + (60,))
+    im.alpha_composite(camada)
+    return im
+
+
+def marca():
+    """Logo + nome, como no topo do site."""
+    logo = Image.open(LOGO).convert("RGBA").resize((92, 92), Image.LANCZOS)
+    m = Image.new("L", (92, 92), 0)
+    ImageDraw.Draw(m).ellipse((0, 0, 91, 91), fill=255)
+    logo.putalpha(ImageChops.multiply(logo.getchannel("A"), m))
+    f = archivo(54)
+    nome = "quedômetro"
+    w = 92 + 22 + int(f.getlength(nome))
+    im = Image.new("RGBA", (w, 100), (0, 0, 0, 0))
+    im.paste(logo, (0, 4), logo)
+    ImageDraw.Draw(im).text((114, 50), nome, font=f, fill=BRANCO, anchor="lm")
+    return im
+
+
+def sombra(camada, raio=14, opac=150, dy=8):
+    """Devolve a camada com uma sombra suave por baixo (no lugar do contorno preto)."""
+    a = camada.getchannel("A").point(lambda v: v * opac // 255)
+    sh = Image.new("RGBA", (camada.width + raio * 4, camada.height + raio * 4 + dy), (0, 0, 0, 0))
+    preta = Image.new("RGBA", camada.size, (0, 0, 0, 255))
+    preta.putalpha(a)
+    sh.paste(preta, (raio * 2, raio * 2 + dy), preta)
+    sh = sh.filter(ImageFilter.GaussianBlur(raio))
+    sh.alpha_composite(camada, (raio * 2, raio * 2))
+    return sh
 
 
 def retangulo(w, h, r, cor):
@@ -130,18 +176,18 @@ def texto_rico(texto, fonte, largura, cor=BRANCO, destaque=AMARELO, contorno=7, 
     for i, (ps, lg) in enumerate(linhas):
         x, y = (im.width - lg) / 2, contorno * 2 + i * alt
         for p, d, lp in ps:
-            dr.text((x, y), p, font=fonte, fill=destaque if d else cor, stroke_width=contorno, stroke_fill=(0, 0, 0))
+            dr.text((x, y), p, font=fonte, fill=destaque if d else cor)
             x += lp + esp
-    return im, len(linhas)
+    return sombra(im, 10, 140, 6), len(linhas)
 
 
 def selo(pct):
-    f = anton(120)
+    f = archivo(92)
     t = f"-{pct}%"
     w = int(f.getlength(t)) + 70
-    im = retangulo(w, 170, 34, AMARELO)
-    ImageDraw.Draw(im).text((w / 2, 88), t, font=f, fill=TINTA, anchor="mm")
-    return im.rotate(8, resample=Image.BICUBIC, expand=True)
+    im = retangulo(w, 150, 34, CORAL)
+    ImageDraw.Draw(im).text((w / 2, 78), t, font=f, fill=BRANCO, anchor="mm")
+    return sombra(im.rotate(6, resample=Image.BICUBIC, expand=True), 16, 170, 10)
 
 
 def colar(quadro, camada, cx, cy, s=1.0):
@@ -189,31 +235,36 @@ def renderizar(v, duracoes, tmp):
 
     # camadas
     base = fundo()
-    etiqueta = retangulo(500, 76, 38, (255, 255, 255, 40))
-    ImageDraw.Draw(etiqueta).text((250, 39), "OFERTA DO DIA", font=mont(34, "ExtraBold"), fill=BRANCO, anchor="mm")
-    colar(base, etiqueta, W / 2, 190)
+    colar(base, marca(), W / 2, 122)
+    cart_sombra = sombra(retangulo(CARD[2] - CARD[0], CARD[3] - CARD[1], 44, (255, 255, 255, 255)), 30, 160, 18)
+    colar(base, cart_sombra, (CARD[0] + CARD[2]) / 2, (CARD[1] + CARD[3]) / 2 + 9)
+    etiqueta = retangulo(300, 54, 27, CORAL)
+    ImageDraw.Draw(etiqueta).text((150, 28), "OFERTA DO DIA", font=mont(26, "ExtraBold"), fill=BRANCO, anchor="mm")
+    colar(base, etiqueta, W / 2, 222)
     camada_selo = selo(v["pct"])
     legendas = []
     for c in v["cenas"]:
         if c["tipo"] == "gancho":
-            f = anton(118)
-            im, n = texto_rico(c["tela"].upper(), f, 960, contorno=8)
-            while n > 2 and f.size > 80:
-                f = anton(f.size - 8)
-                im, n = texto_rico(c["tela"].upper(), f, 960, contorno=8)
+            f = archivo(92)
+            im, n = texto_rico(c["tela"].upper(), f, 940, contorno=8)
+            while n > 3 and f.size > 64:
+                f = archivo(f.size - 6)
+                im, n = texto_rico(c["tela"].upper(), f, 940, contorno=8)
         else:
             im, _ = texto_rico(c["tela"], mont(74), 940)
         legendas.append(im)
     velho = mont(60, "ExtraBold")
     preco_velho = Image.new("RGBA", (int(velho.getlength(brl(v["de"]))) + 20, 90), (0, 0, 0, 0))
-    ImageDraw.Draw(preco_velho).text((10, 8), brl(v["de"]), font=velho, fill=(225, 230, 255), stroke_width=4, stroke_fill=(0, 0, 0))
-    novo = anton(150)
-    preco_novo = Image.new("RGBA", (int(novo.getlength(brl(v["por"]))) + 40, 220), (0, 0, 0, 0))
-    ImageDraw.Draw(preco_novo).text((20, 0), brl(v["por"]), font=novo, fill=AMARELO, stroke_width=9, stroke_fill=(0, 0, 0))
-    bloco_cta = retangulo(820, 210, 48, AMARELO)
-    ImageDraw.Draw(bloco_cta).text((410, 108), "LINK NA BIO", font=anton(140), fill=TINTA, anchor="mm")
+    ImageDraw.Draw(preco_velho).text((10, 8), brl(v["de"]), font=velho, fill=MUTE)
+    novo = archivo(128)
+    preco_novo = Image.new("RGBA", (int(novo.getlength(brl(v["por"]))) + 40, 200), (0, 0, 0, 0))
+    ImageDraw.Draw(preco_novo).text((20, 10), brl(v["por"]), font=novo, fill=VERDE)
+    preco_novo = sombra(preco_novo, 12, 150, 8)
+    bloco_cta = retangulo(820, 200, 48, CORAL)
+    ImageDraw.Draw(bloco_cta).text((410, 102), "LINK NA BIO", font=archivo(104), fill=BRANCO, anchor="mm")
+    bloco_cta = sombra(bloco_cta, 18, 170, 10)
     seta = Image.new("RGBA", (180, 150), (0, 0, 0, 0))
-    ImageDraw.Draw(seta).polygon([(90, 0), (180, 90), (125, 90), (125, 150), (55, 150), (55, 90), (0, 90)], fill=AMARELO, outline=(0, 0, 0), width=6)
+    ImageDraw.Draw(seta).polygon([(90, 0), (180, 90), (125, 90), (125, 150), (55, 150), (55, 90), (0, 90)], fill=BRANCO)
     sub = texto_rico("Ofertas novas *todo dia*", mont(52, "ExtraBold"), 900, contorno=5)[0]
     i_preco = next((i for i, c in enumerate(v["cenas"]) if c["tipo"] == "preco"), None)
     i_cta = len(v["cenas"]) - 1
@@ -254,7 +305,7 @@ def renderizar(v, duracoes, tmp):
             colar(fr, preco_velho, W / 2, y0)
             risco = ease_out(tp / 0.4)
             x0 = W / 2 - preco_velho.width / 2 + 6
-            ImageDraw.Draw(fr).line((x0, y0 + 6, x0 + (preco_velho.width - 12) * risco, y0 + 6), fill=(255, 60, 60), width=9)
+            ImageDraw.Draw(fr).line((x0, y0 + 6, x0 + (preco_velho.width - 12) * risco, y0 + 6), fill=CORAL, width=8)
             if tp >= 0.3:
                 colar(fr, preco_novo, W / 2, y0 + 140, 0.6 + 0.4 * ease_back((tp - 0.3) / 0.3))
             cy = 1405
