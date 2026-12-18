@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 PB='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 W,H,FPS,DUR=1080,1920,30,8
 SAFE_L,SAFE_R=150,930          # zona segura: laterais cortadas na tela cheia
-BAND=336
+BAND=300
 OUT='/mnt/user-data/outputs/Reel_Ache_Pippin_e_Caju_Natal_RN.mp4'
 scene=Image.open('src.jpg').convert('RGB').resize((W,H),Image.LANCZOS)
 # faixa de céu no topo (continua o azul do topo da imagem); a cena desce BAND px
@@ -34,7 +34,7 @@ cj=Image.open('/home/claude/pelo/caju_clean.png'); ih=74
 ip=pp.resize((round(pp.width*ih/pp.height),ih),Image.LANCZOS); ic=cj.resize((round(cj.width*ih/cj.height),ih),Image.LANCZOS)
 f3=ImageFont.truetype(PB,36); parts=[(ip,'Pippin'),(ic,'Caju')]
 bw=int(22+sum(i.width+10+d.textlength(t,font=f3)+24 for i,t in parts)); bh=96
-bx=(W-bw)//2; by=y2+f2.size+18
+bx=SAFE_L+16; by=BAND-48   # selo sobre o topo do balão (cobre o corte da imagem original)
 sh=Image.new('RGBA',img.size,(0,0,0,0)); ImageDraw.Draw(sh).rounded_rectangle([bx+4,by+6,bx+bw+4,by+bh+6],30,fill=(0,0,0,80))
 img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6))); d=ImageDraw.Draw(img)
 d.rounded_rectangle([bx,by,bx+bw,by+bh],30,fill='white',outline=(20,22,40),width=5)
