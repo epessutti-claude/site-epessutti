@@ -4,7 +4,7 @@ PB='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 W,H,FPS,DUR=1080,1920,30,8
 SAFE_L,SAFE_R=150,930
 OUT='/mnt/user-data/outputs/Reel_Ache_Pippin_e_Caju_Natal_RN.mp4'
-img=Image.open('/home/claude/cj/caju_menor.png').convert('RGBA').resize((W,H),Image.LANCZOS)   # imagem inteira, sem corte
+img=Image.open('/home/claude/natal/src.jpg').convert('RGBA').resize((W,H),Image.LANCZOS)   # imagem inteira, sem corte
 d=ImageDraw.Draw(img)
 def fit(t,size,maxw):
     while True:
