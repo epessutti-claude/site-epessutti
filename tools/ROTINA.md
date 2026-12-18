@@ -30,7 +30,7 @@ Muitos cards da página de ofertas mostram o preço **no Pix** (no cartão sai m
 Nunca apresente preço de Pix como preço normal.
 
 ## 2. Links de afiliado
-Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o textarea com as URLs (uma por linha, setter nativo + evento `input`), clicar em **Gerar**. Os links `https://meli.la/...` saem, na mesma ordem, num textarea que contém "meli.la". Conferir: mesma quantidade, nenhum repetido.
+Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o textarea com as URLs (uma por linha, setter nativo + evento `input`), clicar em **Gerar**. Os links `https://meli.la/...` saem, na mesma ordem, num textarea que contém "meli.la". Conferir: mesma quantidade, nenhum repetido. **O gerador aceita no máximo uns 30 links por vez**: com mais que isso o botão Gerar não faz nada. Gere em dois lotes (por exemplo 16 + 15) e junte as listas na ordem.
 
 Saída do JavaScript: evitar `=` e `?` no texto devolvido (o Chrome bloqueia como "query string") e devolver no máximo ~900 caracteres por vez.
 
