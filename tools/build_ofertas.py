@@ -13,7 +13,7 @@ R=json.load(open(sys.argv[1]))
 assert len({r[4] for r in R})==len(R), "links repetidos"
 
 def img_id(i):
-    m=re.search(r'(\d+-ML[AB]\d+_\d+)',i); assert m, i
+    m=re.search(r'(\d+-ML[A-Z]\d+_\d+)',i); assert m, i
     return m.group(1)
 
 def ml_id(u):

@@ -1,35 +1,35 @@
 {
- "data": "2026-12-17",
+ "data": "2026-12-18",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-17-bike-mzy680",
-   "ml_id": "MLB66517451",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_945055-MLA116993330678_102026-AB.webp",
-   "de": 2499,
-   "por": 673.98,
-   "pct": 73,
-   "u": "https://meli.la/236uE1Z",
+   "id": "2026-12-18-kaiak-miniatura",
+   "ml_id": "MLB27946359",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_836774-MLA81127683269_122024-AB.webp",
+   "de": 65.7,
+   "por": 26.28,
+   "pct": 60,
+   "u": "https://meli.la/2weFCyn",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Bicicleta ergométrica por *menos de R$ 674*",
-     "fala": "Bicicleta ergométrica por menos de seiscentos e setenta e quatro reais?"
+     "tela": "Kaiak da Natura por *menos de R$ 27*",
+     "fala": "Kaiak da Natura por menos de vinte e sete reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 1.825* de preço",
-     "fala": "A bike de spinning MZY 680 saía por dois mil quatrocentos e noventa e nove, e caiu pra seiscentos e setenta e três e noventa e oito."
+     "tela": "Caiu *R$ 39* de preço",
+     "fala": "A miniatura do Kaiak Tradicional saía por sessenta e cinco reais, e caiu pra vinte e seis."
     },
     {
      "tipo": "texto",
-     "tela": "*73% OFF* no Mercado Livre",
-     "fala": "São setenta e três por cento de desconto, no Mercado Livre."
+     "tela": "*60% OFF* no Mercado Livre",
+     "fala": "São sessenta por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*Bluetooth*, modelo MZY 680",
-     "fala": "É o modelo MZY seiscentos e oitenta, com Bluetooth."
+     "tela": "Miniatura de *25 ml*",
+     "fala": "É a miniatura de vinte e cinco mililitros."
     },
     {
      "tipo": "texto",
@@ -42,36 +42,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Bicicleta ergométrica por menos de R$ 674 🚴\n\nA bicicleta ergométrica spinning MZY 680, 15 kg, com Bluetooth, saiu de R$ 2.499 por R$ 673,98 no Mercado Livre: 73% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #bicicletaergometrica #spinning #mercadolivre"
+   "legenda": "Kaiak da Natura por menos de R$ 27 🌊\n\nO Natura Kaiak Tradicional masculino, miniatura de 25 ml, saiu de R$ 65,70 por R$ 26,28 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natura #kaiak #perfume #mercadolivre"
   },
   {
-   "id": "2026-12-17-asics-revelation",
-   "ml_id": "MLB4690602941",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_920880-MLB123415770273_122026-AB.webp",
-   "de": 333,
-   "por": 99.9,
-   "pct": 70,
-   "u": "https://meli.la/1gemqQQ",
+   "id": "2026-12-18-airfryer-philco-paf12a",
+   "ml_id": "MLB63227354",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_916965-MLA101160891558_122025-AB.webp",
+   "de": 1254,
+   "por": 499,
+   "pct": 60,
+   "u": "https://meli.la/12KUUwE",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Tênis Asics por *menos de R$ 100*",
-     "fala": "Tênis Asics por menos de cem reais?"
+     "tela": "Air fryer Philco por *R$ 499*",
+     "fala": "Air fryer da Philco por quatrocentos e noventa e nove reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 233* de preço",
-     "fala": "O Asics Revelation saía por trezentos e trinta e três, e caiu pra noventa e nove e noventa."
+     "tela": "Caiu *R$ 755* de preço",
+     "fala": "A Philco PAF doze A saía por mil duzentos e cinquenta e quatro reais, e caiu pra quatrocentos e noventa e nove."
     },
     {
      "tipo": "texto",
-     "tela": "*70% OFF* no Mercado Livre",
-     "fala": "São setenta por cento de desconto, no Mercado Livre."
+     "tela": "*60% OFF* no Mercado Livre",
+     "fala": "São sessenta por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Modelo *Revelation*, masculino",
-     "fala": "É o modelo Revelation, masculino."
+     "tela": "Preta com *acabamento em inox*",
+     "fala": "Ela é preta, com acabamento em inox."
     },
     {
      "tipo": "texto",
@@ -84,109 +84,26 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Tênis Asics por menos de R$ 100 👟\n\nO tênis masculino Asics Revelation saiu de R$ 333 por R$ 99,90 no Mercado Livre: 70% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #asics #tenis #mercadolivre"
+   "legenda": "Air fryer Philco por R$ 499 🍟\n\nA air fryer Philco PAF12A, preta com acabamento em inox, saiu de R$ 1.254 por R$ 499 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #airfryer #philco #cozinha #mercadolivre"
   },
   {
-   "id": "2026-12-17-cuba-tubrax",
-   "ml_id": "MLB77035489",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_674501-MLA119600448814_112026-AB.webp",
-   "de": 534.9,
-   "por": 164.9,
-   "pct": 69,
-   "u": "https://meli.la/1CrVzFk",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Cuba de pia inox por *menos de R$ 165*",
-     "fala": "Cuba de pia em aço inox por menos de cento e sessenta e cinco reais?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 370* de preço",
-     "fala": "A cuba Tubrax saía por quinhentos e trinta e quatro e noventa, e caiu pra cento e sessenta e quatro e noventa."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*69% OFF* no Mercado Livre",
-     "fala": "São sessenta e nove por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*50x40*, aço inox 304",
-     "fala": "Ela tem cinquenta por quarenta, em aço inox trezentos e quatro."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Cuba de pia inox por menos de R$ 165 🚰\n\nA cuba de pia Tubrax 50x40 em aço inox 304 saiu de R$ 534,90 por R$ 164,90 no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cozinha #pia #mercadolivre"
-  },
-  {
-   "id": "2026-12-17-pressao-vitrex",
-   "ml_id": "MLB75898879",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_609755-MLA113975645286_072026-AB.webp",
-   "de": 499,
-   "por": 157.6,
-   "pct": 68,
-   "u": "https://meli.la/15dFBWs",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Panela de pressão por *menos de R$ 158*",
-     "fala": "Panela de pressão por menos de cento e cinquenta e oito reais?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 341* de preço",
-     "fala": "A Vitrex Ceramic saía por quatrocentos e noventa e nove, e caiu pra cento e cinquenta e sete e sessenta."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*68% OFF* no Mercado Livre",
-     "fala": "São sessenta e oito por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*4,2 litros*, para indução",
-     "fala": "São quatro vírgula dois litros, e ela funciona em fogão de indução."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Panela de pressão por menos de R$ 158 🍲\n\nA panela de pressão Vitrex Ceramic 4,2 L, antiaderente e compatível com indução, saiu de R$ 499 por R$ 157,60 no Mercado Livre: 68% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #paneladepressao #cozinha #mercadolivre"
-  },
-  {
-   "id": "2026-12-17-philips-multigroom",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_777670-MLB113864935170_072026-AB.webp",
-   "de": 547.87,
-   "por": 195.25,
+   "id": "2026-12-18-colchao-northmarch",
+   "ml_id": "MLB80789642",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_608236-MLA119977361669_102026-AB.webp",
+   "de": 799,
+   "por": 286.24,
    "pct": 64,
-   "u": "https://meli.la/2TxS6Nq",
+   "u": "https://meli.la/2TjUDiK",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Aparador Philips por *menos de R$ 196*",
-     "fala": "Aparador Philips por menos de cento e noventa e seis reais?"
+     "tela": "Colchão inflável com *bomba elétrica*",
+     "fala": "Colchão inflável que já vem com bomba elétrica?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 353* de preço",
-     "fala": "O Philips Multigroom saía por quinhentos e quarenta e sete e oitenta e sete, e caiu pra cento e noventa e cinco e vinte e cinco."
+     "tela": "Caiu *R$ 513* de preço",
+     "fala": "O colchão Northmarch de solteiro saía por setecentos e noventa e nove reais, e caiu pra duzentos e oitenta e seis."
     },
     {
      "tipo": "texto",
@@ -195,8 +112,8 @@
     },
     {
      "tipo": "texto",
-     "tela": "*8 acessórios*, Multigroom MG3917",
-     "fala": "Ele vem com oito acessórios."
+     "tela": "Tamanho *solteiro*",
+     "fala": "É o tamanho solteiro."
     },
     {
      "tipo": "texto",
@@ -209,7 +126,91 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Aparador Philips por menos de R$ 196 ✂️\n\nO aparador de pelos Philips Multigroom MG3917, com 8 acessórios, saiu de R$ 547,87 por R$ 195,25 no Mercado Livre: 64% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #philips #barba #mercadolivre"
+   "legenda": "Colchão inflável com bomba elétrica por R$ 286,24 🛏️\n\nO colchão inflável Northmarch de solteiro, com bomba elétrica, saiu de R$ 799 por R$ 286,24 no Mercado Livre: 64% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #colchaoinflavel #camping #viagem #mercadolivre"
+  },
+  {
+   "id": "2026-12-18-smartwatch-novante",
+   "ml_id": "MLB64335558",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_615129-MLA117722919409_092026-AB.webp",
+   "de": 499,
+   "por": 170,
+   "pct": 65,
+   "u": "https://meli.la/1hBDoGn",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Smartwatch com GPS por *R$ 170*",
+     "fala": "Smartwatch com GPS por cento e setenta reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 329* de preço",
+     "fala": "O smartwatch Novante saía por quatrocentos e noventa e nove reais, e caiu pra cento e setenta."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*65% OFF* no Mercado Livre",
+     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*GPS* integrado",
+     "fala": "Ele tem GPS integrado."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Smartwatch com GPS por R$ 170 ⌚\n\nO smartwatch Novante com GPS saiu de R$ 499 por R$ 170 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #smartwatch #relogio #gps #mercadolivre"
+  },
+  {
+   "id": "2026-12-18-cascata-natal",
+   "ml_id": "MLB78857841",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_633444-MLA116500347702_092026-AB.webp",
+   "de": 249.9,
+   "por": 54.9,
+   "pct": 78,
+   "u": "https://meli.la/2k7Pkv5",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Cascata de Natal por *menos de R$ 55*",
+     "fala": "Cascata de Natal por menos de cinquenta e cinco reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 195* de preço",
+     "fala": "Saía por duzentos e cinquenta reais, e caiu pra cinquenta e quatro e noventa."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*78% OFF* no Mercado Livre",
+     "fala": "São setenta e oito por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*400 LEDs*, 10 metros, branco quente",
+     "fala": "São quatrocentos LEDs, dez metros, em branco quente."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Cascata de Natal por menos de R$ 55 🎄\n\nA cascata de Natal com 400 LEDs, 10 metros, luz fixa branco quente, saiu de R$ 249,90 por R$ 54,90 no Mercado Livre: 78% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natal #decoracaodenatal #luzes #mercadolivre"
   }
  ]
 }
