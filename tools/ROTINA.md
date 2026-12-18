@@ -47,10 +47,24 @@ Commit e push no gh-pages (sem `[skip ci]`) e esperar o workflow terminar (`gh r
 
 Narração: **só Gemini**. Se a cota acabar, publicar só os vídeos que ficaram prontos (no máximo 5). Nunca usar outra voz.
 
-## 5. Publicar no Instagram @quedometro (Chrome)
-**Etapa obrigatória: a rotina só termina depois dos Reels publicados.** Depois que o workflow acabar, faça `git pull` no gh-pages para ter os mp4 em `ofertas/videos/out/`.
+## 5. Publicar no Instagram @quedometro (Chrome) — espaçado
+Em 18/12/2026 a conta foi suspensa por publicar demais em pouco tempo (5 Reels seguidos). Por isso a publicação é **espaçada ao longo do dia**:
 
-Para cada vídeo, do menor desconto para o maior, use `find` para pegar as referências (elas mudam a cada janela) e clique por `ref`, não por coordenada:
+| Horário | Quem publica | O quê |
+|---|---|---|
+| 8h33 | rotina principal | **1 Reel**: o de maior desconto do dia |
+| ~14h41 | tarefa "Quedômetro: Reel da tarde" | o próximo de maior desconto ainda não publicado |
+| ~19h23 | tarefa "Quedômetro: Reel da noite" | o próximo de maior desconto ainda não publicado |
+
+Limites (valem para todas as tarefas):
+- **No máximo 3 Reels por dia** e **1 por execução**. Os outros vídeos do dia ficam prontos em `ofertas/videos/out/` para o Evandro postar pelo celular, se quiser.
+- **Pelo menos 4 horas** desde o último Reel do perfil. Se for menos, não publique.
+- Antes de publicar, abra https://www.instagram.com/quedometro/reels/ e veja quais Reels de hoje já estão no perfil (compare pela primeira linha da legenda). Nunca publique o mesmo duas vezes.
+- Se o Instagram mostrar "Não foi possível compartilhar", pedir verificação, código, CAPTCHA, ou abrir página de suspensão/apelação: **pare na hora, não tente de novo** e avise o Evandro. Nunca resolva CAPTCHA.
+
+Depois que o workflow acabar, faça `git pull` no gh-pages para ter os mp4 em `ofertas/videos/out/`.
+
+Para o vídeo escolhido, use `find` para pegar as referências (elas mudam a cada janela) e clique por `ref`, não por coordenada:
 1. Em https://www.instagram.com/quedometro/, link "Postar".
 2. `file_upload` do mp4 no `file-input` que aparece dentro do diálogo "Criar novo post".
 3. Botão "Selecionar corte" → botão "Original" (sem isso o Reel sai quadrado) → "Avançar".
@@ -62,4 +76,4 @@ Para cada vídeo, do menor desconto para o maior, use `find` para pegar as refer
 - Nunca digitar senha. Se o Mercado Livre ou o Instagram pedirem login, parar e avisar.
 - Não apagar posts sem pedir.
 - Nunca repetir no site produto da lista do dia anterior, nem em Reel produto que já virou Reel nos últimos 7 dias.
-- No fim, mandar um resumo curto: quantas ofertas no site, quais 5 Reels saíram e qualquer problema.
+- No fim, mandar um resumo curto: quantas ofertas no site, qual Reel saiu e qualquer problema.
