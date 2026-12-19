@@ -1,35 +1,34 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-18-kaiak-miniatura",
-   "ml_id": "MLB27946359",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_836774-MLA81127683269_122024-AB.webp",
-   "de": 65.7,
-   "por": 26.28,
-   "pct": 60,
-   "u": "https://meli.la/2weFCyn",
+   "id": "2026-12-19-smartwatch-gps-amoled",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_682765-MLB116440538208_092026-AB.webp",
+   "de": 1199,
+   "por": 339.39,
+   "pct": 71,
+   "u": "https://meli.la/1XjCrq2",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Kaiak da Natura por *menos de R$ 27*",
-     "fala": "Kaiak da Natura por menos de vinte e sete reais?"
+     "tela": "Smartwatch com GPS e *tela AMOLED*",
+     "fala": "Smartwatch com GPS e tela amoled por menos de trezentos e quarenta reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 39* de preço",
-     "fala": "A miniatura do Kaiak Tradicional saía por sessenta e cinco reais, e caiu pra vinte e seis."
+     "tela": "Caiu *R$ 859* de preço",
+     "fala": "Saía por mil cento e noventa e nove reais, e caiu pra trezentos e trinta e nove."
     },
     {
      "tipo": "texto",
-     "tela": "*60% OFF* no Mercado Livre",
-     "fala": "São sessenta por cento de desconto, no Mercado Livre."
+     "tela": "*71% OFF* no Mercado Livre",
+     "fala": "São setenta e um por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Miniatura de *25 ml*",
-     "fala": "É a miniatura de vinte e cinco mililitros."
+     "tela": "Com *mapas offline*",
+     "fala": "Ele tem mapas offline."
     },
     {
      "tipo": "texto",
@@ -42,36 +41,35 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Kaiak da Natura por menos de R$ 27 🌊\n\nO Natura Kaiak Tradicional masculino, miniatura de 25 ml, saiu de R$ 65,70 por R$ 26,28 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natura #kaiak #perfume #mercadolivre"
+   "legenda": "Smartwatch com GPS e tela AMOLED por R$ 339,39 ⌚\n\nO smartwatch esportivo com GPS, tela AMOLED e mapas offline saiu de R$ 1.199 por R$ 339,39 no Mercado Livre: 71% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #smartwatch #relogio #gps #mercadolivre"
   },
   {
-   "id": "2026-12-18-airfryer-philco-paf12a",
-   "ml_id": "MLB63227354",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_916965-MLA101160891558_122025-AB.webp",
-   "de": 1254,
-   "por": 499,
-   "pct": 60,
-   "u": "https://meli.la/12KUUwE",
+   "id": "2026-12-19-massageador-maozinha",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_971960-MLB109230680484_042026-AB.webp",
+   "de": 240,
+   "por": 69.95,
+   "pct": 70,
+   "u": "https://meli.la/2Hs4XRi",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Air fryer Philco por *R$ 499*",
-     "fala": "Air fryer da Philco por quatrocentos e noventa e nove reais?"
+     "tela": "Massageador de pescoço por *menos de R$ 70*",
+     "fala": "Massageador de pescoço e ombro por menos de setenta reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 755* de preço",
-     "fala": "A Philco PAF doze A saía por mil duzentos e cinquenta e quatro reais, e caiu pra quatrocentos e noventa e nove."
+     "tela": "Caiu *R$ 170* de preço",
+     "fala": "O Mãozinha Deep três D saía por duzentos e quarenta reais, e caiu pra sessenta e nove e noventa e cinco."
     },
     {
      "tipo": "texto",
-     "tela": "*60% OFF* no Mercado Livre",
-     "fala": "São sessenta por cento de desconto, no Mercado Livre."
+     "tela": "*70% OFF* no Mercado Livre",
+     "fala": "São setenta por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Preta com *acabamento em inox*",
-     "fala": "Ela é preta, com acabamento em inox."
+     "tela": "É *recarregável*",
+     "fala": "E ele é recarregável."
     },
     {
      "tipo": "texto",
@@ -84,36 +82,37 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Air fryer Philco por R$ 499 🍟\n\nA air fryer Philco PAF12A, preta com acabamento em inox, saiu de R$ 1.254 por R$ 499 no Mercado Livre: 60% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #airfryer #philco #cozinha #mercadolivre"
+   "legenda": "Massageador de pescoço por menos de R$ 70 💆\n\nO massageador de pescoço e ombro Mãozinha Deep 3D, recarregável, saiu de R$ 240 por R$ 69,95 no Mercado Livre: 70% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #massageador #bemestar #autocuidado #mercadolivre"
   },
   {
-   "id": "2026-12-18-colchao-northmarch",
-   "ml_id": "MLB80789642",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_608236-MLA119977361669_102026-AB.webp",
-   "de": 799,
-   "por": 286.24,
-   "pct": 64,
-   "u": "https://meli.la/2TjUDiK",
+   "id": "2026-12-19-robo-positivo-pra90",
+   "ml_id": "MLB54067306",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_908675-MLA122564004921_112026-AB.webp",
+   "de": 934.29,
+   "por": 281.3,
+   "pct": 69,
+   "u": "https://meli.la/1KZ2vPP",
+   "pix": true,
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Colchão inflável com *bomba elétrica*",
-     "fala": "Colchão inflável que já vem com bomba elétrica?"
+     "tela": "Robô aspirador por *R$ 281,30 no Pix*",
+     "fala": "Robô aspirador da Positivo por duzentos e oitenta e um reais no Pix?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 513* de preço",
-     "fala": "O colchão Northmarch de solteiro saía por setecentos e noventa e nove reais, e caiu pra duzentos e oitenta e seis."
+     "tela": "Caiu *R$ 652* no Pix",
+     "fala": "O Positivo PRA noventa saía por novecentos e trinta e quatro reais, e caiu pra duzentos e oitenta e um no Pix."
     },
     {
      "tipo": "texto",
-     "tela": "*64% OFF* no Mercado Livre",
-     "fala": "São sessenta e quatro por cento de desconto, no Mercado Livre."
+     "tela": "*69% OFF* no Mercado Livre",
+     "fala": "São sessenta e nove por cento de desconto no Pix, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Tamanho *solteiro*",
-     "fala": "É o tamanho solteiro."
+     "tela": "*3 em 1*: varre, aspira e passa pano",
+     "fala": "É três em um: varre, aspira e passa pano."
     },
     {
      "tipo": "texto",
@@ -126,36 +125,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Colchão inflável com bomba elétrica por R$ 286,24 🛏️\n\nO colchão inflável Northmarch de solteiro, com bomba elétrica, saiu de R$ 799 por R$ 286,24 no Mercado Livre: 64% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #colchaoinflavel #camping #viagem #mercadolivre"
+   "legenda": "Robô aspirador Positivo por R$ 281,30 no Pix 🤖\n\nO robô aspirador Positivo PRA90, que varre, aspira e passa pano, saiu de R$ 934,29 por R$ 281,30 no Pix, no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #roboaspirador #positivo #casa #mercadolivre"
   },
   {
-   "id": "2026-12-18-smartwatch-novante",
-   "ml_id": "MLB64335558",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_615129-MLA117722919409_092026-AB.webp",
-   "de": 499,
-   "por": 170,
-   "pct": 65,
-   "u": "https://meli.la/1hBDoGn",
+   "id": "2026-12-19-barraca-camping",
+   "ml_id": "MLB80747917",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_966287-MLA118773433886_102026-AB.webp",
+   "de": 1599,
+   "por": 521.58,
+   "pct": 67,
+   "u": "https://meli.la/2eqk3RZ",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Smartwatch com GPS por *R$ 170*",
-     "fala": "Smartwatch com GPS por cento e setenta reais?"
+     "tela": "Barraca para *6 a 8 pessoas*",
+     "fala": "Barraca de camping pra seis a oito pessoas por quinhentos e vinte e um reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 329* de preço",
-     "fala": "O smartwatch Novante saía por quatrocentos e noventa e nove reais, e caiu pra cento e setenta."
+     "tela": "Caiu *R$ 1.077* de preço",
+     "fala": "Saía por mil quinhentos e noventa e nove reais, e caiu pra quinhentos e vinte e um."
     },
     {
      "tipo": "texto",
-     "tela": "*65% OFF* no Mercado Livre",
-     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
+     "tela": "*67% OFF* no Mercado Livre",
+     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*GPS* integrado",
-     "fala": "Ele tem GPS integrado."
+     "tela": "*Impermeável* e com bolsa",
+     "fala": "Ela é impermeável, e vem com bolsa de armazenamento."
     },
     {
      "tipo": "texto",
@@ -168,36 +167,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Smartwatch com GPS por R$ 170 ⌚\n\nO smartwatch Novante com GPS saiu de R$ 499 por R$ 170 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #smartwatch #relogio #gps #mercadolivre"
+   "legenda": "Barraca de camping para 6 a 8 pessoas por R$ 521,58 ⛺\n\nA barraca de camping impermeável, UPF 50+, com bolsa de armazenamento, saiu de R$ 1.599 por R$ 521,58 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #camping #barraca #viagem #mercadolivre"
   },
   {
-   "id": "2026-12-18-cascata-natal",
-   "ml_id": "MLB78857841",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_633444-MLA116500347702_092026-AB.webp",
-   "de": 249.9,
-   "por": 54.9,
-   "pct": 78,
-   "u": "https://meli.la/2k7Pkv5",
+   "id": "2026-12-19-powerbank-20000",
+   "ml_id": "MLB72899141",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_777263-MLA119727893867_102026-AB.webp",
+   "de": 299.9,
+   "por": 97.75,
+   "pct": 67,
+   "u": "https://meli.la/1j8zJqy",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Cascata de Natal por *menos de R$ 55*",
-     "fala": "Cascata de Natal por menos de cinquenta e cinco reais?"
+     "tela": "Power bank de 20.000 mAh por *menos de R$ 98*",
+     "fala": "Power bank de vinte mil miliampères por menos de noventa e oito reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 195* de preço",
-     "fala": "Saía por duzentos e cinquenta reais, e caiu pra cinquenta e quatro e noventa."
+     "tela": "Caiu *R$ 202* de preço",
+     "fala": "Saía por duzentos e noventa e nove e noventa, e caiu pra noventa e sete e setenta e cinco."
     },
     {
      "tipo": "texto",
-     "tela": "*78% OFF* no Mercado Livre",
-     "fala": "São setenta e oito por cento de desconto, no Mercado Livre."
+     "tela": "*67% OFF* no Mercado Livre",
+     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*400 LEDs*, 10 metros, branco quente",
-     "fala": "São quatrocentos LEDs, dez metros, em branco quente."
+     "tela": "*Cabos embutidos* e display",
+     "fala": "Ele tem cabos embutidos e display."
     },
     {
      "tipo": "texto",
@@ -210,7 +209,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Cascata de Natal por menos de R$ 55 🎄\n\nA cascata de Natal com 400 LEDs, 10 metros, luz fixa branco quente, saiu de R$ 249,90 por R$ 54,90 no Mercado Livre: 78% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #natal #decoracaodenatal #luzes #mercadolivre"
+   "legenda": "Power bank de 20.000 mAh por menos de R$ 98 🔋\n\nO power bank de 20.000 mAh, com carga rápida de 22,5 W, cabos embutidos e display, saiu de R$ 299,90 por R$ 97,75 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #powerbank #carregadorportatil #celular #mercadolivre"
   }
  ]
 }
