@@ -1,34 +1,35 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-19-smartwatch-gps-amoled",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_682765-MLB116440538208_092026-AB.webp",
-   "de": 1199,
-   "por": 339.39,
-   "pct": 71,
-   "u": "https://meli.la/1XjCrq2",
+   "id": "2026-12-20-poltrona-inflavel",
+   "ml_id": "MLB24673624",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_719988-MLA118622812323_102026-AB.webp",
+   "de": 199.99,
+   "por": 65.74,
+   "pct": 67,
+   "u": "https://meli.la/1SR4knT",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Smartwatch com GPS e *tela AMOLED*",
-     "fala": "Smartwatch com GPS e tela amoled por menos de trezentos e quarenta reais?"
+     "tela": "Poltrona inflável por *menos de R$ 66*",
+     "fala": "Poltrona inflável por menos de sessenta e seis reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 859* de preço",
-     "fala": "Saía por mil cento e noventa e nove reais, e caiu pra trezentos e trinta e nove."
+     "tela": "Caiu *R$ 134* de preço",
+     "fala": "Saía por cento e noventa e nove e noventa e nove, e caiu pra sessenta e cinco e setenta e quatro."
     },
     {
      "tipo": "texto",
-     "tela": "*71% OFF* no Mercado Livre",
-     "fala": "São setenta e um por cento de desconto, no Mercado Livre."
+     "tela": "*67% OFF* no Mercado Livre",
+     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Com *mapas offline*",
-     "fala": "Ele tem mapas offline."
+     "tela": "Com *pufe e inflador*",
+     "fala": "Ela vem com pufe e inflador."
     },
     {
      "tipo": "texto",
@@ -41,35 +42,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Smartwatch com GPS e tela AMOLED por R$ 339,39 ⌚\n\nO smartwatch esportivo com GPS, tela AMOLED e mapas offline saiu de R$ 1.199 por R$ 339,39 no Mercado Livre: 71% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #smartwatch #relogio #gps #mercadolivre"
+   "legenda": "Poltrona inflável com pufe por menos de R$ 66 🛋️\n\nA poltrona inflável Comprateca, com pufe e inflador, saiu de R$ 199,99 por R$ 65,74 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #poltrona #casa #decoracao #mercadolivre"
   },
   {
-   "id": "2026-12-19-massageador-maozinha",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_971960-MLB109230680484_042026-AB.webp",
-   "de": 240,
-   "por": 69.95,
-   "pct": 70,
-   "u": "https://meli.la/2Hs4XRi",
+   "id": "2026-12-20-cesto-bambu",
+   "ml_id": "MLB60396629",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_838061-MLA106576671027_022026-AB.webp",
+   "de": 129.9,
+   "por": 45.36,
+   "pct": 65,
+   "u": "https://meli.la/2pNPKT6",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Massageador de pescoço por *menos de R$ 70*",
-     "fala": "Massageador de pescoço e ombro por menos de setenta reais?"
+     "tela": "Cesto de roupa de bambu por *menos de R$ 46*",
+     "fala": "Cesto de roupa de bambu por menos de quarenta e seis reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 170* de preço",
-     "fala": "O Mãozinha Deep três D saía por duzentos e quarenta reais, e caiu pra sessenta e nove e noventa e cinco."
+     "tela": "Caiu *R$ 84* de preço",
+     "fala": "Saía por cento e vinte e nove e noventa, e caiu pra quarenta e cinco e trinta e seis."
     },
     {
      "tipo": "texto",
-     "tela": "*70% OFF* no Mercado Livre",
-     "fala": "São setenta por cento de desconto, no Mercado Livre."
+     "tela": "*65% OFF* no Mercado Livre",
+     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "É *recarregável*",
-     "fala": "E ele é recarregável."
+     "tela": "*Dobrável*, com tampa e alças",
+     "fala": "Ele é dobrável, com tampa e alças, e tem sessenta litros."
     },
     {
      "tipo": "texto",
@@ -82,37 +84,79 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Massageador de pescoço por menos de R$ 70 💆\n\nO massageador de pescoço e ombro Mãozinha Deep 3D, recarregável, saiu de R$ 240 por R$ 69,95 no Mercado Livre: 70% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #massageador #bemestar #autocuidado #mercadolivre"
+   "legenda": "Cesto de roupa de bambu por menos de R$ 46 🧺\n\nO cesto de roupa de bambu dobrável, de 60 litros, com tampa e alças, saiu de R$ 129,90 por R$ 45,36 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cestoderoupa #organizacao #casa #mercadolivre"
   },
   {
-   "id": "2026-12-19-robo-positivo-pra90",
-   "ml_id": "MLB54067306",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_908675-MLA122564004921_112026-AB.webp",
-   "de": 934.29,
-   "por": 281.3,
-   "pct": 69,
-   "u": "https://meli.la/1KZ2vPP",
+   "id": "2026-12-20-creatina-soldiers",
+   "ml_id": "MLB26989230",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_777661-MLA119851321069_102026-AB.webp",
+   "de": 119.9,
+   "por": 44.9,
+   "pct": 62,
+   "u": "https://meli.la/2e5YxMU",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Creatina de 600 g por *menos de R$ 45*",
+     "fala": "Creatina de seiscentos gramas por menos de quarenta e cinco reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 75* de preço",
+     "fala": "A Soldiers Nutrition saía por cento e dezenove e noventa, e caiu pra quarenta e quatro e noventa."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*62% OFF* no Mercado Livre",
+     "fala": "São sessenta e dois por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Em pó, *sem sabor*",
+     "fala": "Ela é em pó, e sem sabor."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Creatina de 600 g por menos de R$ 45 💪\n\nA creatina em pó Soldiers Nutrition, 600 g, sem sabor, saiu de R$ 119,90 por R$ 44,90 no Mercado Livre: 62% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #creatina #treino #suplemento #mercadolivre"
+  },
+  {
+   "id": "2026-12-20-bike-wct",
+   "ml_id": "MLB34219371",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_874975-MLA103430021763_012026-AB.webp",
+   "de": 2290,
+   "por": 994.43,
+   "pct": 56,
+   "u": "https://meli.la/2E2LtS8",
    "pix": true,
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Robô aspirador por *R$ 281,30 no Pix*",
-     "fala": "Robô aspirador da Positivo por duzentos e oitenta e um reais no Pix?"
+     "tela": "Bike de spinning por *menos de R$ 995 no Pix*",
+     "fala": "Bicicleta de spinning por menos de novecentos e noventa e cinco reais no Pix?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 652* no Pix",
-     "fala": "O Positivo PRA noventa saía por novecentos e trinta e quatro reais, e caiu pra duzentos e oitenta e um no Pix."
+     "tela": "Caiu *R$ 1.295* de preço",
+     "fala": "A W C T Fitness saía por dois mil duzentos e noventa reais, e caiu pra novecentos e noventa e quatro e quarenta e três, no Pix."
     },
     {
      "tipo": "texto",
-     "tela": "*69% OFF* no Mercado Livre",
-     "fala": "São sessenta e nove por cento de desconto no Pix, no Mercado Livre."
+     "tela": "*56% OFF* no Mercado Livre",
+     "fala": "São cinquenta e seis por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*3 em 1*: varre, aspira e passa pano",
-     "fala": "É três em um: varre, aspira e passa pano."
+     "tela": "Roda de inércia de *13 kg*",
+     "fala": "Ela tem roda de inércia de treze quilos."
     },
     {
      "tipo": "texto",
@@ -125,36 +169,37 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Robô aspirador Positivo por R$ 281,30 no Pix 🤖\n\nO robô aspirador Positivo PRA90, que varre, aspira e passa pano, saiu de R$ 934,29 por R$ 281,30 no Pix, no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #roboaspirador #positivo #casa #mercadolivre"
+   "legenda": "Bike de spinning por menos de R$ 995 no Pix 🚴\n\nA bicicleta spinning WCT Fitness, com roda de inércia de 13 kg, saiu de R$ 2.290 por R$ 994,43 no Pix no Mercado Livre: 56% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #spinning #bicicleta #treinoemcasa #mercadolivre"
   },
   {
-   "id": "2026-12-19-barraca-camping",
-   "ml_id": "MLB80747917",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_966287-MLA118773433886_102026-AB.webp",
-   "de": 1599,
-   "por": 521.58,
-   "pct": 67,
-   "u": "https://meli.la/2eqk3RZ",
+   "id": "2026-12-20-azzaro-wanted",
+   "ml_id": "MLB6279691",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_970371-MLA114307069732_082026-AB.webp",
+   "de": 919,
+   "por": 402.32,
+   "pct": 56,
+   "u": "https://meli.la/2PxdHDS",
+   "pix": true,
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Barraca para *6 a 8 pessoas*",
-     "fala": "Barraca de camping pra seis a oito pessoas por quinhentos e vinte e um reais?"
+     "tela": "Azzaro Wanted por *R$ 402,32 no Pix*",
+     "fala": "Perfume Azzaro Wanted por quatrocentos e dois reais no Pix?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 1.077* de preço",
-     "fala": "Saía por mil quinhentos e noventa e nove reais, e caiu pra quinhentos e vinte e um."
+     "tela": "Caiu *R$ 516* de preço",
+     "fala": "Saía por novecentos e dezenove reais, e caiu pra quatrocentos e dois e trinta e dois, no Pix."
     },
     {
      "tipo": "texto",
-     "tela": "*67% OFF* no Mercado Livre",
-     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
+     "tela": "*56% OFF* no Mercado Livre",
+     "fala": "São cinquenta e seis por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*Impermeável* e com bolsa",
-     "fala": "Ela é impermeável, e vem com bolsa de armazenamento."
+     "tela": "Masculino, *100 ml*",
+     "fala": "É o masculino, eau de toilette, de cem mililitros."
     },
     {
      "tipo": "texto",
@@ -167,49 +212,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Barraca de camping para 6 a 8 pessoas por R$ 521,58 ⛺\n\nA barraca de camping impermeável, UPF 50+, com bolsa de armazenamento, saiu de R$ 1.599 por R$ 521,58 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #camping #barraca #viagem #mercadolivre"
-  },
-  {
-   "id": "2026-12-19-powerbank-20000",
-   "ml_id": "MLB72899141",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_777263-MLA119727893867_102026-AB.webp",
-   "de": 299.9,
-   "por": 97.75,
-   "pct": 67,
-   "u": "https://meli.la/1j8zJqy",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Power bank de 20.000 mAh por *menos de R$ 98*",
-     "fala": "Power bank de vinte mil miliampères por menos de noventa e oito reais?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 202* de preço",
-     "fala": "Saía por duzentos e noventa e nove e noventa, e caiu pra noventa e sete e setenta e cinco."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*67% OFF* no Mercado Livre",
-     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*Cabos embutidos* e display",
-     "fala": "Ele tem cabos embutidos e display."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Power bank de 20.000 mAh por menos de R$ 98 🔋\n\nO power bank de 20.000 mAh, com carga rápida de 22,5 W, cabos embutidos e display, saiu de R$ 299,90 por R$ 97,75 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #powerbank #carregadorportatil #celular #mercadolivre"
+   "legenda": "Perfume Azzaro Wanted por R$ 402,32 no Pix 🖤\n\nO Azzaro Wanted EDT masculino, 100 ml, saiu de R$ 919 por R$ 402,32 no Pix no Mercado Livre: 56% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #perfume #azzaro #perfumemasculino #mercadolivre"
   }
  ]
 }
