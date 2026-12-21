@@ -3,48 +3,6 @@
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-21-whey-dark-lab",
-   "ml_id": "MLB25929485",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_717652-MLA121123099005_112026-AB.webp",
-   "de": 499.9,
-   "por": 139.9,
-   "pct": 72,
-   "u": "https://meli.la/2sgoScB",
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Whey protein por *menos de R$ 140*",
-     "fala": "Whey protein por menos de cento e quarenta reais?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 360* de preço",
-     "fala": "Saía por quatrocentos e noventa e nove e noventa, e caiu pra cento e trinta e nove e noventa."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*72% OFF* no Mercado Livre",
-     "fala": "São setenta e dois por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "Refil de *900 g*, sabor chocolate",
-     "fala": "É o concentrado da Dark Lab, refil de novecentos gramas, sabor chocolate."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Whey protein por menos de R$ 140 💪\n\nO whey protein concentrado Dark Lab, refil de 900 g, sabor chocolate, saiu de R$ 499,90 por R$ 139,90 no Mercado Livre: 72% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #treino #suplemento #mercadolivre"
-  },
-  {
    "id": "2026-12-21-escova-limpeza",
    "ml_id": "MLB69179152",
    "img": "https://http2.mlstatic.com/D_Q_NP_2X_624414-MLA111232702687_052026-AB.webp",
