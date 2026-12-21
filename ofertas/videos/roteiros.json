@@ -1,35 +1,35 @@
 {
- "data": "2026-12-20",
+ "data": "2026-12-21",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-20-poltrona-inflavel",
-   "ml_id": "MLB24673624",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_719988-MLA118622812323_102026-AB.webp",
-   "de": 199.99,
-   "por": 65.74,
-   "pct": 67,
-   "u": "https://meli.la/1SR4knT",
+   "id": "2026-12-21-whey-dark-lab",
+   "ml_id": "MLB25929485",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_717652-MLA121123099005_112026-AB.webp",
+   "de": 499.9,
+   "por": 139.9,
+   "pct": 72,
+   "u": "https://meli.la/2sgoScB",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Poltrona inflável por *menos de R$ 66*",
-     "fala": "Poltrona inflável por menos de sessenta e seis reais?"
+     "tela": "Whey protein por *menos de R$ 140*",
+     "fala": "Whey protein por menos de cento e quarenta reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 134* de preço",
-     "fala": "Saía por cento e noventa e nove e noventa e nove, e caiu pra sessenta e cinco e setenta e quatro."
+     "tela": "Caiu *R$ 360* de preço",
+     "fala": "Saía por quatrocentos e noventa e nove e noventa, e caiu pra cento e trinta e nove e noventa."
     },
     {
      "tipo": "texto",
-     "tela": "*67% OFF* no Mercado Livre",
-     "fala": "São sessenta e sete por cento de desconto, no Mercado Livre."
+     "tela": "*72% OFF* no Mercado Livre",
+     "fala": "São setenta e dois por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Com *pufe e inflador*",
-     "fala": "Ela vem com pufe e inflador."
+     "tela": "Refil de *900 g*, sabor chocolate",
+     "fala": "É o concentrado da Dark Lab, refil de novecentos gramas, sabor chocolate."
     },
     {
      "tipo": "texto",
@@ -42,36 +42,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Poltrona inflável com pufe por menos de R$ 66 🛋️\n\nA poltrona inflável Comprateca, com pufe e inflador, saiu de R$ 199,99 por R$ 65,74 no Mercado Livre: 67% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #poltrona #casa #decoracao #mercadolivre"
+   "legenda": "Whey protein por menos de R$ 140 💪\n\nO whey protein concentrado Dark Lab, refil de 900 g, sabor chocolate, saiu de R$ 499,90 por R$ 139,90 no Mercado Livre: 72% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #whey #treino #suplemento #mercadolivre"
   },
   {
-   "id": "2026-12-20-cesto-bambu",
-   "ml_id": "MLB60396629",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_838061-MLA106576671027_022026-AB.webp",
-   "de": 129.9,
-   "por": 45.36,
-   "pct": 65,
-   "u": "https://meli.la/2pNPKT6",
+   "id": "2026-12-21-escova-limpeza",
+   "ml_id": "MLB69179152",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_624414-MLA111232702687_052026-AB.webp",
+   "de": 199.9,
+   "por": 59.99,
+   "pct": 69,
+   "u": "https://meli.la/28bqH4f",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Cesto de roupa de bambu por *menos de R$ 46*",
-     "fala": "Cesto de roupa de bambu por menos de quarenta e seis reais?"
+     "tela": "Escova elétrica de limpeza por *menos de R$ 60*",
+     "fala": "Escova elétrica de limpeza por menos de sessenta reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 84* de preço",
-     "fala": "Saía por cento e vinte e nove e noventa, e caiu pra quarenta e cinco e trinta e seis."
+     "tela": "Caiu *R$ 139* de preço",
+     "fala": "Saía por cento e noventa e nove e noventa, e caiu pra cinquenta e nove e noventa e nove."
     },
     {
      "tipo": "texto",
-     "tela": "*65% OFF* no Mercado Livre",
-     "fala": "São sessenta e cinco por cento de desconto, no Mercado Livre."
+     "tela": "*69% OFF* no Mercado Livre",
+     "fala": "São sessenta e nove por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*Dobrável*, com tampa e alças",
-     "fala": "Ele é dobrável, com tampa e alças, e tem sessenta litros."
+     "tela": "*12 em 1*, giratória e recarregável",
+     "fala": "Ela é doze em um, giratória e recarregável."
     },
     {
      "tipo": "texto",
@@ -84,36 +84,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Cesto de roupa de bambu por menos de R$ 46 🧺\n\nO cesto de roupa de bambu dobrável, de 60 litros, com tampa e alças, saiu de R$ 129,90 por R$ 45,36 no Mercado Livre: 65% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #cestoderoupa #organizacao #casa #mercadolivre"
+   "legenda": "Escova elétrica de limpeza por menos de R$ 60 🧽\n\nA escova elétrica de limpeza 12 em 1, giratória e recarregável, saiu de R$ 199,90 por R$ 59,99 no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #limpeza #casa #organizacao #mercadolivre"
   },
   {
-   "id": "2026-12-20-creatina-soldiers",
-   "ml_id": "MLB26989230",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_777661-MLA119851321069_102026-AB.webp",
-   "de": 119.9,
-   "por": 44.9,
-   "pct": 62,
-   "u": "https://meli.la/2e5YxMU",
+   "id": "2026-12-21-baseus-bh1",
+   "ml_id": "MLB77720727",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_648408-MLA115046010080_082026-AB.webp",
+   "de": 499.0,
+   "por": 193.61,
+   "pct": 61,
+   "u": "https://meli.la/2T5viCa",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Creatina de 600 g por *menos de R$ 45*",
-     "fala": "Creatina de seiscentos gramas por menos de quarenta e cinco reais?"
+     "tela": "Headphone Baseus por *menos de R$ 194*",
+     "fala": "Headphone Baseus por menos de cento e noventa e quatro reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 75* de preço",
-     "fala": "A Soldiers Nutrition saía por cento e dezenove e noventa, e caiu pra quarenta e quatro e noventa."
+     "tela": "Caiu *R$ 305* de preço",
+     "fala": "Saía por quatrocentos e noventa e nove reais, e caiu pra cento e noventa e três e sessenta e um."
     },
     {
      "tipo": "texto",
-     "tela": "*62% OFF* no Mercado Livre",
-     "fala": "São sessenta e dois por cento de desconto, no Mercado Livre."
+     "tela": "*61% OFF* no Mercado Livre",
+     "fala": "São sessenta e um por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Em pó, *sem sabor*",
-     "fala": "Ela é em pó, e sem sabor."
+     "tela": "Com *ANC* e até *80 h* de bateria",
+     "fala": "Tem cancelamento de ruído e até oitenta horas de bateria."
     },
     {
      "tipo": "texto",
@@ -126,80 +126,79 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Creatina de 600 g por menos de R$ 45 💪\n\nA creatina em pó Soldiers Nutrition, 600 g, sem sabor, saiu de R$ 119,90 por R$ 44,90 no Mercado Livre: 62% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #creatina #treino #suplemento #mercadolivre"
+   "legenda": "Headphone Baseus com ANC por menos de R$ 194 🎧\n\nO headphone Baseus Bass BH1 NC Lite, com ANC e até 80 h de bateria, saiu de R$ 499 por R$ 193,61 no Mercado Livre: 61% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #headphone #fonedeouvido #baseus #mercadolivre"
   },
   {
-   "id": "2026-12-20-bike-wct",
-   "ml_id": "MLB34219371",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_874975-MLA103430021763_012026-AB.webp",
-   "de": 2290,
-   "por": 994.43,
-   "pct": 56,
-   "u": "https://meli.la/2E2LtS8",
+   "id": "2026-12-21-climatizador-symphony",
+   "ml_id": "MLB55252064",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_907406-MLA95844291275_102025-AB.webp",
+   "de": 1399.0,
+   "por": 629.0,
+   "pct": 55,
+   "u": "https://meli.la/1afiTnT",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Climatizador Symphony por *R$ 629*",
+     "fala": "Climatizador Symphony por seiscentos e vinte e nove reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 770* de preço",
+     "fala": "Saía por mil trezentos e noventa e nove reais, e caiu pra seiscentos e vinte e nove."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*55% OFF* no Mercado Livre",
+     "fala": "São cinquenta e cinco por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Modelo *Sumo 40i*, cor cinza",
+     "fala": "É o modelo Sumo quarenta i, na cor cinza."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Climatizador Symphony por R$ 629 ❄️\n\nO climatizador Symphony Sumo 40i, cor cinza, saiu de R$ 1.399 por R$ 629 no Mercado Livre: 55% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #climatizador #verao #calor #mercadolivre"
+  },
+  {
+   "id": "2026-12-21-the-icon",
+   "ml_id": "MLB1032847477",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_871228-MLU74389131528_022024-AB.webp",
+   "de": 289.0,
+   "por": 129.0,
+   "pct": 55,
+   "u": "https://meli.la/2mCFwA2",
    "pix": true,
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Bike de spinning por *menos de R$ 995 no Pix*",
-     "fala": "Bicicleta de spinning por menos de novecentos e noventa e cinco reais no Pix?"
+     "tela": "The Icon por *R$ 129 no Pix*",
+     "fala": "Perfume Antonio Banderas The Icon por cento e vinte e nove reais no Pix?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 1.295* de preço",
-     "fala": "A W C T Fitness saía por dois mil duzentos e noventa reais, e caiu pra novecentos e noventa e quatro e quarenta e três, no Pix."
+     "tela": "Caiu *R$ 160* de preço",
+     "fala": "Saía por duzentos e oitenta e nove reais, e caiu pra cento e vinte e nove, no Pix."
     },
     {
      "tipo": "texto",
-     "tela": "*56% OFF* no Mercado Livre",
-     "fala": "São cinquenta e seis por cento de desconto, no Mercado Livre."
-    },
-    {
-     "tipo": "texto",
-     "tela": "Roda de inércia de *13 kg*",
-     "fala": "Ela tem roda de inércia de treze quilos."
-    },
-    {
-     "tipo": "texto",
-     "tela": "O preço pode mudar *a qualquer momento*",
-     "fala": "Corre, que esse preço pode mudar a qualquer momento."
-    },
-    {
-     "tipo": "cta",
-     "tela": "Link na bio",
-     "fala": "O link tá na bio!"
-    }
-   ],
-   "legenda": "Bike de spinning por menos de R$ 995 no Pix 🚴\n\nA bicicleta spinning WCT Fitness, com roda de inércia de 13 kg, saiu de R$ 2.290 por R$ 994,43 no Pix no Mercado Livre: 56% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #spinning #bicicleta #treinoemcasa #mercadolivre"
-  },
-  {
-   "id": "2026-12-20-azzaro-wanted",
-   "ml_id": "MLB6279691",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_970371-MLA114307069732_082026-AB.webp",
-   "de": 919,
-   "por": 402.32,
-   "pct": 56,
-   "u": "https://meli.la/2PxdHDS",
-   "pix": true,
-   "cenas": [
-    {
-     "tipo": "gancho",
-     "tela": "Azzaro Wanted por *R$ 402,32 no Pix*",
-     "fala": "Perfume Azzaro Wanted por quatrocentos e dois reais no Pix?"
-    },
-    {
-     "tipo": "preco",
-     "tela": "Caiu *R$ 516* de preço",
-     "fala": "Saía por novecentos e dezenove reais, e caiu pra quatrocentos e dois e trinta e dois, no Pix."
-    },
-    {
-     "tipo": "texto",
-     "tela": "*56% OFF* no Mercado Livre",
-     "fala": "São cinquenta e seis por cento de desconto, no Mercado Livre."
+     "tela": "*55% OFF* no Mercado Livre",
+     "fala": "São cinquenta e cinco por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
      "tela": "Masculino, *100 ml*",
-     "fala": "É o masculino, eau de toilette, de cem mililitros."
+     "fala": "É o masculino, eau de parfum, de cem mililitros."
     },
     {
      "tipo": "texto",
@@ -212,7 +211,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Perfume Azzaro Wanted por R$ 402,32 no Pix 🖤\n\nO Azzaro Wanted EDT masculino, 100 ml, saiu de R$ 919 por R$ 402,32 no Pix no Mercado Livre: 56% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #perfume #azzaro #perfumemasculino #mercadolivre"
+   "legenda": "Perfume The Icon por R$ 129 no Pix 🖤\n\nO perfume Antonio Banderas The Icon The Perfume EDP masculino, 100 ml, saiu de R$ 289 por R$ 129 no Pix no Mercado Livre: 55% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #perfume #antoniobanderas #perfumemasculino #mercadolivre"
   }
  ]
 }
