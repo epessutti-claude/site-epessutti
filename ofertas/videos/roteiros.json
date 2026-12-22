@@ -1,35 +1,35 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "voz_gemini": "Puck",
  "videos": [
   {
-   "id": "2026-12-21-escova-limpeza",
-   "ml_id": "MLB69179152",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_624414-MLA111232702687_052026-AB.webp",
-   "de": 199.9,
-   "por": 59.99,
-   "pct": 69,
-   "u": "https://meli.la/28bqH4f",
+   "id": "2026-12-22-barraca-northmarch",
+   "ml_id": "MLB78777154",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_748941-MLA117027409785_092026-AB.webp",
+   "de": 1599.0,
+   "por": 326.0,
+   "pct": 79,
+   "u": "https://meli.la/1JMfRop",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Escova elétrica de limpeza por *menos de R$ 60*",
-     "fala": "Escova elétrica de limpeza por menos de sessenta reais?"
+     "tela": "Barraca para 8 pessoas por *R$ 326*",
+     "fala": "Barraca para oito pessoas por trezentos e vinte e seis reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 139* de preço",
-     "fala": "Saía por cento e noventa e nove e noventa, e caiu pra cinquenta e nove e noventa e nove."
+     "tela": "Caiu *R$ 1.273* de preço",
+     "fala": "Saía por mil quinhentos e noventa e nove reais, e caiu pra trezentos e vinte e seis."
     },
     {
      "tipo": "texto",
-     "tela": "*69% OFF* no Mercado Livre",
-     "fala": "São sessenta e nove por cento de desconto, no Mercado Livre."
+     "tela": "*79% OFF* no Mercado Livre",
+     "fala": "São setenta e nove por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "*12 em 1*, giratória e recarregável",
-     "fala": "Ela é doze em um, giratória e recarregável."
+     "tela": "*Instantânea*, com proteção *UPF50+*",
+     "fala": "Ela é instantânea e tem proteção UPF cinquenta mais."
     },
     {
      "tipo": "texto",
@@ -42,36 +42,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Escova elétrica de limpeza por menos de R$ 60 🧽\n\nA escova elétrica de limpeza 12 em 1, giratória e recarregável, saiu de R$ 199,90 por R$ 59,99 no Mercado Livre: 69% OFF.\n\n🔗 Link na bio, na aba Casa e Cozinha.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #limpeza #casa #organizacao #mercadolivre"
+   "legenda": "Barraca para 8 pessoas por R$ 326 ⛺\n\nA barraca instantânea Northmarch para 8 pessoas, com proteção UPF50+, saiu de R$ 1.599 por R$ 326 no Mercado Livre: 79% OFF.\n\n🔗 Link na bio, na aba Esportes e Fitness.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #camping #acampamento #barraca #mercadolivre"
   },
   {
-   "id": "2026-12-21-baseus-bh1",
-   "ml_id": "MLB77720727",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_648408-MLA115046010080_082026-AB.webp",
-   "de": 499.0,
-   "por": 193.61,
-   "pct": 61,
-   "u": "https://meli.la/2T5viCa",
+   "id": "2026-12-22-headset-olafvi",
+   "ml_id": "MLB62802757",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_723362-MLA100493402087_122025-AB.webp",
+   "de": 1312.0,
+   "por": 278.25,
+   "pct": 78,
+   "u": "https://meli.la/1ujjNaQ",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Headphone Baseus por *menos de R$ 194*",
-     "fala": "Headphone Baseus por menos de cento e noventa e quatro reais?"
+     "tela": "Headset gamer sem fio por *menos de R$ 279*",
+     "fala": "Headset gamer sem fio por menos de duzentos e setenta e nove reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 305* de preço",
-     "fala": "Saía por quatrocentos e noventa e nove reais, e caiu pra cento e noventa e três e sessenta e um."
+     "tela": "Caiu *R$ 1.033* de preço",
+     "fala": "Saía por mil trezentos e doze reais, e caiu pra duzentos e setenta e oito e vinte e cinco."
     },
     {
      "tipo": "texto",
-     "tela": "*61% OFF* no Mercado Livre",
-     "fala": "São sessenta e um por cento de desconto, no Mercado Livre."
+     "tela": "*78% OFF* no Mercado Livre",
+     "fala": "São setenta e oito por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Com *ANC* e até *80 h* de bateria",
-     "fala": "Tem cancelamento de ruído e até oitenta horas de bateria."
+     "tela": "Som *7.1*, microfone e *LED RGB*",
+     "fala": "Tem som sete ponto um, microfone e LED RGB."
     },
     {
      "tipo": "texto",
@@ -84,36 +84,36 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Headphone Baseus com ANC por menos de R$ 194 🎧\n\nO headphone Baseus Bass BH1 NC Lite, com ANC e até 80 h de bateria, saiu de R$ 499 por R$ 193,61 no Mercado Livre: 61% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #headphone #fonedeouvido #baseus #mercadolivre"
+   "legenda": "Headset gamer sem fio por menos de R$ 279 🎧\n\nO headset gamer Olafvi Captain 780, sem fio, com Bluetooth, microfone, som 7.1 e LED RGB, saiu de R$ 1.312 por R$ 278,25 no Mercado Livre: 78% OFF.\n\n🔗 Link na bio, na aba Games.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #gamer #headset #games #mercadolivre"
   },
   {
-   "id": "2026-12-21-climatizador-symphony",
-   "ml_id": "MLB55252064",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_907406-MLA95844291275_102025-AB.webp",
-   "de": 1399.0,
-   "por": 629.0,
-   "pct": 55,
-   "u": "https://meli.la/1afiTnT",
+   "id": "2026-12-22-philco-pfo09p",
+   "ml_id": "MLB68930584",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_953913-MLA110463647450_052026-AB.webp",
+   "de": 299.0,
+   "por": 99.0,
+   "pct": 66,
+   "u": "https://meli.la/2MtQwzX",
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "Climatizador Symphony por *R$ 629*",
-     "fala": "Climatizador Symphony por seiscentos e vinte e nove reais?"
+     "tela": "Headphone Philco com ANC por *R$ 99*",
+     "fala": "Headphone Philco com cancelamento de ruído por noventa e nove reais?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 770* de preço",
-     "fala": "Saía por mil trezentos e noventa e nove reais, e caiu pra seiscentos e vinte e nove."
+     "tela": "Caiu *R$ 200* de preço",
+     "fala": "Saía por duzentos e noventa e nove reais, e caiu pra noventa e nove."
     },
     {
      "tipo": "texto",
-     "tela": "*55% OFF* no Mercado Livre",
-     "fala": "São cinquenta e cinco por cento de desconto, no Mercado Livre."
+     "tela": "*66% OFF* no Mercado Livre",
+     "fala": "São sessenta e seis por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Modelo *Sumo 40i*, cor cinza",
-     "fala": "É o modelo Sumo quarenta i, na cor cinza."
+     "tela": "Com *ANC* e *50 h* de bateria",
+     "fala": "Tem cancelamento de ruído e cinquenta horas de bateria."
     },
     {
      "tipo": "texto",
@@ -126,37 +126,79 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Climatizador Symphony por R$ 629 ❄️\n\nO climatizador Symphony Sumo 40i, cor cinza, saiu de R$ 1.399 por R$ 629 no Mercado Livre: 55% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #climatizador #verao #calor #mercadolivre"
+   "legenda": "Headphone Philco com ANC por R$ 99 🎧\n\nO headphone Philco Extreme PFO09P, com ANC e 50 h de bateria, saiu de R$ 299 por R$ 99 no Mercado Livre: 66% OFF.\n\n🔗 Link na bio, na aba Celulares e Eletrônicos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #fonedeouvido #headphone #philco #mercadolivre"
   },
   {
-   "id": "2026-12-21-the-icon",
-   "ml_id": "MLB1032847477",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_871228-MLU74389131528_022024-AB.webp",
-   "de": 289.0,
-   "por": 129.0,
-   "pct": 55,
-   "u": "https://meli.la/2mCFwA2",
+   "id": "2026-12-22-nautica-voyage",
+   "ml_id": "MLB8729164",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_856898-MLA87999531628_072025-AB.webp",
+   "de": 249.0,
+   "por": 99.99,
+   "pct": 59,
+   "u": "https://meli.la/2TfzwR6",
+   "cenas": [
+    {
+     "tipo": "gancho",
+     "tela": "Nautica Voyage por *menos de R$ 100*",
+     "fala": "Perfume Nautica Voyage por menos de cem reais?"
+    },
+    {
+     "tipo": "preco",
+     "tela": "Caiu *R$ 149* de preço",
+     "fala": "Saía por duzentos e quarenta e nove reais, e caiu pra noventa e nove e noventa e nove."
+    },
+    {
+     "tipo": "texto",
+     "tela": "*59% OFF* no Mercado Livre",
+     "fala": "São cinquenta e nove por cento de desconto, no Mercado Livre."
+    },
+    {
+     "tipo": "texto",
+     "tela": "Eau de Toilette masculino, *100 ml*",
+     "fala": "É o eau de toilette masculino, de cem mililitros."
+    },
+    {
+     "tipo": "texto",
+     "tela": "O preço pode mudar *a qualquer momento*",
+     "fala": "Corre, que esse preço pode mudar a qualquer momento."
+    },
+    {
+     "tipo": "cta",
+     "tela": "Link na bio",
+     "fala": "O link tá na bio!"
+    }
+   ],
+   "legenda": "Perfume Nautica Voyage por menos de R$ 100 🌊\n\nO perfume Nautica Voyage EDT masculino, 100 ml, saiu de R$ 249 por R$ 99,99 no Mercado Livre: 59% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #perfume #perfumemasculino #nautica #mercadolivre"
+  },
+  {
+   "id": "2026-12-22-airfry-oven-britania",
+   "ml_id": "MLB27957442",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_625724-MLA121683094663_112026-AB.webp",
+   "de": 829.9,
+   "por": 359.1,
+   "pct": 56,
+   "u": "https://meli.la/1Y4cvjf",
    "pix": true,
    "cenas": [
     {
      "tipo": "gancho",
-     "tela": "The Icon por *R$ 129 no Pix*",
-     "fala": "Perfume Antonio Banderas The Icon por cento e vinte e nove reais no Pix?"
+     "tela": "Air Fry Oven Britânia por *menos de R$ 360 no Pix*",
+     "fala": "Air Fry Oven Britânia por menos de trezentos e sessenta reais no Pix?"
     },
     {
      "tipo": "preco",
-     "tela": "Caiu *R$ 160* de preço",
-     "fala": "Saía por duzentos e oitenta e nove reais, e caiu pra cento e vinte e nove, no Pix."
+     "tela": "Caiu *R$ 470* de preço",
+     "fala": "Saía por oitocentos e vinte e nove e noventa, e caiu pra trezentos e cinquenta e nove e dez, no Pix."
     },
     {
      "tipo": "texto",
-     "tela": "*55% OFF* no Mercado Livre",
-     "fala": "São cinquenta e cinco por cento de desconto, no Mercado Livre."
+     "tela": "*56% OFF* no Mercado Livre",
+     "fala": "São cinquenta e seis por cento de desconto, no Mercado Livre."
     },
     {
      "tipo": "texto",
-     "tela": "Masculino, *100 ml*",
-     "fala": "É o masculino, eau de parfum, de cem mililitros."
+     "tela": "*12 litros* e *1800 W*",
+     "fala": "São doze litros e mil e oitocentos watts de potência."
     },
     {
      "tipo": "texto",
@@ -169,7 +211,7 @@
      "fala": "O link tá na bio!"
     }
    ],
-   "legenda": "Perfume The Icon por R$ 129 no Pix 🖤\n\nO perfume Antonio Banderas The Icon The Perfume EDP masculino, 100 ml, saiu de R$ 289 por R$ 129 no Pix no Mercado Livre: 55% OFF.\n\n🔗 Link na bio, na aba Beleza e Cuidado Pessoal.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #perfume #antoniobanderas #perfumemasculino #mercadolivre"
+   "legenda": "Air Fry Oven Britânia por menos de R$ 360 no Pix 🍗\n\nA fritadeira Air Fry Oven Britânia BFR2100P, 12 L e 1800 W, saiu de R$ 829,90 por R$ 359,10 no Pix no Mercado Livre: 56% OFF.\n\n🔗 Link na bio, na aba Eletrodomésticos.\nPreço do dia, pode mudar a qualquer momento.\n\n#publi Contém link de afiliado.\n#oferta #promocao #achadinhos #airfryer #cozinha #britania #mercadolivre"
   }
  ]
 }
