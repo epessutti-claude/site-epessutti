@@ -39,6 +39,9 @@ Montar `linhas.json` com `[cat_idx, título curto e limpo, de, por, código meli
 `python3 tools/build_ofertas.py linhas.json <ISO com -03:00> ofertas.json` no clone do `quedometro.github.io`, commit e push na `main`. Copiar o mesmo arquivo para `ofertas/ofertas.json` no gh-pages.
 
 ## 4. Top 5 e roteiros
+
+> **Suspenso desde 22/12/2026:** a rotina diária só atualiza o site (seções 1 a 3). Reels e publicação no Instagram não são mais feitos aqui; o Evandro passou a publicação para outra IA (Muse). Não rode esta seção sem pedido dele.
+
 `python3 tools/selecionar.py 5 2` (maior % de desconto, no máximo 2 por categoria; já pula qualquer produto que virou Reel nos últimos 7 dias). Escrever `ofertas/videos/roteiros.json` no mesmo formato do dia anterior:
 - id `AAAA-MM-DD-slug`; copiar o `id` da oferta (código MLB) para o campo `ml_id` do vídeo; cenas: gancho, preco, texto (% OFF), texto (fato do título), texto "O preço pode mudar *a qualquer momento*", cta "Link na bio";
 - `fala` com números por extenso; só fatos que estão no título ou no preço, nada inventado;
@@ -48,6 +51,9 @@ Commit e push no gh-pages (sem `[skip ci]`) e esperar o workflow terminar (`gh r
 Narração: **só Gemini**. Se a cota acabar, publicar só os vídeos que ficaram prontos (no máximo 5). Nunca usar outra voz.
 
 ## 5. Publicar no Instagram @quedometro (Chrome) — espaçado
+
+> **Suspenso desde 22/12/2026:** a rotina diária só atualiza o site (seções 1 a 3). Reels e publicação no Instagram não são mais feitos aqui; o Evandro passou a publicação para outra IA (Muse). Não rode esta seção sem pedido dele.
+
 Em 18/12/2026 a conta foi suspensa por publicar demais em pouco tempo (5 Reels seguidos). Por isso a publicação é **espaçada ao longo do dia**:
 
 | Horário | Quem publica | O quê |
