@@ -35,6 +35,8 @@ Abrir `https://www.mercadolivre.com.br/afiliados/linkbuilder#hub`, preencher o t
 Saída do JavaScript: evitar `=` e `?` no texto devolvido (o Chrome bloqueia como "query string") e devolver no máximo ~900 caracteres por vez.
 
 ## 3. Site
+
+> O site também tem `cupom.json` (seção de cupom de afiliado, montada à mão). A rotina diária não mexe nesse arquivo nem na seção do cupom no index.html.
 Montar `linhas.json` com `[cat_idx, título curto e limpo, de, por, código meli.la, id da imagem, URL do produto no ML]` e rodar:
 `python3 tools/build_ofertas.py linhas.json <ISO com -03:00> ofertas.json` no clone do `quedometro.github.io`, commit e push na `main`. Copiar o mesmo arquivo para `ofertas/ofertas.json` no gh-pages.
 
